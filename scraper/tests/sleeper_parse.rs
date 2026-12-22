@@ -1,10 +1,7 @@
 //! Offline tests for the Sleeper mapping.
 //!
-//! The live Pine Hills V2 league has not played a game yet (2026 week 1), so
-//! nothing on the real API exercises the scored paths: final rank off the
-//! bracket, champions, points against, the title path. These fixtures are a
-//! miniature COMPLETED season built to the shapes confirmed against the live
-//! API on 2026-09-02, so those paths stay covered until real results land.
+//! The fixtures are a miniature COMPLETED season, built to the shapes confirmed
+//! against the live API on 2026-09-02.
 
 use phf_scraper::model::Season;
 use phf_scraper::sleeper::{Payloads, build_season};
@@ -174,8 +171,9 @@ fn season_points_are_summed_from_the_weekly_matchups() {
         .unwrap();
     // Sleeper exposes no points_against at all and splits points_for across
     // fpts/fpts_decimal, so both totals are summed from the games instead.
-    assert_eq!(ann.points_for, 100.0 + 110.0 + 120.0);
-    assert_eq!(ann.points_against, 90.0 + 60.0 + 130.0);
+    // Week 3 is the playoffs and is excluded.
+    assert_eq!(ann.points_for, 100.0 + 110.0);
+    assert_eq!(ann.points_against, 90.0 + 60.0);
 }
 
 #[test]
@@ -213,9 +211,61 @@ fn an_undecided_bracket_is_omitted_rather_than_emitted_empty() {
     p.winners_bracket = json!([
         { "m": 1, "r": 1, "p": 1, "t1": 1, "t2": 2, "w": null, "l": null },
     ]);
-    let season = build_season(&p, 3).unwrap();
+    let season = build_season(&p, 2).unwrap();
     assert!(season.bracket.is_none());
     assert!(season.champions.is_none());
+}
+
+#[test]
+fn a_scored_final_is_decided_before_sleeper_marks_it() {
+    let mut p = payloads();
+    p.winners_bracket = json!([
+        { "m": 1, "r": 1, "p": 1, "t1": 1, "t2": 2, "w": null, "l": null },
+    ]);
+    let season = build_season(&p, 3).unwrap();
+    assert_eq!(season.champions.unwrap().champion, "bob");
+}
+
+#[test]
+fn an_unplayed_round_carries_no_teams() {
+    // Semifinals in week 3 are scored; the week 4 final is not.
+    let mut p = payloads();
+    p.matchups.insert(
+        3,
+        json!([
+            { "roster_id": 1, "matchup_id": 1, "points": 120.0 },
+            { "roster_id": 4, "matchup_id": 1, "points": 90.0 },
+            { "roster_id": 2, "matchup_id": 2, "points": 80.0 },
+            { "roster_id": 3, "matchup_id": 2, "points": 95.0 },
+        ]),
+    );
+    p.winners_bracket = json!([
+        { "m": 1, "r": 1, "t1": 1, "t2": 4, "w": null, "l": null },
+        { "m": 2, "r": 1, "t1": 2, "t2": 3, "w": null, "l": null },
+        { "m": 3, "r": 2, "p": 1, "t1": null, "t2": null,
+          "t1_from": { "w": 1 }, "t2_from": { "w": 2 }, "w": null, "l": null },
+    ]);
+    let season = build_season(&p, 3).unwrap();
+    assert!(season.champions.is_none());
+    let games = season.bracket.unwrap().games;
+    assert_eq!(games.len(), 3);
+    assert_eq!(games[0].teams.len(), 2);
+    assert!(games[2].teams.is_empty());
+}
+
+#[test]
+fn playoff_points_do_not_change_the_seeding() {
+    // bob and cid are both 1-1. cid leads 135-130 on the regular season; bob
+    // adds 130 in the week 3 final.
+    let mut p = payloads();
+    p.matchups.get_mut(&1).unwrap()[3]["points"] = json!(75.0);
+    let season = build_season(&p, 3).unwrap();
+    let seed = |name: &str| {
+        let team = season.teams.teams.iter().find(|t| t.name == name);
+        team.unwrap().playoff_seed
+    };
+    assert_eq!(seed("cid"), Some(2));
+    assert_eq!(seed("bob"), None);
 }
 
 #[test]
@@ -269,7 +319,8 @@ fn playoff_weeks_stop_at_the_end_of_the_bracket() {
         ]),
     );
     let season = build_season(&p, 4).unwrap();
-    assert!(season.matchups.contains_key("4"), "still in the full record");
+    assert!(!season.matchups.contains_key("4"));
+    assert!(!season.weeks.contains_key("4"));
     assert_eq!(season.playoffs.weeks.keys().collect::<Vec<_>>(), vec!["3"]);
 }
 

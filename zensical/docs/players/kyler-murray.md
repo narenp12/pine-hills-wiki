@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Kyler Murray has appeared on, seas
 # Kyler Murray
 
 - **Position:** QB
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 8
 - **Awards:** MVP 2020 · Team of the Season 2020
 
 ## Career Summary
 
-- **Weeks Rostered:** 113 (59 started)
-- **Points in Lineup:** 1213.40
+- **Weeks Rostered:** 123 (62 started)
+- **Points in Lineup:** 1259.62
 - **Points on the Bench:** 426.78
 - **Best Week:** 38.10 - 2020 Wk 7, [Anish's Awesome Team](../owners/anish.md)
 - **Times Drafted:** 6 (first: 2019 R12 P90)
@@ -33,6 +33,8 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 13 | 0 | 0.00 | 22.66 (benched) - 2023 Wk 11 |
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | QB | 17 | 17 | 280.36 | 28.74 - 2024 Wk 10 |
 | 2025 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | QB | 17 | 0 | 0.00 | 18.32 (benched) - 2025 Wk 1 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | QB | 9 | 2 | 34.80 | 20.90 - 2026 Wk 8 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 1 | 1 | 11.42 | 11.42 - 2026 Wk 3 |
 
 ## Draft History
 

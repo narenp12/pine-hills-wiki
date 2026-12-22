@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Jameson Williams has appeared on, 
 # Jameson Williams
 
 - **Position:** WR
-- **Seasons:** 2024-2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2024-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 34 (19 started)
-- **Points in Lineup:** 281.20
+- **Weeks Rostered:** 49 (34 started)
+- **Points in Lineup:** 477.90
 - **Points on the Bench:** 128.10
-- **Best Week:** 26.90 - 2025 Wk 13, [Big black big back](../owners/lokesh.md)
+- **Best Week:** 31.50 - 2026 Wk 14, [bigbootytan](../owners/tanmay.md)
 - **Times Drafted:** 4 (first: 2023 R15 P142)
 
 ## Team History
@@ -27,6 +27,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2024 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | WR | 17 | 9 | 126.10 | 26.00 - 2024 Wk 16 (consolation) |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | WR | 17 | 10 | 155.10 | 26.90 - 2025 Wk 13 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 15 | 15 | 196.70 | 31.50 - 2026 Wk 14 |
 
 ## Draft History
 

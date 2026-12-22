@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Tyler Allgeier has appeared on, se
 # Tyler Allgeier
 
 - **Position:** RB
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 6
 - **Championships:** 1 - 2022 [Jeremy's Neat Team](../owners/jeremy.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 16 (2 started)
-- **Points in Lineup:** 26.10
-- **Points on the Bench:** 75.00
-- **Best Week:** 16.50 - 2022 Wk 17 (Final), [Jeremy's Neat Team](../owners/jeremy.md)
+- **Weeks Rostered:** 23 (7 started)
+- **Points in Lineup:** 78.90
+- **Points on the Bench:** 77.30
+- **Best Week:** 21.80 - 2026 Wk 13, [dr chapa's rb icu](../owners/varun.md)
 - **Times Drafted:** 1 (first: 2025 R14 P163)
 
 ## Team History
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 4 | 0 | 0.00 | 6.00 (benched) - 2023 Wk 5 |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | RB | 9 | 0 | 0.00 | 15.00 (benched) - 2025 Wk 2 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 1 | 1 | 9.60 | 9.60 - 2025 Wk 11 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | RB | 7 | 5 | 52.80 | 21.80 - 2026 Wk 13 |
 
 ## Draft History
 

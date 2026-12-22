@@ -6,16 +6,17 @@ description: "Every Pine Hills fantasy roster Tetairoa McMillan has appeared on,
 # Tetairoa McMillan
 
 - **Position:** WR
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 17 (11 started)
-- **Points in Lineup:** 146.70
+- **Weeks Rostered:** 32 (25 started)
+- **Points in Lineup:** 385.10
 - **Points on the Bench:** 54.20
-- **Best Week:** 33.00 - 2025 Wk 11, [varun's victorious team](../owners/varun.md)
+- **Best Week:** 45.20 - 2026 Wk 4, [silversur4](../owners/abhinav.md)
 - **Times Drafted:** 2 (first: 2025 R5 P56)
+- **Season Position Highs:** WR 2026
 
 ## Team History
 
@@ -26,6 +27,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 17 | 11 | 146.70 | 33.00 - 2025 Wk 11 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 15 | 14 | 238.40 | 45.20 - 2026 Wk 4 |
 
 ## Draft History
 

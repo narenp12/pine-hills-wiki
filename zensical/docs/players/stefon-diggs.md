@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Stefon Diggs has appeared on, seas
 # Stefon Diggs
 
 - **Position:** WR
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 9
 
 ## Career Summary
 
-- **Weeks Rostered:** 122 (103 started)
+- **Weeks Rostered:** 137 (103 started)
 - **Points in Lineup:** 1715.52
-- **Points on the Bench:** 146.80
+- **Points on the Bench:** 306.70
 - **Best Week:** 44.80 - 2022 Wk 2, [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 9 (first: 2018 R7 P41)
 - **Season Position Highs:** WR 2022
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 8 | 6 | 55.60 | 19.40 - 2023 Wk 12 |
 | 2024 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | WR | 8 | 8 | 121.92 | 21.90 - 2024 Wk 1 |
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 17 | 10 | 132.30 | 24.60 (benched) - 2025 Wk 5 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 15 | 0 | 0.00 | 21.70 (benched) - 2026 Wk 2 |
 
 ## Draft History
 

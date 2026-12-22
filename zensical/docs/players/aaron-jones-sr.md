@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Aaron Jones Sr. has appeared on, s
 # Aaron Jones Sr.
 
 - **Position:** RB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 9
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 11
 - **Championships:** 2 - 2019 [Curry's legit team](../owners/lokesh.md), 2025 [Jeremy's Neat Team](../owners/jeremy.md) (benched)
 - **Awards:** Team of the Season 2020
 
 ## Career Summary
 
-- **Weeks Rostered:** 123 (84 started)
-- **Points in Lineup:** 1358.80
-- **Points on the Bench:** 228.80
+- **Weeks Rostered:** 137 (91 started)
+- **Points in Lineup:** 1449.10
+- **Points on the Bench:** 285.00
 - **Best Week:** 49.20 - 2019 Wk 5, [Curry's legit team](../owners/lokesh.md)
 - **Times Drafted:** 8 (first: 2019 R4 P28)
 - **Season Position Highs:** RB 2019
@@ -39,6 +39,8 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 17 | 6 | 49.10 | 26.70 - 2023 Wk 1 |
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | RB | 17 | 14 | 203.90 | 25.80 - 2024 Wk 3 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 17 | 4 | 37.80 | 15.90 (benched) - 2025 Wk 10 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 9 | 2 | 29.20 | 18.70 - 2026 Wk 5 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | RB | 5 | 5 | 61.10 | 16.80 - 2026 Wk 13 |
 
 ## Draft History
 
@@ -51,7 +53,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 3 | 26 | [Pukakke NaKupp](../owners/anish.md) |
 | 2024 | 5 | 58 | [Kaushal's Potatoes](../owners/kaushal.md) |
 | 2025 | 6 | 70 | [Jeremy's Neat Team](../owners/jeremy.md) |
-| 2026 | 13 | 125 | [CurryMan123](../owners/lokesh.md) |
+| 2026 | 13 | 125 | [Love Hurts](../owners/lokesh.md) |
 
 ## Related
 

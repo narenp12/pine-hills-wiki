@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Joe Burrow has appeared on, season
 # Joe Burrow
 
 - **Position:** QB
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 7
 
 ## Career Summary
 
-- **Weeks Rostered:** 96 (46 started)
-- **Points in Lineup:** 948.66
-- **Points on the Bench:** 547.72
-- **Best Week:** 39.24 - 2022 Wk 7, [Anish's Awesome Team](../owners/anish.md)
+- **Weeks Rostered:** 111 (58 started)
+- **Points in Lineup:** 1197.74
+- **Points on the Bench:** 619.08
+- **Best Week:** 42.48 (benched) - 2026 Wk 8, [silversur4](../owners/abhinav.md)
 - **Times Drafted:** 7 (first: 2020 R13 P130)
 - **Playoff Records:** Highest QB Week - 38.10
 
@@ -34,6 +34,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | QB | 5 | 0 | 0.00 | 27.62 (benched) - 2023 Wk 8 |
 | 2024 | [Joe Sheisty](../owners/anish.md) | [Anish](../owners/anish.md) | QB | 17 | 16 | 367.84 | 36.98 - 2024 Wk 17 (consolation) |
 | 2025 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | QB | 17 | 3 | 15.86 | 28.96 (benched) - 2025 Wk 16 (consolation) |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | QB | 15 | 12 | 249.08 | 42.48 (benched) - 2026 Wk 8 |
 
 ## Draft History
 

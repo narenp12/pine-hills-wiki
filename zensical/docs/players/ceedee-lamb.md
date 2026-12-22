@@ -6,17 +6,17 @@ description: "Every Pine Hills fantasy roster CeeDee Lamb has appeared on, seaso
 # CeeDee Lamb
 
 - **Position:** WR
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 8
 - **Championships:** 1 - 2020 [Roger That](../owners/pranav.md) (benched)
 - **Awards:** Team of the Season 2021, 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 96 (82 started)
-- **Points in Lineup:** 1407.60
+- **Weeks Rostered:** 111 (96 started)
+- **Points in Lineup:** 1705.20
 - **Points on the Bench:** 109.90
-- **Best Week:** 41.00 - 2023 Wk 8, [Michael's Marvelous Team](../owners/michael.md)
+- **Best Week:** 41.30 - 2026 Wk 4, [dr chapa's rb icu](../owners/varun.md)
 - **Times Drafted:** 6 (first: 2021 R4 P33)
 
 ## Team History
@@ -35,6 +35,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 17 | 16 | 367.70 | 41.00 - 2023 Wk 8 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 17 | 15 | 263.40 | 39.60 - 2024 Wk 8 |
 | 2025 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 17 | 199.50 | 24.20 - 2025 Wk 13 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 15 | 14 | 297.60 | 41.30 - 2026 Wk 4 |
 
 ## Draft History
 
@@ -45,7 +46,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 2 | 12 | [Michael's Marvelous Team](../owners/michael.md) |
 | 2024 | 1 | 2 | [varun's victorious team](../owners/varun.md) |
 | 2025 | 1 | 7 | [Stroud Boys](../owners/tanmay.md) |
-| 2026 | 1 | 9 | [all hail dallas](../owners/varun.md) |
+| 2026 | 1 | 9 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

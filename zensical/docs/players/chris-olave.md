@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Chris Olave has appeared on, seaso
 # Chris Olave
 
 - **Position:** WR
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 7
 
 ## Career Summary
 
-- **Weeks Rostered:** 68 (43 started)
-- **Points in Lineup:** 599.20
+- **Weeks Rostered:** 83 (57 started)
+- **Points in Lineup:** 834.60
 - **Points on the Bench:** 146.40
 - **Best Week:** 36.80 - 2025 Wk 16 (consolation), [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 5 (first: 2022 R12 P120)
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 16 | 6 | 54.90 | 20.60 - 2024 Wk 3 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 1 | 1 | 3.10 | 3.10 - 2024 Wk 1 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 17 | 13 | 229.50 | 36.80 - 2025 Wk 16 (consolation) |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 15 | 14 | 235.40 | 28.20 - 2026 Wk 1 |
 
 ## Draft History
 

@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Kenneth Walker III has appeared on
 # Kenneth Walker III
 
 - **Position:** RB
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 6
 
 ## Career Summary
 
-- **Weeks Rostered:** 68 (45 started)
-- **Points in Lineup:** 576.60
+- **Weeks Rostered:** 83 (56 started)
+- **Points in Lineup:** 827.30
 - **Points on the Bench:** 158.60
-- **Best Week:** 33.60 - 2024 Wk 4, [Jeremy's Neat Team](../owners/jeremy.md)
+- **Best Week:** 36.30 - 2026 Wk 9, [Kaushal's Potatoes](../owners/kaushal.md)
 - **Times Drafted:** 5 (first: 2022 R12 P111)
 
 ## Team History
@@ -30,6 +30,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 17 | 15 | 181.20 | 33.60 - 2024 Wk 4 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 15 | 6 | 68.40 | 20.10 (benched) - 2025 Wk 11 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | RB | 2 | 0 | 0.00 | 25.40 (benched) - 2025 Wk 16 (Semifinal) |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | RB | 15 | 11 | 250.70 | 36.30 - 2026 Wk 9 |
 
 ## Draft History
 

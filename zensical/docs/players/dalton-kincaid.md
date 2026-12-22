@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Dalton Kincaid has appeared on, se
 # Dalton Kincaid
 
 - **Position:** TE
-- **Seasons:** 2023-2025
+- **Seasons:** 2023-present
 - **Fantasy Teams:** 5
 - **Championships:** 1 - 2025 [Jeremy's Neat Team](../owners/jeremy.md) (benched)
 
 ## Career Summary
 
-- **Weeks Rostered:** 49 (20 started)
-- **Points in Lineup:** 171.90
-- **Points on the Bench:** 161.80
-- **Best Week:** 22.10 - 2025 Wk 9, [Jeremy's Neat Team](../owners/jeremy.md)
+- **Weeks Rostered:** 64 (26 started)
+- **Points in Lineup:** 211.00
+- **Points on the Bench:** 242.20
+- **Best Week:** 22.50 - 2026 Wk 2, [Roger That](../owners/pranav.md)
 - **Times Drafted:** 4 (first: 2023 R14 P134)
 
 ## Team History
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | TE | 6 | 6 | 54.80 | 13.10 - 2024 Wk 3 |
 | 2024 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | TE | 1 | 1 | 2.10 | 2.10 - 2024 Wk 1 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | TE | 17 | 4 | 37.50 | 22.10 - 2025 Wk 9 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | TE | 15 | 6 | 39.10 | 22.50 - 2026 Wk 2 |
 
 ## Draft History
 

@@ -113,7 +113,7 @@ description: "Pine Hills FF 2024 draft board."
 | 104 | 9 | Big black big back | [Jake Moody](../players/jake-moody.md) | K |
 | 105 | 9 | Stroud Boys | [Bills](../players/bills.md) | DEF |
 | 106 | 9 | Kaushal's Potatoes | [Brock Bowers](../players/brock-bowers.md) | TE |
-| 107 | 9 | Kamara's a b*tch | [Brian Robinson](../players/brian-robinson.md) | RB |
+| 107 | 9 | Kamara's a b*tch | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB |
 | 108 | 9 | Super Squirrels | [Evan McPherson](../players/evan-mcpherson.md) | K |
 | 109 | 10 | Super Squirrels | [Jayden Reed](../players/jayden-reed.md) | WR |
 | 110 | 10 | Kamara's a b*tch | [Rome Odunze](../players/rome-odunze.md) | WR |

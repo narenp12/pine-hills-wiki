@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Jake Ferguson has appeared on, sea
 # Jake Ferguson
 
 - **Position:** TE
-- **Seasons:** 2023-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2023-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 45 (28 started)
+- **Weeks Rostered:** 50 (28 started)
 - **Points in Lineup:** 297.50
-- **Points on the Bench:** 102.10
+- **Points on the Bench:** 143.30
 - **Best Week:** 23.90 - 2025 Wk 5, [Kaushal's Potatoes](../owners/kaushal.md)
 - **Times Drafted:** 3 (first: 2024 R7 P76)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | TE | 13 | 1 | 4.50 | 15.50 (benched) - 2024 Wk 3 |
 | 2024 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | TE | 4 | 1 | 6.20 | 10.00 (benched) - 2024 Wk 16 (consolation) |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | TE | 17 | 15 | 175.00 | 23.90 - 2025 Wk 5 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | TE | 5 | 0 | 0.00 | 20.30 (benched) - 2026 Wk 2 |
 
 ## Draft History
 

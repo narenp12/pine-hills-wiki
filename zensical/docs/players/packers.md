@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Packers has appeared on, season by
 # Packers
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 10
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 11
 
 ## Career Summary
 
-- **Weeks Rostered:** 80 (69 started)
-- **Points in Lineup:** 498.00
+- **Weeks Rostered:** 90 (79 started)
+- **Points in Lineup:** 576.00
 - **Points on the Bench:** 24.00
 - **Best Week:** 23.00 - 2018 Wk 4, [Curry's legit team](../owners/lokesh.md)
 - **Times Drafted:** 6 (first: 2018 R5 P28)
@@ -40,6 +40,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | DEF | 14 | 13 | 104.00 | 17.00 - 2024 Wk 16 (consolation) |
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | DEF | 1 | 0 | 0.00 | 7.00 (benched) - 2024 Wk 1 |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | DEF | 16 | 15 | 77.00 | 18.00 - 2025 Wk 12 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | DEF | 10 | 10 | 78.00 | 20.00 - 2026 Wk 5 |
 
 ## Draft History
 

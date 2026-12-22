@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Kirk Cousins has appeared on, seas
 # Kirk Cousins
 
 - **Position:** QB
-- **Seasons:** 2018-2024
-- **Fantasy Teams:** 8
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 10
 
 ## Career Summary
 
-- **Weeks Rostered:** 80 (24 started)
-- **Points in Lineup:** 401.80
-- **Points on the Bench:** 758.88
+- **Weeks Rostered:** 88 (27 started)
+- **Points in Lineup:** 434.16
+- **Points on the Bench:** 844.04
 - **Best Week:** 35.36 (benched) - 2024 Wk 5, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 6 (first: 2018 R1 P6)
 
@@ -36,6 +36,9 @@ season: the player was on the roster that won the Final.
 | 2022 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 17 | 7 | 105.98 | 34.40 (benched) - 2022 Wk 15 (Quarterfinal) |
 | 2023 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 17 | 6 | 108.72 | 28.56 (benched) - 2023 Wk 2 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | QB | 14 | 4 | 54.98 | 35.36 (benched) - 2024 Wk 5 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | QB | 5 | 2 | 18.64 | 22.68 (benched) - 2026 Wk 13 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 2 | 1 | 13.72 | 19.52 (benched) - 2026 Wk 6 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 1 | 0 | 0.00 | 15.64 (benched) - 2026 Wk 9 |
 
 ## Draft History
 

@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Matthew Stafford has appeared on, 
 # Matthew Stafford
 
 - **Position:** QB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 - **Championships:** 1 - 2023 [Super Squirrels](../owners/abhinav.md)
 - **Awards:** Team of the Season 2021
 
 ## Career Summary
 
-- **Weeks Rostered:** 80 (40 started)
-- **Points in Lineup:** 806.32
-- **Points on the Bench:** 515.28
+- **Weeks Rostered:** 95 (51 started)
+- **Points in Lineup:** 993.94
+- **Points on the Bench:** 537.16
 - **Best Week:** 30.88 - 2025 Wk 16 (Semifinal), [Roger That](../owners/pranav.md)
 - **Times Drafted:** 7 (first: 2018 R15 P87)
 
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | QB | 17 | 0 | 0.00 | 27.80 (benched) - 2024 Wk 11 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 9 | 9 | 195.28 | 30.88 - 2025 Wk 16 (Semifinal) |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 7 | 2 | 42.24 | 27.40 - 2025 Wk 4 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | QB | 15 | 11 | 187.62 | 27.98 - 2026 Wk 2 |
 
 ## Draft History
 

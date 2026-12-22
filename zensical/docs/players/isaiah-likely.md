@@ -6,16 +6,17 @@ description: "Every Pine Hills fantasy roster Isaiah Likely has appeared on, sea
 # Isaiah Likely
 
 - **Position:** TE
-- **Seasons:** 2022-2024
-- **Fantasy Teams:** 4
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 24 (9 started)
-- **Points in Lineup:** 92.20
-- **Points on the Bench:** 107.60
-- **Best Week:** 26.10 (benched) - 2024 Wk 1, [Joe Sheisty](../owners/anish.md)
+- **Weeks Rostered:** 39 (19 started)
+- **Points in Lineup:** 238.50
+- **Points on the Bench:** 168.60
+- **Best Week:** 32.40 - 2026 Wk 5, [Love Hurts](../owners/lokesh.md)
 - **Times Drafted:** 2 (first: 2024 R15 P175)
+- **Season Position Highs:** TE 2026
 
 ## Team History
 
@@ -29,6 +30,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | TE | 5 | 5 | 72.10 | 19.30 - 2023 Wk 14 |
 | 2023 | [Ken Keenan Kum](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | TE | 1 | 1 | 1.40 | 1.40 - 2023 Wk 1 |
 | 2024 | [Joe Sheisty](../owners/anish.md) | [Anish](../owners/anish.md) | TE | 17 | 2 | 9.30 | 26.10 (benched) - 2024 Wk 1 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | TE | 15 | 10 | 146.30 | 32.40 - 2026 Wk 5 |
 
 ## Draft History
 

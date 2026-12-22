@@ -52,19 +52,19 @@ season. Whoever the cap leaves out stays a candidate. The next class is chosen a
 
 | Player | Pos | Seasons | Lineup Points | Titles | Awards | Score |
 |--------|-----|---------|---------------|--------|--------|-------|
-| [Davante Adams](players/davante-adams.md) | WR | 2018-2025 | 2117.60 | 2 | 4 | 7 |
-| [Jalen Hurts](players/jalen-hurts.md) | QB | 2020-2025 | 1444.90 | 1 | 4 | 7 |
-| [Ja'Marr Chase](players/ja-marr-chase.md) | WR | 2021-2025 | 1416.02 | 1 | 3 | 7 |
-| [Saquon Barkley](players/saquon-barkley.md) | RB | 2018-2025 | 1742.40 | 3 | 3 | 6 |
-| [Travis Kelce](players/travis-kelce.md) | TE | 2018-2025 | 1949.86 | 0 | 4 | 5 |
-| [Tyreek Hill](players/tyreek-hill.md) | WR | 2018-2025 | 1969.70 | 0 | 3 | 5 |
-| [Josh Allen](players/josh-allen.md) | QB | 2018-2025 | 2267.02 | 0 | 2 | 5 |
-| [Lamar Jackson](players/lamar-jackson.md) | QB | 2019-2025 | 2114.08 | 1 | 3 | 4 |
-| [Cooper Kupp](players/cooper-kupp.md) | WR | 2018-2025 | 1420.70 | 1 | 2 | 4 |
-| [Jonathan Taylor](players/jonathan-taylor.md) | RB | 2020-2025 | 1308.60 | 2 | 2 | 4 |
+| [Davante Adams](players/davante-adams.md) | WR | 2018-present | 2219.60 | 2 | 4 | 7 |
+| [Jalen Hurts](players/jalen-hurts.md) | QB | 2020-present | 1527.92 | 1 | 4 | 7 |
+| [Ja'Marr Chase](players/ja-marr-chase.md) | WR | 2021-present | 1691.72 | 1 | 3 | 7 |
+| [Saquon Barkley](players/saquon-barkley.md) | RB | 2018-present | 1772.20 | 3 | 3 | 6 |
+| [Travis Kelce](players/travis-kelce.md) | TE | 2018-present | 2109.46 | 0 | 4 | 5 |
+| [Josh Allen](players/josh-allen.md) | QB | 2018-present | 2581.54 | 0 | 2 | 5 |
+| [Lamar Jackson](players/lamar-jackson.md) | QB | 2019-present | 2194.16 | 1 | 3 | 4 |
+| [Tyreek Hill](players/tyreek-hill.md) | WR | 2018-present | 1969.70 | 0 | 3 | 4 |
+| [Jonathan Taylor](players/jonathan-taylor.md) | RB | 2020-present | 1547.20 | 2 | 2 | 4 |
+| [Cooper Kupp](players/cooper-kupp.md) | WR | 2018-present | 1422.90 | 1 | 2 | 4 |
 | [Dalvin Cook](players/dalvin-cook.md) | RB | 2018-2023 | 1089.80 | 1 | 2 | 4 |
-| [Breece Hall](players/breece-hall.md) | RB | 2022-2025 | 711.56 | 1 | 2 | 4 |
-| [Patrick Mahomes](players/patrick-mahomes.md) | QB | 2018-2025 | 2511.46 | 1 | 1 | 4 |
+| [Breece Hall](players/breece-hall.md) | RB | 2022-present | 790.16 | 1 | 2 | 4 |
+| [Patrick Mahomes](players/patrick-mahomes.md) | QB | 2018-present | 2685.48 | 1 | 1 | 4 |
 | [Harrison Butker](players/harrison-butker.md) | K | 2018-2025 | 970.00 | 3 | 1 | 4 |
 | [2019 Patriots](players/patriots.md) | DEF | 2019 | 220.00 | 0 | 2 | 3 |
 
@@ -72,19 +72,19 @@ season. Whoever the cap leaves out stays a candidate. The next class is chosen a
 
 ### Davante Adams (WR)
 
-- **Seasons:** 2018-2025 (8)
-- **Career Lineup Points:** 2117.60 over 115 starts
-- **Fantasy Teams:** 5
+- **Seasons:** 2018-present (9)
+- **Career Lineup Points:** 2219.60 over 121 starts
+- **Fantasy Teams:** 6
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 2 - 2018 [Curry's legit team](owners/lokesh.md), 2019 [Curry's legit team](owners/lokesh.md)
 - **The Case:** Champion 2018, 2019 · Team of the Season 2018, 2021, 2022, 2025
-- **League Records:** Most Weeks Rostered - 131 weeks
+- **League Records:** Most Weeks Rostered - 146 weeks
 
 ### Jalen Hurts (QB)
 
-- **Seasons:** 2020-2025 (6)
-- **Career Lineup Points:** 1444.90 over 64 starts
-- **Fantasy Teams:** 6
+- **Seasons:** 2020-present (7)
+- **Career Lineup Points:** 1527.92 over 69 starts
+- **Fantasy Teams:** 7
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 1 - 2020 [Roger That](owners/pranav.md)
 - **The Case:** Champion 2020 · MVP 2022, 2024 · Team of the Season 2022, 2024
@@ -92,9 +92,9 @@ season. Whoever the cap leaves out stays a candidate. The next class is chosen a
 
 ### Ja'Marr Chase (WR)
 
-- **Seasons:** 2021-2025 (5)
-- **Career Lineup Points:** 1416.02 over 72 starts
-- **Fantasy Teams:** 7
+- **Seasons:** 2021-present (6)
+- **Career Lineup Points:** 1691.72 over 86 starts
+- **Fantasy Teams:** 8
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 1 - 2021 [varun's victorious team](owners/varun.md)
 - **The Case:** Champion 2021 · MVP 2025 · Finals MVP 2021 · Team of the Season 2025
@@ -103,9 +103,9 @@ season. Whoever the cap leaves out stays a candidate. The next class is chosen a
 
 ### Saquon Barkley (RB)
 
-- **Seasons:** 2018-2025 (8)
-- **Career Lineup Points:** 1742.40 over 103 starts
-- **Fantasy Teams:** 6
+- **Seasons:** 2018-present (9)
+- **Career Lineup Points:** 1772.20 over 109 starts
+- **Fantasy Teams:** 7
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 3 - 2021 [varun's victorious team](owners/varun.md), 2024 [Stroud Boys](owners/tanmay.md), 2025 [Jeremy's Neat Team](owners/jeremy.md)
 - **The Case:** Champion 2021, 2024, 2025 · Team of the Season 2018, 2022, 2025
@@ -113,62 +113,62 @@ season. Whoever the cap leaves out stays a candidate. The next class is chosen a
 
 ### Travis Kelce (TE)
 
-- **Seasons:** 2018-2025 (8)
-- **Career Lineup Points:** 1949.86 over 119 starts
-- **Fantasy Teams:** 7
-- **Inducted:** The Charter Class (2025)
-- **The Case:** Team of the Season 2019, 2020, 2021, 2022
-- **League Records:** Most Weeks Rostered - 131 weeks
-- **Season Position Highs:** TE 2023
-
-### Tyreek Hill (WR)
-
-- **Seasons:** 2018-2025 (8)
-- **Career Lineup Points:** 1969.70 over 104 starts
+- **Seasons:** 2018-present (9)
+- **Career Lineup Points:** 2109.46 over 131 starts
 - **Fantasy Teams:** 8
 - **Inducted:** The Charter Class (2025)
-- **The Case:** Team of the Season 2020, 2022, 2023
-- **League Records:** Highest Week - 57.90 (WR) · Most Weeks Rostered - 131 weeks
-- **Season Position Highs:** WR 2018, 2020, 2021
+- **The Case:** Team of the Season 2019, 2020, 2021, 2022
+- **League Records:** Most Weeks Rostered - 146 weeks
+- **Season Position Highs:** TE 2023
 
 ### Josh Allen (QB)
 
-- **Seasons:** 2018-2025 (8)
-- **Career Lineup Points:** 2267.02 over 97 starts
-- **Fantasy Teams:** 9
+- **Seasons:** 2018-present (9)
+- **Career Lineup Points:** 2581.54 over 110 starts
+- **Fantasy Teams:** 10
 - **Inducted:** The Charter Class (2025)
 - **The Case:** MVP 2023 · Team of the Season 2023
 - **League Records:** Highest-Scoring Benched Player - 51.88 (QB) · Highest QB Week - 44.68
-- **Season Position Highs:** QB 2023, 2025
+- **Season Position Highs:** QB 2023, 2025, 2026
 
 ### Lamar Jackson (QB)
 
-- **Seasons:** 2019-2025 (7)
-- **Career Lineup Points:** 2114.08 over 97 starts
-- **Fantasy Teams:** 7
+- **Seasons:** 2019-present (8)
+- **Career Lineup Points:** 2194.16 over 105 starts
+- **Fantasy Teams:** 8
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 1 - 2019 [Curry's legit team](owners/lokesh.md)
 - **The Case:** Champion 2019 · Team of the Season 2019, 2025 · Newcomer of the Year 2019
 - **Season Position Highs:** QB 2022
 
-### Cooper Kupp (WR)
+### Tyreek Hill (WR)
 
-- **Seasons:** 2018-2025 (8)
-- **Career Lineup Points:** 1420.70 over 81 starts
-- **Fantasy Teams:** 6
+- **Seasons:** 2018-present (9)
+- **Career Lineup Points:** 1969.70 over 104 starts
+- **Fantasy Teams:** 9
 - **Inducted:** The Charter Class (2025)
-- **Championships:** 1 - 2023 [Super Squirrels](owners/abhinav.md)
-- **The Case:** Champion 2023 · MVP 2021 · Team of the Season 2021
+- **The Case:** Team of the Season 2020, 2022, 2023
+- **League Records:** Highest Week - 57.90 (WR)
+- **Season Position Highs:** WR 2018, 2020, 2021
 
 ### Jonathan Taylor (RB)
 
-- **Seasons:** 2020-2025 (6)
-- **Career Lineup Points:** 1308.60 over 72 starts
-- **Fantasy Teams:** 6
+- **Seasons:** 2020-present (7)
+- **Career Lineup Points:** 1547.20 over 86 starts
+- **Fantasy Teams:** 7
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 2 - 2021 [varun's victorious team](owners/varun.md), 2023 [Super Squirrels](owners/abhinav.md)
 - **The Case:** Champion 2021, 2023 · Team of the Season 2020 · Newcomer of the Year 2020
 - **Season Position Highs:** RB 2021
+
+### Cooper Kupp (WR)
+
+- **Seasons:** 2018-present (9)
+- **Career Lineup Points:** 1422.90 over 82 starts
+- **Fantasy Teams:** 7
+- **Inducted:** The Charter Class (2025)
+- **Championships:** 1 - 2023 [Super Squirrels](owners/abhinav.md)
+- **The Case:** Champion 2023 · MVP 2021 · Team of the Season 2021
 
 ### Dalvin Cook (RB)
 
@@ -182,22 +182,22 @@ season. Whoever the cap leaves out stays a candidate. The next class is chosen a
 
 ### Breece Hall (RB)
 
-- **Seasons:** 2022-2025 (4)
-- **Career Lineup Points:** 711.56 over 49 starts
-- **Fantasy Teams:** 3
+- **Seasons:** 2022-present (5)
+- **Career Lineup Points:** 790.16 over 57 starts
+- **Fantasy Teams:** 4
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 1 - 2023 [Super Squirrels](owners/abhinav.md)
 - **The Case:** Champion 2023 · Finals MVP 2023 · Team of the Season 2023
 
 ### Patrick Mahomes (QB)
 
-- **Seasons:** 2018-2025 (8)
-- **Career Lineup Points:** 2511.46 over 112 starts
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present (9)
+- **Career Lineup Points:** 2685.48 over 123 starts
+- **Fantasy Teams:** 8
 - **Inducted:** The Charter Class (2025)
 - **Championships:** 1 - 2022 [Jeremy's Neat Team](owners/jeremy.md)
 - **The Case:** Champion 2022 · Finals MVP 2022
-- **League Records:** Most Weeks Rostered - 131 weeks
+- **League Records:** Most Weeks Rostered - 146 weeks
 - **Season Position Highs:** QB 2020
 
 ### Harrison Butker (K)

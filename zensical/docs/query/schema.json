@@ -260,7 +260,7 @@
           "type": "BOOLEAN"
         }
       ],
-      "row_count": 1230
+      "row_count": 1380
     },
     "player_weeks": {
       "columns": [
@@ -317,7 +317,7 @@
           "type": "BOOLEAN"
         }
       ],
-      "row_count": 19881
+      "row_count": 22251
     },
     "team_seasons": {
       "columns": [

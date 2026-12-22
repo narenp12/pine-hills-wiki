@@ -1964,7 +1964,7 @@ def real_bracket(bracket: dict, seeds: dict[str, int]) -> str:
     for rnd in order:
         lines.append(f'    subgraph {_mermaid_id(rnd)}["{rnd}"]')
         for g in by_round[rnd]:
-            label = "<br>".join(team_line(t) for t in g.get("teams", []))
+            label = "<br>".join(team_line(t) for t in g.get("teams", [])) or "TBD"
             lines.append(f'        {g["id"]}["{label}"]')
         lines.append("    end")
 
@@ -2395,13 +2395,54 @@ def build_player_alias_map(bible: dict) -> dict:
     return alias_map
 
 
+NAME_SUFFIX = re.compile(r"\s+(?:jr|sr|ii|iii|iv|v)\.?$", re.IGNORECASE)
+
+
+def suffix_alias_map(seasons: dict, alias_map: dict) -> dict:
+    """{"Brian Robinson": "Brian Robinson Jr."} for spellings no alias covers.
+
+    Folds only when one suffixed spelling exists and the two share a position,
+    so a father and son on record, or two namesakes, stay apart.
+    """
+    positions: dict = {}
+
+    def note(name, position):
+        if name:
+            name = alias_map.get(name, name)
+            positions.setdefault(name, set()).update({position} - {"", None})
+
+    for season_data in seasons.values():
+        for pick in (season_data.get("draft") or {}).get("draft_results") or []:
+            note(pick.get("player"), pick.get("position"))
+        for week in (season_data.get("weeks") or {}).values():
+            for roster in (week.get("rosters") or {}).values():
+                for player in roster.get("players") or []:
+                    note(player.get("name"), player.get("position"))
+
+    suffixed: dict = {}
+    for name in positions:
+        bare = NAME_SUFFIX.sub("", name)
+        if bare != name:
+            suffixed.setdefault(bare, []).append(name)
+    return {
+        bare: names[0]
+        for bare, names in suffixed.items()
+        if len(names) == 1
+        and bare in positions
+        and positions[bare] & positions[names[0]]
+    }
+
+
 def apply_player_aliases(seasons: dict, bible: dict) -> None:
     """Rewrite every reported player name to its canonical spelling, in place.
 
     Applied once at load, before anything indexes a player, so draft boards,
-    rosters, records and player pages all agree on the name.
+    rosters, records and player pages all agree on the name. The bible's
+    `player_aliases` come first; a missing "Jr." or "III" is folded without one.
     """
     alias_map = build_player_alias_map(bible)
+    folds = suffix_alias_map(seasons, alias_map)
+    alias_map = {name: folds.get(to, to) for name, to in alias_map.items()} | folds
     if not alias_map:
         return
     for season_data in seasons.values():
@@ -2512,7 +2553,13 @@ def gen_season(
         position_week_highs(player_log or [], year=year),
         lambda row: f"Wk {row['week']}, {team_link(row['team'])}",
     )
-    best_pick, biggest_bust = draft_value_awards(season_data)
+    # No draft verdicts for a season without a champion: a one-week lead at
+    # the position is not Best Draft Pick. The page already flags itself
+    # incomplete on the same signal below.
+    if champion == TBD:
+        best_pick, biggest_bust = TBD, TBD
+    else:
+        best_pick, biggest_bust = draft_value_awards(season_data)
 
     # Every player is new in the league's first captured season, so the award
     # does not apply rather than being unrecorded.
@@ -3228,7 +3275,7 @@ def player_draft_line(picks: list) -> str:
 def build_player_awards(
     season_mvps: dict, finals_mvps: dict, all_league: dict,
     newcomers: dict = None, undrafted_awards: dict = None,
-    seasons: dict = None,
+    seasons: dict = None, decided: set = None,
 ) -> dict:
     """{player: {"mvp": [...], "finals": [...], "all_league": [...]}} by year.
 
@@ -3245,8 +3292,11 @@ def build_player_awards(
     undrafted_awards = undrafted_awards or {}
     # Best Draft Pick and Biggest Bust are computed awards like the rest, so the
     # winners carry them on their own pages and into the career leaderboard.
+    # Undecided seasons are skipped: a one-week lead is not a draft verdict.
     best_picks, busts = {}, {}
     for year, season_data in (seasons or {}).items():
+        if decided is not None and year not in decided:
+            continue
         best, bust = draft_value_winners(season_data)
         if best:
             best_picks[year] = [best]
@@ -3406,7 +3456,7 @@ def hall_record_marks(player_log: list) -> dict:
 
 
 def _hall_candidate(name: str, record: dict, awards: dict, marks: list, highs: dict,
-                    year=None, rings: list = None) -> dict:
+                    year=None, rings: list = None, decided: set = None) -> dict:
     """One résumé to judge: a whole career, or a defense's single season.
 
     Passing `year` narrows every credential to that season - the awards won in
@@ -3460,7 +3510,13 @@ def _hall_candidate(name: str, record: dict, awards: dict, marks: list, highs: d
             credentials.append(f"{label} {', '.join(str(y) for y in won)}")
     # A career mark like weeks rostered belongs to no single season, so it is
     # credited to the last one the player played: it was not true before then.
-    last_season = max(years) if years else None
+    # But never to a season without a champion: a live season's first week
+    # must not advance (or delay) a Hall case. A mark that can only credit to
+    # an undecided season credits nowhere until that season decides.
+    if decided is None:
+        last_season = max(years) if years else None
+    else:
+        last_season = max((y for y in years if y in decided), default=None)
     scored.extend(
         (mark["year"] if mark["year"] is not None else last_season,
          HALL_WEIGHT_CREDENTIAL, False)
@@ -3525,7 +3581,7 @@ def hall_ineligible(bible: dict) -> dict:
 
 def hall_of_fame_class(
     player_index: dict, player_awards: dict, record_marks: dict, season_highs: dict,
-    championships: dict = None, ineligible: dict = None,
+    championships: dict = None, ineligible: dict = None, decided: set = None,
 ) -> list:
     """The inductees, best résumé first.
 
@@ -3560,7 +3616,9 @@ def hall_of_fame_class(
             else [None]
         )
         for year in seasons:
-            candidate = _hall_candidate(name, record, awards, marks, highs, year, rings)
+            candidate = _hall_candidate(
+                name, record, awards, marks, highs, year, rings, decided=decided,
+            )
             # A résumé that never met the standard has no qualifying season.
             if candidate["qualified"] is not None:
                 members.append(candidate)
@@ -3587,36 +3645,59 @@ def build_award_book(
     the same dict Stat Search does instead of recomputing any part of it.
     """
     decisive = build_decisive_wins(player_log, game_log)
-    season_mvps = {year: season_mvp(year, decisive) for year in seasons}
-    finals_mvps = {year: finals_mvp(year, player_log, game_log) for year in seasons}
+    # Season awards are handed out only once a season has a champion. A live
+    # season has real games but no finishes: crowning a
+    # Week 1 MVP would enshrine a leader one week into a seventeen-week race.
+    # The champion flag is the same signal the title columns read, via
+    # champ_year, so the pages and the tables agree on which seasons count.
+    # Undecided years get empty lists, which every renderer prints as TBD.
+    decided = {
+        year
+        for year in seasons
+        if str((champ_year(bible, year) or {}).get("champion") or "").strip()
+    }
+    season_mvps = {
+        year: season_mvp(year, decisive) if year in decided else []
+        for year in seasons
+    }
+    finals_mvps = {
+        year: finals_mvp(year, player_log, game_log) if year in decided else []
+        for year in seasons
+    }
     all_league_teams = {
-        year: team_of_the_season(year, seasons[year], decisive) for year in seasons
+        year: team_of_the_season(year, seasons[year], decisive)
+        if year in decided
+        else []
+        for year in seasons
     }
     debuts = league_debut_years(player_log)
     newcomers = {
         year: newcomer_of_the_year(year, decisive, debuts, first_captured)
+        if year in decided
+        else []
         for year in seasons
     }
     undrafted_awards = {
         year: undrafted_player_of_the_year(year, seasons[year], decisive)
+        if year in decided
+        else []
         for year in seasons
     }
     player_awards = build_player_awards(
-        season_mvps, finals_mvps, all_league_teams, newcomers, undrafted_awards, seasons
+        season_mvps, finals_mvps, all_league_teams, newcomers, undrafted_awards,
+        seasons, decided=decided,
     )
     season_position_highs = player_season_highs(player_log)
     championships = build_player_championships(player_log, game_log)
     ineligible = hall_ineligible(bible)
     qualified = hall_of_fame_class(
         player_index, player_awards, hall_record_marks(player_log),
-        season_position_highs, championships, ineligible,
+        season_position_highs, championships, ineligible, decided=decided,
     )
-    # Classes stop at the last season actually played. The upcoming season has a
-    # raw file before a ball is thrown, and inducting a class into it would
-    # enshrine players in a season that has not happened.
-    last_played = max(
-        (year for year in seasons if season_has_games(seasons[year])), default=None
-    )
+    # Classes stop at the last season with a champion. A live season has real
+    # games but no finishes, and inducting a class into it would enshrine
+    # players in a season that has not happened.
+    last_played = max(decided, default=None)
     hall_classes, still_waiting = hall_of_fame_classes(qualified, last_played)
     return {
         "decisive": decisive,
@@ -3634,6 +3715,9 @@ def build_award_book(
         "hall_classes": hall_classes,
         "still_waiting": still_waiting,
         "last_played": last_played,
+        # Seasons with a champion. The pages gate every computed award on
+        # this so a live season's rosters can land while its awards stay TBD.
+        "decided": decided,
     }
 
 
@@ -4300,6 +4384,7 @@ def gen_awards_page(
     all_league_teams: dict,
     player_awards: dict,
     first_season: int,
+    draft_decided: set = None,
 ) -> str:
     """Generate the Awards page: every computed award, by season and by career.
 
@@ -4327,7 +4412,10 @@ def gen_awards_page(
     # is unreadable.
     draft_rows = []
     for year in sorted(seasons, reverse=True):
-        best_pick, biggest_bust = draft_value_awards(seasons[year])
+        if draft_decided is not None and year not in draft_decided:
+            best_pick, biggest_bust = TBD, TBD
+        else:
+            best_pick, biggest_bust = draft_value_awards(seasons[year])
         draft_rows.append(
             f"| {wikilink(f'{year} Season', year)} | {best_pick} | {biggest_bust} |"
         )
@@ -4517,14 +4605,18 @@ captured has no page.
 """
 
 
-def gen_draft_index(seasons: dict, bible: dict, decisive: dict) -> str:
+def gen_draft_index(seasons: dict, bible: dict, decisive: dict, decided: set = None) -> str:
     rows = []
     for year in sorted(seasons, reverse=True):
         season_data = seasons[year] if isinstance(seasons, dict) else {}
         picks = (season_data.get("draft") or {}).get("draft_results") or []
+        if decided is not None and year not in decided:
+            contributor = TBD
+        else:
+            contributor = top_draft_contributor(year, season_data, decisive)
         rows.append(
             f"| {wikilink(f'{year} Draft', year)} | {len(picks) or TBD} "
-            f"| {top_draft_contributor(year, season_data, decisive)} |"
+            f"| {contributor} |"
         )
     md = f"""---
 title: Draft History
@@ -4770,6 +4862,39 @@ Every manager who has reached a bracket. Consolation play is excluded.
 # --------------------------------------------------------------------------- #
 # root index table generator
 # --------------------------------------------------------------------------- #
+def lore_needing_review(bible: dict, decided: set) -> list:
+    """Titles of lore entries whose all-time claims predate the latest champion.
+
+    Lore is hand-written, so "never" and "in eight seasons" go stale as seasons
+    finish. `lore.checked_through` is the last season someone checked them for.
+    """
+    checked = (bible.get("lore") or {}).get("checked_through")
+    if checked is None or not decided or max(decided) <= int(checked):
+        return []
+    claim = re.compile(r"\b(?:captured|eight)\s+seasons\b|\bon\s+record\b", re.IGNORECASE)
+    return [
+        entry["title"]
+        for kind in ("incidents", "curses")
+        for entry in lore_entries(bible, kind)
+        if claim.search(str(entry.get("story") or ""))
+    ]
+
+
+def gen_home_stats(seasons: dict, team_names: int, games: int) -> list[str]:
+    """The home page hero's three figures, counting seasons with a game played."""
+    years = [year for year in seasons if season_has_games(seasons[year])]
+    span = f"{min(years)}-{max(years)}" if years else TBD
+    return [
+        f'    <div class="stat"><span class="num">{number}</span>'
+        f'<span class="cap">{caption}</span></div>'
+        for number, caption in (
+            (len(years), f"Seasons, {span}"),
+            (team_names, "Franchises"),
+            (games, "Matchups Played"),
+        )
+    ]
+
+
 def gen_root_index(years: list[int], bible: dict) -> list[str]:
     """Generate rows for the root index champions table.
     Returns a list of markdown lines, including header and separator.
@@ -4996,7 +5121,9 @@ def main():
 
     # draft index (scoped to real years — avoids broken links to 2018/2019)
     dip = CONTENT / "draft" / "index.md"
-    dip.write_text(dash_normalize(gen_draft_index(seasons, bible, decisive_wins)))
+    dip.write_text(dash_normalize(gen_draft_index(
+        seasons, bible, decisive_wins, decided=award_book["decided"],
+    )))
     print(f"  wrote {dip.relative_to(ROOT)}")
 
     # champions + playoffs (NBA-style)
@@ -5006,6 +5133,7 @@ def main():
             gen_awards_page(
                 seasons, season_mvps, finals_mvps, newcomers, undrafted_awards,
                 all_league_teams, player_awards, first_captured,
+                draft_decided=award_book["decided"],
             )
         )
     )
@@ -5039,7 +5167,7 @@ def main():
     pp.write_text(dash_normalize(gen_playoffs_page(all_years, bible, matchup_stats, owner_aggregates, owner_game_stats, player_log)))
     print(f"  wrote {pp.relative_to(ROOT)}")
 
-    # root index — emit ONLY the champions table, bounded by its markers.
+    # root index — emit ONLY the generated blocks, bounded by their markers.
     #
     # The home page itself is hand-authored and committed in zensical/docs;
     # transform.py splices this fragment into it. Writing the fragment
@@ -5047,16 +5175,28 @@ def main():
     # CONTENT/index.md in place "if it exists", and since the stage directory is
     # built from scratch every run it never did, so the champions table on the
     # home page was frozen at whatever was last committed.
+    stats = gen_home_stats(seasons, len(team_seasons), len(matchup_stats["log"]) // 2)
     rows = gen_root_index(all_years, bible)
     root = CONTENT / "index.md"
     root.write_text(
         dash_normalize(
-            "\n".join(["<!-- champions-table:start -->", *rows, "<!-- champions-table:end -->"])
+            "\n".join([
+                "<!-- home-stats:start -->", *stats, "    <!-- home-stats:end -->", "",
+                "<!-- champions-table:start -->", *rows, "<!-- champions-table:end -->",
+            ])
             + "\n"
         )
     )
-    print(f"  wrote {root.relative_to(ROOT)} (champions table fragment)")
+    print(f"  wrote {root.relative_to(ROOT)} (home page fragments)")
 
+    stale = lore_needing_review(bible, award_book["decided"])
+    if stale:
+        print(
+            f"  ! {max(award_book['decided'])} has a champion, so re-check the all-time "
+            f"claims in raw/bible.yaml lore: {'; '.join(stale)}. Then set "
+            f"lore.checked_through to {max(award_book['decided'])}.",
+            file=sys.stderr,
+        )
 
     print("Done generating Markdown.")
 

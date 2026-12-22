@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Raiders has appeared on, season by
 # Raiders
 
 - **Position:** DEF
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 8
 
 ## Career Summary
 
-- **Weeks Rostered:** 17 (13 started)
-- **Points in Lineup:** 128.00
+- **Weeks Rostered:** 18 (14 started)
+- **Points in Lineup:** 143.00
 - **Points on the Bench:** 13.00
 - **Best Week:** 25.00 - 2023 Wk 15 (Quarterfinal), [Ken Keenan Kum](../owners/lokesh.md)
 - **Times Drafted:** Never drafted (added in-season)
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | DEF | 2 | 2 | 13.00 | 9.00 - 2023 Wk 6 |
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 1 | 0 | 0.00 | 1.00 (benched) - 2023 Wk 17 (Final) |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 1 | 1 | 16.00 | 16.00 - 2025 Wk 6 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | DEF | 1 | 1 | 15.00 | 15.00 - 2026 Wk 1 |
 
 ## Draft History
 

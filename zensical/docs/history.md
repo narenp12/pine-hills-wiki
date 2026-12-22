@@ -20,7 +20,7 @@ captured has no page.
 
 **Pine Hills.** Eight seasons on Yahoo. Every season, franchise, record and award on this wiki is derived from the Yahoo capture of these years.
 
-**Pine Hills V2.** The league moved to Sleeper for 2026, as a new ten-team league rather than a continuation of the Yahoo one. Sleeper publishes a free read-only API, so this era needs no browser capture. The draft is captured; the season has not begun, so 2026 carries a roster and a draft board but no record, finish or champion.
+**Pine Hills V2.** The league moved to Sleeper for 2026, as a new ten-team league rather than a continuation of the Yahoo one. Sleeper publishes a free read-only API, so this era needs no browser capture. A season in progress carries rosters and results; its awards and champion follow the final.
 
 ## Related
 

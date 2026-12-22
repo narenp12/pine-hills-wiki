@@ -6,18 +6,17 @@ description: "Every Pine Hills fantasy roster Alvin Kamara has appeared on, seas
 # Alvin Kamara
 
 - **Position:** RB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 10
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 11
 - **Awards:** Team of the Season 2019
 
 ## Career Summary
 
-- **Weeks Rostered:** 131 (99 started)
+- **Weeks Rostered:** 133 (99 started)
 - **Points in Lineup:** 1816.12
-- **Points on the Bench:** 109.20
+- **Points on the Bench:** 134.60
 - **Best Week:** 56.20 - 2020 Wk 16 (consolation), [Sharman's Scorpions](../owners/sharman.md)
 - **Times Drafted:** 8 (first: 2018 R2 P12)
-- **League Records:** Most Weeks Rostered - 131 weeks
 
 ## Team History
 
@@ -38,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 17 | 12 | 211.60 | 29.30 - 2023 Wk 7 |
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 17 | 14 | 265.30 | 44.00 - 2024 Wk 2 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 17 | 9 | 85.50 | 16.00 - 2025 Wk 2 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 2 | 0 | 0.00 | 22.80 (benched) - 2026 Wk 4 |
 
 ## Draft History
 

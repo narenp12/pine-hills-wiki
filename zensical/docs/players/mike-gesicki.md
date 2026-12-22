@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Mike Gesicki has appeared on, seas
 # Mike Gesicki
 
 - **Position:** TE
-- **Seasons:** 2020-2024
-- **Fantasy Teams:** 5
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 6
 - **Championships:** 1 - 2021 [varun's victorious team](../owners/varun.md) (benched)
 
 ## Career Summary
 
-- **Weeks Rostered:** 32 (7 started)
+- **Weeks Rostered:** 34 (7 started)
 - **Points in Lineup:** 48.70
-- **Points on the Bench:** 226.30
+- **Points on the Bench:** 239.00
 - **Best Week:** 27.00 (benched) - 2020 Wk 2, [Sharman's Scorpions](../owners/sharman.md)
 - **Times Drafted:** 2 (first: 2020 R12 P117)
 
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2021 🏆 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | TE | 17 | 1 | 9.80 | 21.50 (benched) - 2021 Wk 7 |
 | 2022 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | TE | 2 | 1 | 12.80 | 12.80 - 2022 Wk 8 |
 | 2024 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | TE | 1 | 1 | 0.10 | 0.10 - 2024 Wk 4 |
+| 2026 | [Bed Bath & Bijan](../owners/michael.md) | [Michael](../owners/michael.md) | TE | 2 | 0 | 0.00 | 12.70 (benched) - 2026 Wk 3 |
 
 ## Draft History
 

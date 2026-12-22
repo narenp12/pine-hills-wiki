@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Ka'imi Fairbairn has appeared on, 
 # Ka'imi Fairbairn
 
 - **Position:** K
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 
 ## Career Summary
 
-- **Weeks Rostered:** 66 (61 started)
-- **Points in Lineup:** 595.00
-- **Points on the Bench:** 8.00
+- **Weeks Rostered:** 81 (73 started)
+- **Points in Lineup:** 717.00
+- **Points on the Bench:** 32.00
 - **Best Week:** 22.00 - 2018 Wk 15 (Semifinal), [Anish's Awesome Team](../owners/anish.md)
 - **Times Drafted:** 5 (first: 2019 R12 P91)
 - **Playoff Records:** Highest K Week - 22.00
@@ -35,6 +35,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | K | 17 | 17 | 167.00 | 20.00 - 2024 Wk 2 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | K | 11 | 7 | 87.00 | 18.00 - 2025 Wk 5 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | K | 5 | 5 | 61.00 | 18.00 - 2025 Wk 15 (Quarterfinal) |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | K | 15 | 12 | 122.00 | 17.00 - 2026 Wk 5 |
 
 ## Draft History
 
@@ -44,7 +45,7 @@ season: the player was on the roster that won the Final.
 | 2020 | 10 | 95 | [Imagine Losing](../owners/om.md) |
 | 2024 | 9 | 101 | [Jayesh's Great Team](../owners/jayesh.md) |
 | 2025 | 15 | 169 | [Roger That](../owners/pranav.md) |
-| 2026 | 14 | 136 | [CurryMan123](../owners/lokesh.md) |
+| 2026 | 14 | 136 | [Love Hurts](../owners/lokesh.md) |
 
 ## Related
 

@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster J.K. Dobbins has appeared on, seas
 # J.K. Dobbins
 
 - **Position:** RB
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 6
 
 ## Career Summary
 
-- **Weeks Rostered:** 62 (21 started)
+- **Weeks Rostered:** 77 (21 started)
 - **Points in Lineup:** 221.60
-- **Points on the Bench:** 309.00
+- **Points on the Bench:** 388.80
 - **Best Week:** 24.50 - 2024 Wk 9, [Kaushal's Potatoes](../owners/kaushal.md)
 - **Times Drafted:** 7 (first: 2020 R13 P126)
 
@@ -30,6 +30,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 1 | 1 | 11.70 | 11.70 - 2023 Wk 1 |
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | RB | 17 | 9 | 123.00 | 24.50 - 2024 Wk 9 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | RB | 11 | 2 | 16.30 | 15.50 (benched) - 2025 Wk 2 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 15 | 0 | 0.00 | 15.40 (benched) - 2026 Wk 5 |
 
 ## Draft History
 

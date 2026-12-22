@@ -10,8 +10,8 @@ description: "Career record and team names of Varun in the Pine Hills Fantasy Le
 <div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2021-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
-<div class="infobox-row"><div class="label">All-Time</div><div class="value">30-40 (42.9%)</div></div>
-<div class="infobox-row"><div class="label">Points For/Ag.</div><div class="value">8234.84 / 8117.50</div></div>
+<div class="infobox-row"><div class="label">All-Time</div><div class="value">36-48 (42.9%)</div></div>
+<div class="infobox-row"><div class="label">Points For/Ag.</div><div class="value">9833.10 / 9828.66</div></div>
 <div class="infobox-row"><div class="label">Championships</div><div class="value">1 (2021)</div></div>
 </div>
 
@@ -22,19 +22,19 @@ description: "Career record and team names of Varun in the Pine Hills Fantasy Le
 ## Career Summary
 
 - **Championships:** 1 (2021)
-- **Playoff Appearances:** 3 / 5 seasons
-- **Playoff Record:** 4-2
+- **Playoff Appearances:** 4 / 6 seasons
+- **Playoff Record:** 5-2
 - **Best Finish:** 1 (2021)
-- **All-Time Record:** 30-40 (42.9%)
-- **All-Time Points For / Against:** 8234.84 / 8117.50
+- **All-Time Record:** 36-48 (42.9%)
+- **All-Time Points For / Against:** 9833.10 / 9828.66
 
 ## Scoring
 
 | Split | Value |
 |-------|-------|
 | Best Week | 180.24 (2024 Wk 8) |
-| Worst Week | 65.44 (2022 Wk 10) |
-| Average (regular season) | 117.64 |
+| Worst Week | 55.94 (2026 Wk 5) |
+| Average (regular season) | 117.06 |
 | Longest Win Streak | 5 games (2025) |
 
 ## Team Names
@@ -44,7 +44,7 @@ description: "Career record and team names of Varun in the Pine Hills Fantasy Le
 | Team | Seasons | Record |
 |------|---------|--------|
 | varun's victorious team | 2021-2025 | 30-40 |
-| all hail dallas | 2026-present | 0-0 |
+| dr chapa's rb icu | 2026-present | 6-8 |
 
 ## Rivalries
 
@@ -52,11 +52,11 @@ Head-to-head by manager rather than team name, since either side may have rename
 
 | Opponent | H2H Record | Playoffs | Points For / Against | Biggest Rout | Closest Meeting |
 |----------|-----------|----------|----------------------|--------------|-----------------|
-| [Abhinav](abhinav.md) | 3-7 | 1-0 | 1117.18 / 1210.70 | 177.58 - 94.60 (W, 2024 Wk 12) | 95.64 - 98.60 (L, 2023 Wk 14) |
-| [Michael](michael.md) | 7-2 | - | 1195.00 / 955.96 | 145.30 - 71.56 (W, 2024 Wk 13) | 98.02 - 101.96 (L, 2024 Wk 2) |
-| [Naren](naren.md) | 1-7 | - | 868.42 / 1096.36 | 103.90 - 185.70 (L, 2022 Wk 9) | 129.94 - 135.52 (L, 2024 Wk 14) |
-| [Pranav](pranav.md) | 5-3 | - | 934.86 / 974.02 | 73.44 - 156.24 (L, 2023 Wk 11) | 119.42 - 107.34 (W, 2025 Wk 4) |
-| [Sharman](sharman.md) | 4-4 | - | 900.72 / 793.06 | 136.94 - 79.68 (W, 2025 Wk 6) | 129.76 - 130.52 (L, 2022 Wk 12) |
+| [Abhinav](abhinav.md) | 4-8 | 1-0 | 1307.90 / 1438.12 | 177.58 - 94.60 (W, 2024 Wk 12) | 95.64 - 98.60 (L, 2023 Wk 14) |
+| [Naren](naren.md) | 2-9 | 1-0 | 1232.36 / 1534.78 | 103.90 - 185.70 (L, 2022 Wk 9) | 118.14 - 116.56 (W, 2026 Wk 15 (playoffs)) |
+| [Michael](michael.md) | 7-3 | - | 1287.82 / 1066.54 | 145.30 - 71.56 (W, 2024 Wk 13) | 98.02 - 101.96 (L, 2024 Wk 2) |
+| [Pranav](pranav.md) | 6-4 | - | 1203.72 / 1246.42 | 73.44 - 156.24 (L, 2023 Wk 11) | 119.42 - 107.34 (W, 2025 Wk 4) |
+| [Sharman](sharman.md) | 6-4 | - | 1218.68 / 1042.10 | 136.94 - 79.68 (W, 2025 Wk 6) | 129.76 - 130.52 (L, 2022 Wk 12) |
 
 ## Season Log
 
@@ -67,7 +67,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | varun's victorious team | 5-9 | 9 | No |
 | 2024 | varun's victorious team | 8-6 | 3 | Yes |
 | 2025 | varun's victorious team | 9-5 | 7 | Yes |
-| 2026 | all hail dallas | 0-0 | - | - |
+| 2026 | dr chapa's rb icu | 6-8 | 8 | Yes |
 
 ## Related
 

@@ -229,8 +229,7 @@ def load_league() -> tuple[dict, dict]:
     one name. Without it 11 of the 2026 Sleeper picks keep the short spelling
     and their `player_slug` points at a page that was never written --
     "aaron-jones" against the "aaron-jones-sr" the wiki actually holds -- which
-    defeats the only reason the column exists. The weekly rosters escape it
-    solely because 2026 has no captured games yet.
+    defeats the only reason the column exists.
 
     `apply_bible_positions` fills the draft positions no captured roster could,
     from the bible's hand-sourced block: 6 more of the 1,320 picks, taking

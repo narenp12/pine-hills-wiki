@@ -13,9 +13,8 @@ pub mod sleeper;
 use clap::{Parser, ValueEnum};
 use std::path::PathBuf;
 
-/// The Sleeper league id for "Pine Hills V2", the 2026 era of this league.
-/// Recorded here so the id lives in the repo rather than in someone's history.
-pub const PINE_HILLS_SLEEPER_LEAGUE: &str = "1393689200049537024";
+/// Value of a bare `--sleeper-league`: the newest id in selectors.toml.
+pub const LATEST_SLEEPER_LEAGUE: &str = "latest";
 
 /// Shared CLI definition (used by the binary and the lib's browser glue).
 #[derive(Parser)]
@@ -94,11 +93,9 @@ pub struct Cli {
     /// This is the 2026+ "Pine Hills V2" era. It writes a season file the same
     /// way the Yahoo paths do; the Yahoo seasons (2018-2025) are untouched.
     ///
-    /// Pine Hills V2 is league 1393689200049537024, which is what the flag
-    /// defaults to when given no value — the same courtesy `--league-id` does
-    /// for the Yahoo era. A Sleeper league id is stable for one season; a later
-    /// season gets a new id, chained backward by `previous_league_id`.
-    #[arg(long, num_args = 0..=1, default_missing_value = PINE_HILLS_SLEEPER_LEAGUE)]
+    /// With no value it uses the newest id under `[sleeper]` in selectors.toml.
+    /// Sleeper issues a new league id every season; add each one there.
+    #[arg(long, num_args = 0..=1, default_missing_value = LATEST_SLEEPER_LEAGUE)]
     pub sleeper_league: Option<String>,
 
     /// Last week to treat as played, for `--sleeper-league`. Sleeper publishes
@@ -108,8 +105,8 @@ pub struct Cli {
     #[arg(long)]
     pub sleeper_weeks: Option<u32>,
 
-    /// Where to cache Sleeper's ~15 MB player dictionary. Deleting the file
-    /// forces a refresh; Sleeper asks that it be pulled at most once a day.
+    /// Where to cache Sleeper's ~15 MB player dictionary. Refetched
+    /// when over a day old; Sleeper asks that it be pulled at most once a day.
     #[arg(long, default_value = ".cache/sleeper-players-nfl.json")]
     pub sleeper_player_cache: PathBuf,
 

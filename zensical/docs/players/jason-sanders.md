@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Jason Sanders has appeared on, sea
 # Jason Sanders
 
 - **Position:** K
-- **Seasons:** 2020-2024
-- **Fantasy Teams:** 5
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 6
 - **Awards:** Team of the Season 2020
 
 ## Career Summary
 
-- **Weeks Rostered:** 44 (44 started)
-- **Points in Lineup:** 391.00
+- **Weeks Rostered:** 45 (45 started)
+- **Points in Lineup:** 400.00
 - **Points on the Bench:** 0.00
 - **Best Week:** 22.00 - 2023 Wk 16 (consolation), [Michael's Marvelous Team](../owners/michael.md)
 - **Times Drafted:** 3 (first: 2023 R12 P119)
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | K | 13 | 13 | 112.00 | 22.00 - 2023 Wk 16 (consolation) |
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | K | 4 | 4 | 32.00 | 14.00 - 2023 Wk 1 |
 | 2024 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | K | 17 | 17 | 158.00 | 21.00 - 2024 Wk 16 (consolation) |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | K | 1 | 1 | 9.00 | 9.00 - 2026 Wk 15 (Quarterfinal) |
 
 ## Draft History
 

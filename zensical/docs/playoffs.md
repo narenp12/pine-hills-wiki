@@ -10,7 +10,7 @@ The league postseason. The title is decided by the bracket: the regular-season t
 
 ## Format
 
-- **Qualifiers:** 6 teams in 2018, 8 in 2025. The field has not been constant, so bracket membership is read from each season's captured bracket rather than assumed from a seed cutoff.
+- **Qualifiers:** 6 teams in 2018, 8 in 2026. The field has not been constant, so bracket membership is read from each season's captured bracket rather than assumed from a seed cutoff.
 - **Champion:** determined by the playoff bracket, not regular-season standing.
 - **Consolation (Toilet Bowl):** contested by non-qualifiers.
 
@@ -18,7 +18,7 @@ The league postseason. The title is decided by the bracket: the regular-season t
 
 | Year | Playoff Teams | Champion |
 |------|---------------|----------|
-| [2026](seasons/2026-season.md) | _TBD_ | _TBD_ |
+| [2026](seasons/2026-season.md) | 8 | _TBD_ |
 | [2025](seasons/2025-season.md) | 8 | [Jeremy's Neat Team](owners/jeremy.md) |
 | [2024](seasons/2024-season.md) | 8 | [Stroud Boys](owners/tanmay.md) |
 | [2023](seasons/2023-season.md) | 8 | [Super Squirrels](owners/abhinav.md) |
@@ -49,7 +49,7 @@ Bracket games only. Regular-season records are on [Records](records/index.md).
 |--------|--------|-------|------|
 | Highest Playoff Score | [Curry's legit team](owners/lokesh.md) | 187.08 - 136.92 vs [Kaushal's Potatoes](owners/kaushal.md) | 2019 Wk 15 |
 | Lowest Playoff Score | [Super Squirrels](owners/abhinav.md) | 61.88 - 116.74 vs [Kaushal's Potatoes](owners/kaushal.md) | 2024 Wk 15 |
-| Biggest Playoff Blowout | [Roger That](owners/pranav.md) | 77.78 (165.74 - 87.96 vs [Anish's Awesome Team](owners/anish.md)) | 2020 Wk 14 |
+| Biggest Playoff Blowout | [silversur4](owners/abhinav.md) | 84.98 (176.68 - 91.70 vs [Bed Bath & Bijan](owners/michael.md)) | 2026 Wk 15 |
 | Closest Playoff Game | [Big black big back](owners/lokesh.md) | 0.48 (124.18 - 123.70 vs [Save Me](owners/naren.md)) | 2025 Wk 16 |
 | Most Points in a Playoff Loss | [Super Squirrels](owners/abhinav.md) | 158.44 - 162.26 vs [Imagine Losing](owners/om.md) | 2020 Wk 14 |
 | Fewest Points in a Playoff Win | [Save Me](owners/naren.md) | 106.50 - 105.16 vs [Sharman's Scorpions](owners/sharman.md) | 2025 Wk 15 |
@@ -93,8 +93,8 @@ By manager. Rate marks carry their sample size.[^playoffrate]
 
 | Record | Owner | Value |
 |--------|-------|-------|
-| Most Playoff Wins | [Lokesh](owners/lokesh.md) | 9-6 |
-| Most Appearances | [Lokesh](owners/lokesh.md) | 8 |
+| Most Playoff Wins | [Lokesh](owners/lokesh.md) | 10-6 |
+| Most Appearances | [Lokesh](owners/lokesh.md) | 9 |
 | Most Finals | [Lokesh](owners/lokesh.md) | 3 |
 | Best Win% | [Jeremy](owners/jeremy.md) | 85.7% (6-1) |
 | Best Scoring Average | [Om](owners/om.md) | 140.08 pts/game (3 games) |
@@ -106,18 +106,18 @@ Every manager who has reached a bracket. Consolation play is excluded.
 
 | Owner | Record | Win% | Appearances | Finals | Titles | Avg |
 |-------|--------|------|-------------|--------|--------|-----|
-| [Lokesh](owners/lokesh.md) | 9-6 | 60.0% | 8 | 3 | 2 | 133.11 |
+| [Lokesh](owners/lokesh.md) | 10-6 | 62.5% | 9 | 3 | 2 | 133.07 |
+| [Abhinav](owners/abhinav.md) | 7-6 | 53.8% | 8 | 2 | 1 | 128.85 |
 | [Jeremy](owners/jeremy.md) | 6-1 | 85.7% | 3 | 2 | 2 | 125.66 |
-| [Pranav](owners/pranav.md) | 6-5 | 54.5% | 6 | 1 | 1 | 123.27 |
-| [Abhinav](owners/abhinav.md) | 6-6 | 50.0% | 7 | 2 | 1 | 124.86 |
+| [Pranav](owners/pranav.md) | 6-6 | 50.0% | 7 | 1 | 1 | 120.83 |
 | [Tanmay](owners/tanmay.md) | 5-2 | 71.4% | 3 | 1 | 1 | 122.85 |
-| [Varun](owners/varun.md) | 4-2 | 66.7% | 3 | 1 | 1 | 127.91 |
-| [Naren](owners/naren.md) | 4-7 | 36.4% | 7 | 2 | 0 | 124.67 |
-| [Kaushal](owners/kaushal.md) | 3-4 | 42.9% | 4 | 0 | 0 | 124.93 |
+| [Varun](owners/varun.md) | 5-2 | 71.4% | 4 | 1 | 1 | 126.52 |
+| [Kaushal](owners/kaushal.md) | 4-4 | 50.0% | 5 | 0 | 0 | 129.08 |
+| [Naren](owners/naren.md) | 4-8 | 33.3% | 8 | 2 | 0 | 124.00 |
 | [Jayesh](owners/jayesh.md) | 2-1 | 66.7% | 1 | 1 | 0 | 127.26 |
 | [Om](owners/om.md) | 2-1 | 66.7% | 1 | 1 | 0 | 140.08 |
-| [Michael](owners/michael.md) | 2-2 | 50.0% | 2 | 1 | 0 | 124.33 |
-| [Anish](owners/anish.md) | 2-7 | 22.2% | 7 | 1 | 0 | 107.81 |
+| [Michael](owners/michael.md) | 2-3 | 40.0% | 3 | 1 | 0 | 117.81 |
+| [Anish](owners/anish.md) | 2-8 | 20.0% | 8 | 1 | 0 | 108.05 |
 | [sahil](owners/sahil.md) | 1-1 | 50.0% | 1 | 0 | 0 | 114.97 |
 | [Aneesh](owners/aneesh.md) | 0-1 | 0.0% | 1 | 0 | 0 | 103.36 |
 | [Sharman](owners/sharman.md) | 0-6 | 0.0% | 6 | 0 | 0 | 112.10 |

@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Jordan Love has appeared on, seaso
 # Jordan Love
 
 - **Position:** QB
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 7
 
 ## Career Summary
 
-- **Weeks Rostered:** 42 (17 started)
-- **Points in Lineup:** 266.54
-- **Points on the Bench:** 362.26
-- **Best Week:** 31.16 (benched) - 2024 Wk 4, [Jeremy's Neat Team](../owners/jeremy.md)
+- **Weeks Rostered:** 57 (25 started)
+- **Points in Lineup:** 457.58
+- **Points on the Bench:** 466.00
+- **Best Week:** 36.18 - 2026 Wk 9, [Love Hurts](../owners/lokesh.md)
 - **Times Drafted:** 2 (first: 2024 R6 P70)
 
 ## Team History
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | QB | 1 | 0 | 0.00 | 9.92 (benched) - 2023 Wk 14 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | QB | 17 | 9 | 134.40 | 31.16 (benched) - 2024 Wk 4 |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | QB | 17 | 3 | 29.74 | 28.30 (benched) - 2025 Wk 8 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | QB | 15 | 8 | 191.04 | 36.18 - 2026 Wk 9 |
 
 ## Draft History
 

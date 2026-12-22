@@ -14,17 +14,17 @@ Each name is listed against the manager who used it, whose page carries the seas
 
 | Team | Manager | Years | Seasons | Titles |
 |------|---------|-------|---------|--------|
-| all hail dallas | [Varun](../owners/varun.md) | 2026-present | 1 | 0 |
 | Anish's Awesome Team | [Anish](../owners/anish.md) | 2018-2022 | 5 | 0 |
 | anishattarde | [Anish](../owners/anish.md) | 2026-present | 1 | 0 |
 | Aryan's Amazing Team | [Aryan](../owners/aryan.md) | 2020 | 1 | 0 |
 | BBigg MACKS | [Naren](../owners/naren.md) | 2023 | 1 | 0 |
+| Bed Bath & Bijan | [Michael](../owners/michael.md) | 2026-present | 1 | 0 |
 | Big black big back | [Lokesh](../owners/lokesh.md) | 2024-2025 | 2 | 0 |
 | bigbootytan | [Tanmay](../owners/tanmay.md) | 2026-present | 1 | 0 |
 | CHOPSTIX | [sahil](../owners/sahil.md) | 2019-2020 | 2 | 0 |
 | Curry's legit team | [Lokesh](../owners/lokesh.md) | 2018-2019 | 2 | 2 |
-| CurryMan123 | [Lokesh](../owners/lokesh.md) | 2026-present | 1 | 0 |
 | D4rthSi Dragons | [Naren](../owners/naren.md) | 2018 | 1 | 0 |
+| dr chapa's rb icu | [Varun](../owners/varun.md) | 2026-present | 1 | 0 |
 | Hill We Go… Again (feat Kyler) | [Naren](../owners/naren.md) | 2022 | 1 | 0 |
 | I have Hop(e) | [Naren](../owners/naren.md) | 2020 | 1 | 0 |
 | Imagine Losing | [Om](../owners/om.md) | 2020 | 1 | 0 |
@@ -37,8 +37,8 @@ Each name is listed against the manager who used it, whose page carries the seas
 | Kaushal's Potatoes | [Kaushal](../owners/kaushal.md) | 2019-present | 5 | 0 |
 | Ken Keenan Kum | [Lokesh](../owners/lokesh.md) | 2023 | 1 | 0 |
 | L takes only | [Lokesh](../owners/lokesh.md) | 2022 | 1 | 0 |
+| Love Hurts | [Lokesh](../owners/lokesh.md) | 2026-present | 1 | 0 |
 | Michael's Marvelous Team | [Michael](../owners/michael.md) | 2021-2025 | 5 | 0 |
-| micjes71 | [Michael](../owners/michael.md) | 2026-present | 1 | 0 |
 | most likely injured | [Aneesh](../owners/aneesh.md) | 2021 | 1 | 0 |
 | My team is Koo(l) | [Lokesh](../owners/lokesh.md) | 2020 | 1 | 0 |
 | Pukakke NaKupp | [Anish](../owners/anish.md) | 2023 | 1 | 0 |

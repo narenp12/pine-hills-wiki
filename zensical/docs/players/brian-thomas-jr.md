@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Brian Thomas Jr. has appeared on, 
 # Brian Thomas Jr.
 
 - **Position:** WR
-- **Seasons:** 2024-2025
-- **Fantasy Teams:** 2
+- **Seasons:** 2024-present
+- **Fantasy Teams:** 3
 - **Awards:** Biggest Bust 2025
 
 ## Career Summary
 
-- **Weeks Rostered:** 34 (16 started)
+- **Weeks Rostered:** 38 (16 started)
 - **Points in Lineup:** 222.30
-- **Points on the Bench:** 175.30
+- **Points on the Bench:** 200.80
 - **Best Week:** 32.50 - 2024 Wk 15 (Quarterfinal), [Jayesh's Great Team](../owners/jayesh.md)
 - **Times Drafted:** 3 (first: 2024 R10 P116)
 
@@ -28,6 +28,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | WR | 17 | 8 | 136.70 | 32.50 - 2024 Wk 15 (Quarterfinal) |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 17 | 8 | 85.60 | 23.00 - 2025 Wk 6 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | WR | 4 | 0 | 0.00 | 9.70 (benched) - 2026 Wk 4 |
 
 ## Draft History
 

@@ -6,12 +6,12 @@ description: "Every Pine Hills fantasy roster Oronde Gadsden has appeared on, se
 # Oronde Gadsden
 
 - **Position:** TE
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 5 (4 started)
+- **Weeks Rostered:** 6 (5 started)
 - **Points in Lineup:** 40.90
 - **Points on the Bench:** 0.00
 - **Best Week:** 18.70 - 2025 Wk 8, [Save Me](../owners/naren.md)
@@ -26,6 +26,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | TE | 5 | 4 | 40.90 | 18.70 - 2025 Wk 8 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | TE | 1 | 1 | 0.00 | 0.00 - 2026 Wk 3 |
 
 ## Draft History
 

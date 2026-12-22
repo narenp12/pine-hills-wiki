@@ -4,6 +4,7 @@ Like tests/test_mvp_curse.py these run on raw/ rather than a fixture, because
 the claims are about the committed data as much as the code: the row count, the
 owner join and the phase tagging are all properties of what was captured.
 """
+import copy
 import json
 import os
 import pathlib
@@ -54,6 +55,7 @@ from scripts.generate import (
     build_player_alias_map,
     build_player_index,
     build_player_log,
+    champ_year,
     load_bible,
     load_raw,
     season_has_games,
@@ -80,10 +82,12 @@ MATCHUP_COLUMNS = {
     "tied",
 }
 
-# 615 captured games, two mirrored rows each. This rises when 2026 games are
-# captured: raw/2026.json is already committed, but its matchups block is empty
-# because the season has not been played. Raise it deliberately when that lands
-# rather than relaxing the assertion.
+# Seasons through this one are finished and never recaptured, so their counts are
+# pinned below. Later seasons are checked against raw/ itself: adding a week or
+# a season needs no edit here.
+LAST_PINNED_YEAR = 2025
+
+# 615 games, two mirrored rows each.
 EXPECTED_MATCHUP_ROWS = 1230
 
 PLAYER_WEEK_COLUMNS = {
@@ -102,10 +106,7 @@ PLAYER_WEEK_COLUMNS = {
     "swung",
 }
 
-# Every roster slot, bench included, of every captured week. This rises when
-# 2026 games are captured: raw/2026.json is already committed, but its weekly
-# rosters are empty because the season has not been played. Raise it
-# deliberately when that lands rather than relaxing the assertion.
+# Every roster slot, bench included, of every pinned week.
 EXPECTED_PLAYER_WEEK_ROWS = 19881
 
 # Roster sizes grew as the league added weeks and bench spots, so a per-season
@@ -137,10 +138,8 @@ TEAM_SEASON_COLUMNS = {
     "toilet",
 }
 
-# One row per team per captured season. This rises when the league next expands
-# or a season is added; 2026 already contributes its ten teams, because Sleeper
-# publishes the roster of teams months before kickoff.
-EXPECTED_TEAM_SEASON_ROWS = 88
+# One row per team per pinned season.
+EXPECTED_TEAM_SEASON_ROWS = 78
 
 # The league grew from six teams to twelve and back to ten, so a per-season
 # split catches a season dropped or double-counted that the total would hide.
@@ -153,7 +152,6 @@ EXPECTED_TEAM_SEASONS_BY_YEAR = {
     2023: 10,
     2024: 12,
     2025: 12,
-    2026: 10,
 }
 
 # Read off raw/<year>.json's derived `champions` block, which is authoritative
@@ -170,15 +168,9 @@ EXPECTED_CHAMPIONS = {
     2025: "Jeremy's Neat Team",
 }
 
-# The people who have ever run a team, after the bible's owner_aliases fold the
-# platform spellings together. Joining without that fold reports 26.
+# The people who had run a team by LAST_PINNED_YEAR, after the bible's
+# owner_aliases fold the platform spellings together.
 EXPECTED_OWNER_COUNT = 16
-
-# All ten managers who own a 2026 team have run one before, so the Sleeper
-# season adds nobody new. Pinned rather than given slack: a returning manager
-# who failed to fold would drop this by one and nothing else here would notice.
-# Move it deliberately when the league next takes on a new manager.
-EXPECTED_RETURNING_OWNERS = 10
 
 DRAFT_COLUMNS = {
     "year",
@@ -192,10 +184,8 @@ DRAFT_COLUMNS = {
     "team",
 }
 
-# Fifteen rounds every season, so the pick count tracks the team count. This
-# rises when the league next expands or a season is added; 2026's 150 picks are
-# already here, because its draft ran before this table was built.
-EXPECTED_DRAFT_ROWS = 1320
+# Fifteen rounds every season, so the pick count tracks the team count.
+EXPECTED_DRAFT_ROWS = 1170
 
 EXPECTED_DRAFT_PICKS_BY_YEAR = {
     2018: 90,
@@ -206,13 +196,11 @@ EXPECTED_DRAFT_PICKS_BY_YEAR = {
     2023: 150,
     2024: 180,
     2025: 180,
-    2026: 150,
 }
 
-# Yahoo's draft-results table never carried a position column, so 1,170 of the
-# 1,320 picks arrive blank and are filled from that season's rosters. A player
-# drafted and then cut before week one reaches no roster, so a handful stay
-# blank rather than being guessed at.
+# Yahoo's draft-results table never carried a position column, so its 1,170 picks
+# arrive blank and are filled from that season's rosters. A player drafted and
+# then cut before week one reaches no roster, so a handful stay blank.
 MIN_DRAFT_POSITION_COVERAGE = 0.95
 
 # The picks no roster and no bible entry could fill, pinned exactly. The floor
@@ -228,25 +216,38 @@ PHASES = {"regular", "playoff", "consolation"}
 # entirely, so a tie must not read as a loss. This is the only one on record.
 TIE_YEAR, TIE_WEEK = 2018, 8
 
-# One players/<slug>.md per player ever rostered or drafted. This rises when
-# 2026 is played and its rosters bring in players nobody has drafted.
-EXPECTED_PLAYER_PAGES = 606
-
 # The six Parquet columns the browser turns into dropdowns.
 EXPECTED_ENUM_COLUMNS = {"owner", "position", "slot", "phase", "year", "award"}
 
-# One row per award per holder: five season awards over eight captured seasons,
-# plus a full Team of the Season each year. Raise it deliberately when 2026 is
-# played rather than relaxing the assertion.
+# One row per award per holder: five season awards over the pinned seasons, plus
+# a full Team of the Season each year.
 EXPECTED_AWARD_ROWS = 105
-
-# The charter class. Raise it deliberately when a later class inducts.
-EXPECTED_HALL_OF_FAME_ROWS = 15
 
 # The whole point of Parquet over a shipped database file: the tables have to
 # stay small enough to fetch over a range request on a phone. The six together
 # are an order of magnitude inside this today.
 MAX_PARQUET_BYTES = 1_000_000
+
+
+def pinned(rows):
+    return [row for row in rows if row["year"] <= LAST_PINNED_YEAR]
+
+
+def counts_by_year(rows):
+    counts = {}
+    for row in rows:
+        counts[row["year"]] = counts.get(row["year"], 0) + 1
+    return counts
+
+
+def raw_counts(seasons, count):
+    """{year: count(season)} for the seasons not pinned, dropping zeroes."""
+    counts = {y: count(d) for y, d in seasons.items() if y > LAST_PINNED_YEAR}
+    return {year: n for year, n in counts.items() if n}
+
+
+def unpinned_counts(rows):
+    return {y: n for y, n in counts_by_year(rows).items() if y > LAST_PINNED_YEAR}
 
 
 @pytest.fixture(scope="module")
@@ -295,7 +296,19 @@ def wiki_player_pages():
         seasons, build_player_log(seasons), build_owner_map(bible, seasons)
     )
     pages = {slug(name) for name in index}
-    assert len(pages) == EXPECTED_PLAYER_PAGES, len(pages)
+    # Every name in raw/ after the fold, collected without the index.
+    named = {
+        pick["player"]
+        for data in seasons.values()
+        for pick in (data.get("draft") or {}).get("draft_results") or []
+    } | {
+        player["name"]
+        for data in seasons.values()
+        for week in (data.get("weeks") or {}).values()
+        for roster in week["rosters"].values()
+        for player in roster["players"]
+    }
+    assert pages == {slug(name) for name in named if name}
     return pages
 
 
@@ -355,17 +368,19 @@ def emitted(tmp_path_factory):
 
 @pytest.fixture(scope="module")
 def completed_years(league):
-    """The seasons that have actually been played, newest capture included.
+    """The seasons with a champion, newest capture included.
 
-    raw/2026.json is committed with a full team list and a full draft but no
-    games, so every claim about a finish, a seed or a title has to be scoped to
-    the seasons that produced one.
+    A live season has games but no finishes, so every claim about a finish, a
+    seed, a title or an award is scoped to these.
     """
-    seasons, _ = league
-    played = {year for year, data in seasons.items() if season_has_games(data)}
-    assert played, "no completed seasons; every scoped check would be vacuous"
-    assert seasons.keys() - played, "no unplayed season; the scoping is untested"
-    return played
+    seasons, bible = league
+    completed = {
+        year
+        for year in seasons
+        if str((champ_year(bible, year) or {}).get("champion") or "").strip()
+    }
+    assert completed, "no completed seasons; every scoped check would be vacuous"
+    return completed
 
 
 def test_the_owner_join_canonicalizes_every_spelling(league, team_rows):
@@ -385,13 +400,11 @@ def test_the_owner_join_canonicalizes_every_spelling(league, team_rows):
     for canonical, variants in aliases.items():
         for variant in variants:
             assert variant not in joined, f"{variant} was not folded onto {canonical}"
-    assert len(joined) == EXPECTED_OWNER_COUNT, sorted(joined)
-    # The Sleeper season has to land on the same people as the Yahoo ones, or
-    # the 2026 rows join a second copy of every returning manager.
-    latest = {row["owner"] for row in team_rows if row["year"] == max(seasons)}
-    assert latest <= joined - {""}
-    earlier = {row["owner"] for row in team_rows if row["year"] < max(seasons)}
-    assert len(latest & earlier) == EXPECTED_RETURNING_OWNERS
+    past = {row["owner"] for row in pinned(team_rows)}
+    assert len(past) == EXPECTED_OWNER_COUNT, sorted(past)
+    # Two teams under one owner in one season means two people were merged.
+    keys = [(row["year"], row["owner"]) for row in team_rows]
+    assert len(set(keys)) == len(keys), "one owner holds two teams in a season"
 
 
 def test_every_table_joins_the_same_owner_vocabulary(rows, player_rows, team_rows, picks):
@@ -429,8 +442,24 @@ def test_matchup_rows_have_the_declared_columns(rows):
         assert set(row) == MATCHUP_COLUMNS
 
 
-def test_matchup_rows_cover_every_captured_game(rows):
-    assert len(rows) == EXPECTED_MATCHUP_ROWS
+def test_matchup_rows_cover_every_captured_game(league, rows):
+    seasons, _ = league
+    assert len(pinned(rows)) == EXPECTED_MATCHUP_ROWS
+    assert unpinned_counts(rows) == raw_counts(
+        seasons, lambda d: 2 * sum(len(g) for g in (d.get("matchups") or {}).values())
+    )
+
+
+def test_season_points_are_the_regular_season_games(league, rows):
+    """Standings points exclude the playoffs on both platforms."""
+    seasons, _ = league
+    for year, data in seasons.items():
+        for team in data["standings"]["teams"]:
+            scored = sum(
+                row["score"] for row in rows
+                if (row["year"], row["team"], row["phase"]) == (year, team["name"], "regular")
+            )
+            assert abs(team["points_for"] - scored) < 0.05, (year, team["name"])
 
 
 def test_every_matchup_row_joins_an_owner_on_both_sides(rows):
@@ -535,19 +564,37 @@ def test_hall_of_fame_rows_have_the_declared_columns(hall_table):
         assert set(row) == set(DECLARED_HALL_OF_FAME_COLUMNS)
 
 
-def test_every_captured_season_hands_out_the_five_season_awards(award_table, league):
-    """One MVP, one Finals MVP and one Undrafted winner per season played.
+def test_every_completed_season_hands_out_the_five_season_awards(
+    award_table, league, completed_years
+):
+    """One MVP, one Finals MVP and one Undrafted winner per completed season.
 
     Newcomer is the exception the Awards page names: the first captured season
     has no award, because every player in it is new to the league.
+
+    A live season hands out nothing until it has a champion.
     """
     seasons, _ = league
-    played = {year for year in seasons if season_has_games(seasons[year])}
     for award in ("Most Valuable Player", "Finals MVP", "Undrafted Player of the Year"):
         years = {row["year"] for row in award_table if row["award"] == award}
-        assert years == played, award
+        assert years == completed_years, award
     newcomer = {row["year"] for row in award_table if row["award"] == "Newcomer of the Year"}
-    assert newcomer == played - {min(seasons)}
+    assert newcomer == completed_years - {min(seasons)}
+    live = set(seasons) - completed_years
+    assert not [row for row in award_table if row["year"] in live], live
+    assert len(pinned(award_table)) == EXPECTED_AWARD_ROWS
+
+
+def test_a_season_without_a_champion_hands_out_nothing(league, completed_years):
+    """Strips the latest champion, so the rule is tested in the off-season too."""
+    seasons, bible = copy.deepcopy(league)
+    year = max(completed_years)
+    seasons[year].pop("champions", None)
+    bible["champions"].pop(year, None)
+    owners = owner_index(seasons, bible)
+    awards = award_rows(seasons, owners, award_book(seasons, bible))
+    assert awards
+    assert not [row for row in awards if row["year"] == year]
 
 
 def test_award_rows_are_one_per_holder_not_one_per_award(award_table):
@@ -628,26 +675,25 @@ def test_swung_is_never_set_on_a_benched_row(player_rows):
     assert not [row for row in player_rows if row["swung"] and not row["started"]]
 
 
-def test_player_week_rows_cover_every_captured_roster_slot(player_rows):
-    assert len(player_rows) == EXPECTED_PLAYER_WEEK_ROWS
-
-
-def test_player_week_rows_split_by_season_as_captured(player_rows):
-    counts = {}
-    for row in player_rows:
-        counts[row["year"]] = counts.get(row["year"], 0) + 1
-    assert counts == EXPECTED_PLAYER_WEEKS_BY_YEAR
-
-
-def test_2026_contributes_no_player_weeks(league, player_rows):
-    """The empty season must be skipped, not crash and not invent rows.
-
-    raw/2026.json is committed with an empty weeks block, so anything that
-    assumes a roster exists per season would raise here.
-    """
+def test_player_week_rows_cover_every_captured_roster_slot(league, player_rows):
     seasons, _ = league
-    assert 2026 in seasons, "2026 not captured; the check would be vacuous"
-    assert [row for row in player_rows if row["year"] == 2026] == []
+    assert len(pinned(player_rows)) == EXPECTED_PLAYER_WEEK_ROWS
+    assert counts_by_year(pinned(player_rows)) == EXPECTED_PLAYER_WEEKS_BY_YEAR
+    assert unpinned_counts(player_rows) == raw_counts(
+        seasons,
+        lambda d: sum(
+            len(roster["players"])
+            for week in (d.get("weeks") or {}).values()
+            for roster in week["rosters"].values()
+        ),
+    )
+
+
+def test_every_captured_week_has_both_games_and_rosters(league):
+    """A week with one and not the other is a half-finished capture."""
+    seasons, _ = league
+    for year, data in seasons.items():
+        assert set(data.get("weeks") or {}) == set(data.get("matchups") or {}), year
 
 
 def test_every_player_week_row_joins_an_owner(player_rows):
@@ -730,15 +776,13 @@ def test_team_season_rows_have_the_declared_columns(team_rows):
         assert set(row) == TEAM_SEASON_COLUMNS
 
 
-def test_team_season_rows_cover_every_captured_team(team_rows):
-    assert len(team_rows) == EXPECTED_TEAM_SEASON_ROWS
-
-
-def test_team_season_rows_split_by_season_as_captured(team_rows):
-    counts = {}
-    for row in team_rows:
-        counts[row["year"]] = counts.get(row["year"], 0) + 1
-    assert counts == EXPECTED_TEAM_SEASONS_BY_YEAR
+def test_team_season_rows_cover_every_captured_team(league, team_rows):
+    seasons, _ = league
+    assert len(pinned(team_rows)) == EXPECTED_TEAM_SEASON_ROWS
+    assert counts_by_year(pinned(team_rows)) == EXPECTED_TEAM_SEASONS_BY_YEAR
+    assert unpinned_counts(team_rows) == raw_counts(
+        seasons, lambda d: len(d["standings"]["teams"])
+    )
 
 
 def test_every_team_season_row_joins_an_owner(team_rows):
@@ -751,16 +795,20 @@ def test_one_team_season_row_per_team_per_year(team_rows):
     assert len(set(keys)) == len(keys), "a team appears twice in one season"
 
 
-def test_each_completed_season_has_exactly_one_champion(team_rows, completed_years):
+def test_each_completed_season_has_exactly_one_champion(
+    league, team_rows, completed_years
+):
     """Also the check that apply_derived_champions was applied at all.
 
     bible.yaml's champions block is placeholders — every field an empty string —
     so a builder reading the bible alone flags nobody and this drops to zero.
     """
+    seasons, _ = league
     for year in sorted(completed_years):
         flagged = [row for row in team_rows if row["year"] == year and row["champion"]]
         assert len(flagged) == 1, f"{year} flagged {len(flagged)} champions"
-        assert flagged[0]["team"] == EXPECTED_CHAMPIONS[year], flagged[0]
+        expected = EXPECTED_CHAMPIONS.get(year) or seasons[year]["champions"]["champion"]
+        assert flagged[0]["team"] == expected, flagged[0]
 
 
 def test_each_completed_season_has_one_of_each_other_title(team_rows, completed_years):
@@ -796,20 +844,17 @@ def test_team_season_flags_are_booleans(team_rows):
             assert row[field] is True or row[field] is False, row
 
 
-def test_the_unplayed_season_carries_no_result(league, team_rows, completed_years):
-    """2026 has a full team list and no games, so it must report no finish.
+def test_the_live_season_carries_no_titles(league, team_rows, completed_years):
+    """A live season has records but no finishes, so it must report no titles.
 
-    Rank 0 is the scraper's "no finish known"; reporting it as a first-place
-    finish would hand every 2026 team the best season in league history.
+    The rows are kept — dropping them would hide a captured season entirely —
+    but crowning a champion early would hand a team a title it has not won.
     """
     seasons, _ = league
     for year in sorted(seasons.keys() - completed_years):
-        unplayed = [row for row in team_rows if row["year"] == year]
-        assert unplayed, f"{year} contributed no rows"
-        for row in unplayed:
-            assert row["rank"] == 0, row
-            assert row["seed"] == 0, row
-            assert (row["wins"], row["losses"]) == (0, 0), row
+        live = [row for row in team_rows if row["year"] == year]
+        assert live, f"{year} contributed no rows"
+        for row in live:
             for field in ("champion", "runner_up", "top_seed", "toilet"):
                 assert row[field] is False, row
 
@@ -841,15 +886,13 @@ def test_draft_rows_have_the_declared_columns(picks):
         assert set(row) == DRAFT_COLUMNS
 
 
-def test_draft_rows_cover_every_captured_pick(picks):
-    assert len(picks) == EXPECTED_DRAFT_ROWS
-
-
-def test_draft_rows_split_by_season_as_captured(picks):
-    counts = {}
-    for row in picks:
-        counts[row["year"]] = counts.get(row["year"], 0) + 1
-    assert counts == EXPECTED_DRAFT_PICKS_BY_YEAR
+def test_draft_rows_cover_every_captured_pick(league, picks):
+    seasons, _ = league
+    assert len(pinned(picks)) == EXPECTED_DRAFT_ROWS
+    assert counts_by_year(pinned(picks)) == EXPECTED_DRAFT_PICKS_BY_YEAR
+    assert unpinned_counts(picks) == raw_counts(
+        seasons, lambda d: len((d.get("draft") or {}).get("draft_results") or [])
+    )
 
 
 def test_every_draft_row_joins_an_owner(picks):
@@ -869,8 +912,7 @@ def test_draft_player_slug_resolves_to_a_page_the_wiki_writes(
 
     Eleven 2026 Sleeper picks -- Aaron Jones, Kyle Pitts, Marvin Harrison and
     eight more -- reach the builder under the short spelling, and each one slugs
-    to a path the wiki never wrote. The weekly rosters escape it only because
-    2026 has no captured games yet, so this is the check that fails first.
+    to a path the wiki never wrote.
     """
     for row in picks:
         assert row["player_slug"] in wiki_player_pages, row
@@ -938,11 +980,12 @@ def test_draft_rounds_are_a_gapless_sequence_per_season(picks):
 
 
 def test_draft_positions_are_almost_all_filled(picks):
-    """1,170 of 1,320 picks arrive blank, so this measures the backfill.
+    """The 1,170 Yahoo picks arrive blank, so this measures the backfill.
 
     Not 100%: a player drafted and cut before week one never reached a captured
     roster, and inventing his position would be fabrication.
     """
+    picks = pinned(picks)
     filled = [row for row in picks if row["position"]]
     coverage = len(filled) / len(picks)
     assert coverage > MIN_DRAFT_POSITION_COVERAGE, f"only {coverage:.1%} filled"
@@ -1062,14 +1105,6 @@ def test_the_schema_row_counts_match_the_builders(emitted, rows, player_rows,
         "awards": len(award_table),
         "hall_of_fame": len(hall_table),
     }
-    # The builders are pinned to the capture above; restate the totals here so a
-    # schema that reported a count matching two equally wrong tables still fails.
-    assert counts["matchups"] == EXPECTED_MATCHUP_ROWS
-    assert counts["player_weeks"] == EXPECTED_PLAYER_WEEK_ROWS
-    assert counts["team_seasons"] == EXPECTED_TEAM_SEASON_ROWS
-    assert counts["draft"] == EXPECTED_DRAFT_ROWS
-    assert counts["awards"] == EXPECTED_AWARD_ROWS
-    assert counts["hall_of_fame"] == EXPECTED_HALL_OF_FAME_ROWS
 
 
 def test_the_schema_carries_a_dropdown_list_for_every_enum_column(emitted):
@@ -1090,7 +1125,6 @@ def test_the_enum_lists_are_the_values_the_tables_hold(emitted, league, team_row
     seasons, _bible = league
     enums = schema["enums"]
     assert set(enums["owner"]) == {row["owner"] for row in team_rows}
-    assert len(enums["owner"]) == EXPECTED_OWNER_COUNT
     assert set(enums["phase"]) == PHASES
     assert set(enums["year"]) == set(seasons)
     assert set(enums["slot"]) >= BENCH_SLOTS

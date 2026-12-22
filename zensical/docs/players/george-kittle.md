@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster George Kittle has appeared on, sea
 # George Kittle
 
 - **Position:** TE
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 10
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 11
 
 ## Career Summary
 
-- **Weeks Rostered:** 129 (87 started)
-- **Points in Lineup:** 1255.70
-- **Points on the Bench:** 196.90
+- **Weeks Rostered:** 144 (99 started)
+- **Points in Lineup:** 1433.70
+- **Points on the Bench:** 218.10
 - **Best Week:** 40.10 - 2020 Wk 4, [Imagine Losing](../owners/om.md)
 - **Times Drafted:** 8 (first: 2019 R3 P20)
 
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | TE | 17 | 16 | 203.20 | 27.70 - 2023 Wk 5 |
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | TE | 17 | 16 | 231.90 | 24.80 - 2024 Wk 8 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | TE | 17 | 10 | 153.60 | 24.70 - 2025 Wk 11 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | TE | 15 | 12 | 178.00 | 26.20 - 2026 Wk 3 |
 
 ## Draft History
 

@@ -6,17 +6,18 @@ description: "Every Pine Hills fantasy roster Steelers has appeared on, season b
 # Steelers
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 12
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 14
 - **Championships:** 1 - 2025 [Jeremy's Neat Team](../owners/jeremy.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 78 (56 started)
-- **Points in Lineup:** 446.00
+- **Weeks Rostered:** 88 (66 started)
+- **Points in Lineup:** 548.00
 - **Points on the Bench:** 176.00
-- **Best Week:** 26.00 (benched) - 2023 Wk 2, [Roger That](../owners/pranav.md)
+- **Best Week:** 28.00 - 2026 Wk 12, [Bed Bath & Bijan](../owners/michael.md)
 - **Times Drafted:** 6 (first: 2020 R8 P73)
+- **Season Position Highs:** DEF 2026
 
 ## Team History
 
@@ -45,6 +46,8 @@ season: the player was on the roster that won the Final.
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | DEF | 7 | 7 | 44.00 | 16.00 - 2025 Wk 3 |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | DEF | 5 | 3 | 36.00 | 21.00 - 2025 Wk 11 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | DEF | 1 | 1 | 10.00 | 10.00 - 2025 Wk 17 (Final) |
+| 2026 | [Bed Bath & Bijan](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 9 | 9 | 82.00 | 28.00 - 2026 Wk 12 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 1 | 1 | 20.00 | 20.00 - 2026 Wk 1 |
 
 ## Draft History
 

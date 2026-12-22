@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster David Montgomery has appeared on, 
 # David Montgomery
 
 - **Position:** RB
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 9
 
 ## Career Summary
 
-- **Weeks Rostered:** 117 (50 started)
-- **Points in Lineup:** 711.94
-- **Points on the Bench:** 618.80
+- **Weeks Rostered:** 132 (55 started)
+- **Points in Lineup:** 757.44
+- **Points on the Bench:** 649.00
 - **Best Week:** 34.10 (benched) - 2023 Wk 4, [Jeremy's Neat Team](../owners/jeremy.md)
 - **Times Drafted:** 8 (first: 2019 R7 P49)
 
@@ -34,6 +34,8 @@ season: the player was on the roster that won the Final.
 | 2023 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 17 | 11 | 149.70 | 34.10 (benched) - 2023 Wk 4 |
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 17 | 9 | 133.52 | 24.50 (benched) - 2024 Wk 11 |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 17 | 6 | 85.92 | 29.40 - 2025 Wk 3 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 10 | 0 | 0.00 | 15.40 (benched) - 2026 Wk 11 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | RB | 5 | 5 | 45.50 | 28.90 - 2026 Wk 1 |
 
 ## Draft History
 
@@ -46,7 +48,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 10 | 91 | [Jeremy's Neat Team](../owners/jeremy.md) |
 | 2024 | 5 | 60 | [Super Squirrels](../owners/abhinav.md) |
 | 2025 | 5 | 58 | [Big black big back](../owners/lokesh.md) |
-| 2026 | 5 | 49 | [all hail dallas](../owners/varun.md) |
+| 2026 | 5 | 49 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

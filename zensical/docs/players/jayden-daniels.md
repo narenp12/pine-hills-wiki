@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Jayden Daniels has appeared on, se
 # Jayden Daniels
 
 - **Position:** QB
-- **Seasons:** 2024-2025
-- **Fantasy Teams:** 3
+- **Seasons:** 2024-present
+- **Fantasy Teams:** 4
 - **Championships:** 1 - 2024 [Stroud Boys](../owners/tanmay.md)
 - **Awards:** Newcomer of the Year 2024
 
 ## Career Summary
 
-- **Weeks Rostered:** 27 (24 started)
-- **Points in Lineup:** 477.88
-- **Points on the Bench:** 0.00
+- **Weeks Rostered:** 42 (28 started)
+- **Points in Lineup:** 533.36
+- **Points on the Bench:** 138.48
 - **Best Week:** 36.42 - 2024 Wk 16 (Semifinal), [Stroud Boys](../owners/tanmay.md)
 - **Times Drafted:** 3 (first: 2024 R7 P81)
 
@@ -30,6 +30,7 @@ season: the player was on the roster that won the Final.
 | 2024 🏆 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | QB | 17 | 17 | 360.60 | 36.42 - 2024 Wk 16 (Semifinal) |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 9 | 6 | 113.56 | 22.64 - 2025 Wk 6 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 1 | 1 | 3.72 | 3.72 - 2025 Wk 14 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | QB | 15 | 4 | 55.48 | 32.26 (benched) - 2026 Wk 5 |
 
 ## Draft History
 

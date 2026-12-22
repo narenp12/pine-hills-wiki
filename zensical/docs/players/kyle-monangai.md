@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Kyle Monangai has appeared on, sea
 # Kyle Monangai
 
 - **Position:** RB
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 7 (6 started)
+- **Weeks Rostered:** 22 (6 started)
 - **Points in Lineup:** 63.60
-- **Points on the Bench:** 2.40
-- **Best Week:** 22.80 - 2025 Wk 9, [Super Squirrels](../owners/abhinav.md)
+- **Points on the Bench:** 116.30
+- **Best Week:** 28.00 (benched) - 2026 Wk 4, [bigbootytan](../owners/tanmay.md)
 - **Times Drafted:** 1 (first: 2026 R10 P100)
 
 ## Team History
@@ -26,6 +26,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 7 | 6 | 63.60 | 22.80 - 2025 Wk 9 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 15 | 0 | 0.00 | 28.00 (benched) - 2026 Wk 4 |
 
 ## Draft History
 

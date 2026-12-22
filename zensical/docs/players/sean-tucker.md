@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Sean Tucker has appeared on, seaso
 # Sean Tucker
 
 - **Position:** RB
-- **Seasons:** 2025
-- **Fantasy Teams:** 2
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 3
 
 ## Career Summary
 
-- **Weeks Rostered:** 8 (3 started)
-- **Points in Lineup:** 20.80
+- **Weeks Rostered:** 9 (4 started)
+- **Points in Lineup:** 42.10
 - **Points on the Bench:** 30.50
-- **Best Week:** 15.20 - 2025 Wk 8, [Sharman's Scorpions](../owners/sharman.md)
+- **Best Week:** 21.30 - 2026 Wk 15 (Quarterfinal), [silversur4](../owners/abhinav.md)
 - **Times Drafted:** Never drafted (added in-season)
 
 ## Team History
@@ -27,6 +27,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | RB | 6 | 2 | 5.60 | 10.90 (benched) - 2025 Wk 15 (Quarterfinal) |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | RB | 2 | 1 | 15.20 | 15.20 - 2025 Wk 8 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 1 | 1 | 21.30 | 21.30 - 2026 Wk 15 (Quarterfinal) |
 
 ## Draft History
 

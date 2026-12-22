@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Cooper Kupp has appeared on, seaso
 # Cooper Kupp
 
 - **Position:** WR
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 7
 - **Championships:** 1 - 2023 [Super Squirrels](../owners/abhinav.md)
 - **Awards:** MVP 2021 · Team of the Season 2021
 
 ## Career Summary
 
-- **Weeks Rostered:** 123 (81 started)
-- **Points in Lineup:** 1420.70
-- **Points on the Bench:** 160.50
+- **Weeks Rostered:** 126 (82 started)
+- **Points in Lineup:** 1422.90
+- **Points on the Bench:** 184.30
 - **Best Week:** 37.60 - 2021 Wk 7, [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 7 (first: 2019 R9 P68)
 
@@ -35,6 +35,7 @@ season: the player was on the roster that won the Final.
 | 2023 🏆 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 17 | 11 | 138.90 | 27.80 - 2023 Wk 6 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | WR | 17 | 12 | 175.00 | 32.00 - 2024 Wk 1 |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 17 | 4 | 39.60 | 16.00 - 2025 Wk 2 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | WR | 3 | 1 | 2.20 | 16.60 (benched) - 2026 Wk 15 (consolation) |
 
 ## Draft History
 

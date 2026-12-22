@@ -26,7 +26,7 @@
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
-import { readdirSync } from "node:fs";
+import { readdirSync, rmSync } from "node:fs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const stage = resolve(root, "zensical", ".stage");
@@ -65,6 +65,8 @@ function rawHasData() {
 }
 
 if (rawHasData()) {
+  // Start empty: a page left from an earlier build would be published again.
+  rmSync(stage, { recursive: true, force: true });
   console.log("[build] 1/4 generate.py ->", stage);
   uvRun(["python", "scripts/generate.py"], {
     cwd: root,

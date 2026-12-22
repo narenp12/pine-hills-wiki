@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Deebo Samuel Sr. has appeared on, 
 # Deebo Samuel Sr.
 
 - **Position:** WR
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 6
 - **Awards:** Best Draft Pick 2021
 
 ## Career Summary
 
-- **Weeks Rostered:** 87 (58 started)
-- **Points in Lineup:** 873.70
-- **Points on the Bench:** 312.40
+- **Weeks Rostered:** 102 (61 started)
+- **Points in Lineup:** 929.30
+- **Points on the Bench:** 429.30
 - **Best Week:** 41.80 - 2023 Wk 13, [Stroud Boys](../owners/tanmay.md)
 - **Times Drafted:** 7 (first: 2020 R9 P84)
 
@@ -32,6 +32,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 10 | 207.90 | 41.80 - 2023 Wk 13 |
 | 2024 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | WR | 17 | 17 | 206.90 | 25.90 - 2024 Wk 6 |
 | 2025 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 11 | 113.20 | 27.60 (benched) - 2025 Wk 1 |
+| 2026 | [Bed Bath & Bijan](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 15 | 3 | 55.60 | 30.00 (benched) - 2026 Wk 10 |
 
 ## Draft History
 
@@ -43,7 +44,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 5 | 42 | [Stroud Boys](../owners/tanmay.md) |
 | 2024 | 3 | 28 | [Roger That](../owners/pranav.md) |
 | 2025 | 9 | 103 | [Stroud Boys](../owners/tanmay.md) |
-| 2026 | 14 | 139 | [micjes71](../owners/michael.md) |
+| 2026 | 14 | 139 | [Bed Bath & Bijan](../owners/michael.md) |
 
 ## Related
 

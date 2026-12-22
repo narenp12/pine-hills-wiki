@@ -304,7 +304,7 @@ Post-draft and end-of-season lineups as the league's platform recorded them. Ben
     | K | [Daniel Carlson](../players/daniel-carlson.md) | K | 12.00 |
     | DEF | [Bills](../players/bills.md) | DEF | 0.00 |
     | BN | [J.K. Dobbins](../players/j-k-dobbins.md) | RB | 9.30 |
-    | BN | [Brian Robinson](../players/brian-robinson.md) | RB | 8.70 |
+    | BN | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB | 8.70 |
     | BN | [Commanders](../players/commanders.md) | DEF | 5.00 |
     | BN | [George Pickens](../players/george-pickens.md) | WR | 4.90 |
     | BN | [Devin Singletary](../players/devin-singletary.md) | RB | 0.00 |
@@ -370,7 +370,7 @@ Post-draft and end-of-season lineups as the league's platform recorded them. Ben
     | BN | [Chris Godwin Jr.](../players/chris-godwin-jr.md) | WR | 6.50 |
     | BN | [Darnell Mooney](../players/darnell-mooney.md) | WR | 1.80 |
     | BN | [George Pickens](../players/george-pickens.md) | WR | 1.30 |
-    | IR | [Brian Robinson](../players/brian-robinson.md) | RB | 0.00 |
+    | IR | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB | 0.00 |
     | BN | [James Cook III](../players/james-cook-iii.md) | RB | -1.80 |
 
     **End of season - week 17**

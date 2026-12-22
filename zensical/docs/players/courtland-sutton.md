@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Courtland Sutton has appeared on, 
 # Courtland Sutton
 
 - **Position:** WR
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 9
 
 ## Career Summary
 
-- **Weeks Rostered:** 90 (50 started)
+- **Weeks Rostered:** 105 (50 started)
 - **Points in Lineup:** 623.22
-- **Points on the Bench:** 384.50
+- **Points on the Bench:** 458.60
 - **Best Week:** 29.70 - 2024 Wk 12, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 7 (first: 2020 R6 P58)
 
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 4 | 0 | 0.00 | 19.10 (benched) - 2023 Wk 3 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 17 | 7 | 118.40 | 29.70 - 2024 Wk 12 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 17 | 10 | 127.90 | 24.30 (benched) - 2025 Wk 15 (Quarterfinal) |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 15 | 0 | 0.00 | 15.50 (benched) - 2026 Wk 9 |
 
 ## Draft History
 

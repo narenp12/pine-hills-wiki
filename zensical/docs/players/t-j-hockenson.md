@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster T.J. Hockenson has appeared on, se
 # T.J. Hockenson
 
 - **Position:** TE
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 10
 - **Championships:** 1 - 2023 [Super Squirrels](../owners/abhinav.md) (benched)
 - **Awards:** Team of the Season 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 98 (55 started)
-- **Points in Lineup:** 686.60
-- **Points on the Bench:** 231.30
+- **Weeks Rostered:** 104 (60 started)
+- **Points in Lineup:** 752.20
+- **Points on the Bench:** 244.80
 - **Best Week:** 39.90 - 2022 Wk 4, [Sharman's Scorpions](../owners/sharman.md)
 - **Times Drafted:** 6 (first: 2020 R14 P134)
 - **Season Position Highs:** TE 2022
@@ -38,6 +38,8 @@ season: the player was on the roster that won the Final.
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | TE | 1 | 1 | 11.80 | 11.80 - 2024 Wk 17 (Final) |
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | TE | 1 | 0 | 0.00 | 0.00 (benched) - 2024 Wk 1 |
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | TE | 11 | 5 | 40.30 | 15.90 - 2025 Wk 3 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | TE | 5 | 5 | 65.60 | 18.30 - 2026 Wk 12 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | TE | 1 | 0 | 0.00 | 13.50 (benched) - 2026 Wk 7 |
 
 ## Draft History
 

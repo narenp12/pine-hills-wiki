@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Tony Pollard has appeared on, seas
 # Tony Pollard
 
 - **Position:** RB
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 6
 
 ## Career Summary
 
-- **Weeks Rostered:** 84 (50 started)
-- **Points in Lineup:** 637.10
-- **Points on the Bench:** 362.70
+- **Weeks Rostered:** 95 (54 started)
+- **Points in Lineup:** 702.40
+- **Points on the Bench:** 425.50
 - **Best Week:** 36.90 - 2022 Wk 11, [Michael's Marvelous Team](../owners/michael.md)
 - **Times Drafted:** 5 (first: 2022 R10 P100)
 
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Ken Keenan Kum](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 17 | 9 | 131.00 | 22.30 (benched) - 2023 Wk 12 |
 | 2024 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | RB | 17 | 12 | 136.20 | 21.90 - 2024 Wk 12 |
 | 2025 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | RB | 17 | 17 | 176.30 | 28.10 - 2025 Wk 14 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 11 | 4 | 65.30 | 24.80 - 2026 Wk 14 |
 
 ## Draft History
 

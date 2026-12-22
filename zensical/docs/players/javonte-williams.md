@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Javonte Williams has appeared on, 
 # Javonte Williams
 
 - **Position:** RB
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 73 (49 started)
-- **Points in Lineup:** 607.80
+- **Weeks Rostered:** 88 (63 started)
+- **Points in Lineup:** 849.90
 - **Points on the Bench:** 179.30
-- **Best Week:** 29.80 - 2021 Wk 13, [Michael's Marvelous Team](../owners/michael.md)
+- **Best Week:** 33.30 - 2026 Wk 12, [UC Barkley](../owners/naren.md)
 - **Times Drafted:** 6 (first: 2021 R8 P77)
 
 ## Team History
@@ -32,6 +32,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | RB | 8 | 0 | 0.00 | 18.80 (benched) - 2023 Wk 8 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 17 | 12 | 121.10 | 26.10 - 2024 Wk 7 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | RB | 17 | 15 | 222.40 | 26.90 - 2025 Wk 5 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 15 | 14 | 242.10 | 33.30 - 2026 Wk 12 |
 
 ## Draft History
 

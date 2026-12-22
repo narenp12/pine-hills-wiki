@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Quentin Johnston has appeared on, 
 # Quentin Johnston
 
 - **Position:** WR
-- **Seasons:** 2023-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2023-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 32 (4 started)
+- **Weeks Rostered:** 47 (4 started)
 - **Points in Lineup:** 49.30
-- **Points on the Bench:** 203.30
-- **Best Week:** 23.80 - 2025 Wk 4, [Indiana Jones](../owners/anish.md)
+- **Points on the Bench:** 296.60
+- **Best Week:** 24.60 (benched) - 2026 Wk 14, [bigbootytan](../owners/tanmay.md)
 - **Times Drafted:** 2 (first: 2023 R13 P129)
 
 ## Team History
@@ -30,6 +30,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 9 | 0 | 0.00 | 22.00 (benched) - 2024 Wk 9 |
 | 2024 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | WR | 4 | 1 | 15.80 | 15.80 - 2024 Wk 14 |
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 15 | 3 | 33.50 | 23.80 - 2025 Wk 4 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 15 | 0 | 0.00 | 24.60 (benched) - 2026 Wk 14 |
 
 ## Draft History
 

@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Chase Brown has appeared on, seaso
 # Chase Brown
 
 - **Position:** RB
-- **Seasons:** 2024-2025
-- **Fantasy Teams:** 2
+- **Seasons:** 2024-present
+- **Fantasy Teams:** 3
 
 ## Career Summary
 
-- **Weeks Rostered:** 34 (27 started)
-- **Points in Lineup:** 461.70
+- **Weeks Rostered:** 49 (41 started)
+- **Points in Lineup:** 646.40
 - **Points on the Bench:** 75.50
 - **Best Week:** 32.90 - 2025 Wk 16 (consolation), [Kaushal's Potatoes](../owners/kaushal.md)
 - **Times Drafted:** 3 (first: 2024 R10 P120)
@@ -27,6 +27,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2024 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | RB | 17 | 11 | 198.10 | 28.40 (benched) - 2024 Wk 4 |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | RB | 17 | 16 | 263.60 | 32.90 - 2025 Wk 16 (consolation) |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 15 | 14 | 184.70 | 28.30 - 2026 Wk 10 |
 
 ## Draft History
 

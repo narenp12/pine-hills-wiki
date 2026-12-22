@@ -6,17 +6,17 @@ description: "Every Pine Hills fantasy roster DeVonta Smith has appeared on, sea
 # DeVonta Smith
 
 - **Position:** WR
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 6
 - **Championships:** 2 - 2023 [Super Squirrels](../owners/abhinav.md), 2024 [Stroud Boys](../owners/tanmay.md) (benched)
 - **Awards:** Best Draft Pick 2022
 
 ## Career Summary
 
-- **Weeks Rostered:** 85 (44 started)
-- **Points in Lineup:** 538.10
+- **Weeks Rostered:** 100 (53 started)
+- **Points in Lineup:** 695.10
 - **Points on the Bench:** 503.40
-- **Best Week:** 33.30 - 2025 Wk 7, [Sharman's Scorpions](../owners/sharman.md)
+- **Best Week:** 43.00 - 2026 Wk 12, [dr chapa's rb icu](../owners/varun.md)
 - **Times Drafted:** 6 (first: 2021 R12 P111)
 
 ## Team History
@@ -32,6 +32,7 @@ season: the player was on the roster that won the Final.
 | 2023 🏆 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 17 | 16 | 227.60 | 24.60 - 2023 Wk 13 |
 | 2024 🏆 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 8 | 100.40 | 30.00 (benched) - 2024 Wk 17 (Final) |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | WR | 17 | 11 | 135.90 | 33.30 - 2025 Wk 7 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 15 | 9 | 157.00 | 43.00 - 2026 Wk 12 |
 
 ## Draft History
 
@@ -42,7 +43,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 3 | 25 | [Super Squirrels](../owners/abhinav.md) |
 | 2024 | 4 | 40 | [Stroud Boys](../owners/tanmay.md) |
 | 2025 | 4 | 45 | [Sharman's Scorpions](../owners/sharman.md) |
-| 2026 | 4 | 32 | [all hail dallas](../owners/varun.md) |
+| 2026 | 4 | 32 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

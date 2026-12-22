@@ -57,9 +57,8 @@ eras:
     note: >-
       The league moved to Sleeper for 2026, as a new ten-team league rather than
       a continuation of the Yahoo one. Sleeper publishes a free read-only API,
-      so this era needs no browser capture. The draft is captured; the season
-      has not begun, so 2026 carries a roster and a draft board but no record,
-      finish or champion.
+      so this era needs no browser capture. A season in progress carries
+      rosters and results; its awards and champion follow the final.
 
 # --- Owners -----------------------------------------------------------------
 # team name (as it appears in a season) -> owner name
@@ -143,6 +142,9 @@ player_positions:
 # Sleeper name against a 2018-2025 Yahoo name ignoring suffixes; team defenses
 # are handled in the scraper instead, which files them under the nickname the
 # Yahoo era used.
+#
+# A missing "Jr.", "Sr." or "III" is now folded automatically. Add an entry only
+# for a spelling that differs in another way.
 player_aliases:
   "Aaron Jones Sr.": ["Aaron Jones"]
   "Brian Thomas Jr.": ["Brian Thomas"]
@@ -213,6 +215,9 @@ franchise_notes: {}
 #       involved: ["Stroud Boys"]
 #       story: Every kicker they start goes cold the same week.
 lore:
+  # Last season the all-time claims below were checked against. The build warns
+  # once a later season has a champion.
+  checked_through: 2025
   incidents:
     - year: 2018
       title: The Reynolds Reversal

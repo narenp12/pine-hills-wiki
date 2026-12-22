@@ -32,7 +32,7 @@ season: the player was on the roster that won the Final.
 
 | Year | Round | Overall | Drafted By |
 |------|-------|---------|------------|
-| 2026 | 11 | 105 | [CurryMan123](../owners/lokesh.md) |
+| 2026 | 11 | 105 | [Love Hurts](../owners/lokesh.md) |
 
 ## Related
 

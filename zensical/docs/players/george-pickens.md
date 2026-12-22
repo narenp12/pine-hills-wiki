@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster George Pickens has appeared on, se
 # George Pickens
 
 - **Position:** WR
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 6
 - **Championships:** 1 - 2025 [Jeremy's Neat Team](../owners/jeremy.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 66 (29 started)
-- **Points in Lineup:** 455.80
+- **Weeks Rostered:** 81 (43 started)
+- **Points in Lineup:** 658.40
 - **Points on the Bench:** 334.00
-- **Best Week:** 35.50 (benched) - 2023 Wk 16 (consolation), [Jeremy's Neat Team](../owners/jeremy.md)
+- **Best Week:** 43.50 - 2026 Wk 10, [sharwoman](../owners/sharman.md)
 - **Times Drafted:** 5 (first: 2022 R14 P138)
 
 ## Team History
@@ -32,6 +32,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 4 | 0 | 0.00 | 22.70 (benched) - 2023 Wk 2 |
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 17 | 10 | 128.10 | 22.10 (benched) - 2024 Wk 7 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | WR | 17 | 16 | 290.00 | 33.40 - 2025 Wk 4 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | WR | 15 | 14 | 202.60 | 43.50 - 2026 Wk 10 |
 
 ## Draft History
 

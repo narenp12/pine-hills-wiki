@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Hunter Henry has appeared on, seas
 # Hunter Henry
 
 - **Position:** TE
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 12
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 13
 - **Championships:** 1 - 2020 [Roger That](../owners/pranav.md) (benched)
 
 ## Career Summary
 
-- **Weeks Rostered:** 80 (43 started)
-- **Points in Lineup:** 372.20
-- **Points on the Bench:** 275.90
+- **Weeks Rostered:** 92 (46 started)
+- **Points in Lineup:** 397.20
+- **Points on the Bench:** 344.00
 - **Best Week:** 29.00 (benched) - 2025 Wk 3, [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 6 (first: 2019 R8 P58)
 
@@ -41,6 +41,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | TE | 1 | 0 | 0.00 | 3.80 (benched) - 2024 Wk 1 |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | TE | 8 | 2 | 10.40 | 24.50 (benched) - 2025 Wk 12 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | TE | 8 | 1 | 7.70 | 29.00 (benched) - 2025 Wk 3 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | TE | 12 | 3 | 25.00 | 14.80 - 2026 Wk 6 |
 
 ## Draft History
 
@@ -51,7 +52,7 @@ season: the player was on the roster that won the Final.
 | 2022 | 14 | 137 | [varun's victorious team](../owners/varun.md) |
 | 2024 | 14 | 166 | [Jeremy's Neat Team](../owners/jeremy.md) |
 | 2025 | 12 | 134 | [Super Squirrels](../owners/abhinav.md) |
-| 2026 | 13 | 129 | [all hail dallas](../owners/varun.md) |
+| 2026 | 13 | 129 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

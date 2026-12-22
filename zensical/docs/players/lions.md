@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Lions has appeared on, season by s
 # Lions
 
 - **Position:** DEF
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 9
 - **Awards:** Team of the Season 2025
 
 ## Career Summary
 
-- **Weeks Rostered:** 17 (16 started)
-- **Points in Lineup:** 120.00
+- **Weeks Rostered:** 22 (21 started)
+- **Points in Lineup:** 162.00
 - **Points on the Bench:** 10.00
 - **Best Week:** 19.00 - 2025 Wk 4, [Save Me](../owners/naren.md)
 - **Times Drafted:** 1 (first: 2025 R14 P165)
@@ -34,6 +34,7 @@ season: the player was on the roster that won the Final.
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | DEF | 1 | 1 | 7.00 | 7.00 - 2025 Wk 17 (Final) |
 | 2025 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | DEF | 1 | 1 | 7.00 | 7.00 - 2025 Wk 9 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 1 | 1 | 3.00 | 3.00 - 2025 Wk 12 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | DEF | 5 | 5 | 42.00 | 17.00 - 2026 Wk 15 (Quarterfinal) |
 
 ## Draft History
 

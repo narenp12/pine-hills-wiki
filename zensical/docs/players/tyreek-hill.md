@@ -6,18 +6,18 @@ description: "Every Pine Hills fantasy roster Tyreek Hill has appeared on, seaso
 # Tyreek Hill
 
 - **Position:** WR
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 9
 - **Awards:** Team of the Season 2020, 2022, 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 131 (104 started)
+- **Weeks Rostered:** 134 (104 started)
 - **Points in Lineup:** 1969.70
 - **Points on the Bench:** 46.00
 - **Best Week:** 57.90 - 2020 Wk 12, [My team is Koo(l)](../owners/lokesh.md)
 - **Times Drafted:** 8 (first: 2018 R6 P36)
-- **League Records:** Highest Week - 57.90 (WR) · Most Weeks Rostered - 131 weeks
+- **League Records:** Highest Week - 57.90 (WR)
 - **Season Position Highs:** WR 2018, 2020, 2021
 
 ## Team History
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 17 | 16 | 355.20 | 44.50 - 2023 Wk 1 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | WR | 17 | 15 | 214.80 | 28.10 - 2024 Wk 14 |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | WR | 17 | 4 | 55.40 | 18.80 - 2025 Wk 2 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 3 | 0 | 0.00 | 0.00 (benched) - 2026 Wk 4 |
 
 ## Draft History
 

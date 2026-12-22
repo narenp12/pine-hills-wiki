@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Terry McLaurin has appeared on, se
 # Terry McLaurin
 
 - **Position:** WR
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 7
 - **Championships:** 1 - 2021 [varun's victorious team](../owners/varun.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 109 (89 started)
-- **Points in Lineup:** 1077.60
-- **Points on the Bench:** 153.60
+- **Weeks Rostered:** 124 (91 started)
+- **Points in Lineup:** 1088.00
+- **Points on the Bench:** 189.20
 - **Best Week:** 30.30 - 2021 Wk 4, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 7 (first: 2020 R6 P51)
 
@@ -33,6 +33,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 17 | 15 | 160.90 | 26.10 - 2023 Wk 15 (Quarterfinal) |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 17 | 16 | 247.60 | 27.30 - 2024 Wk 13 |
 | 2025 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 17 | 104.50 | 22.60 - 2025 Wk 13 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 15 | 2 | 10.40 | 19.70 (benched) - 2026 Wk 3 |
 
 ## Draft History
 

@@ -350,6 +350,22 @@ def test_a_case_is_dated_to_the_season_it_became_complete():
     assert members[0]["qualified"] == 2024
 
 
+def test_a_live_season_does_not_advance_a_hall_case():
+    """A year-less career mark credits to the last decided season, not the
+    last played one. Mahomes' weeks-rostered mark ticked over in 2026 Week 1;
+    dating it to 2026 would drop him out of the charter class he is already
+    in, for a season that has not happened yet."""
+    index = {"Mahomes": player(years=(2020, 2021, 2026))}
+    awards = {"Mahomes": {"finals": [2021]}}
+    records = {"Mahomes": [mark("Most Weeks Rostered - 99 weeks")]}
+    rings = {"Mahomes": [{"year": 2021, "team": "Team 0", "started": True}]}
+    members = hall_of_fame_class(
+        index, awards, records, {}, rings, decided={2020, 2021},
+    )
+    assert [m["display"] for m in members] == ["Mahomes"]
+    assert members[0]["qualified"] == 2021
+
+
 def test_the_charter_class_opens_the_hall_and_is_capped():
     members = [qualified_in(2019, f"Player {i}") for i in range(20)]
     classes, waiting = hall_of_fame_classes(members, LAST_YEAR)

@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Buccaneers has appeared on, season
 # Buccaneers
 
 - **Position:** DEF
-- **Seasons:** 2020-2024
-- **Fantasy Teams:** 8
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 9
 
 ## Career Summary
 
-- **Weeks Rostered:** 44 (35 started)
-- **Points in Lineup:** 263.00
+- **Weeks Rostered:** 47 (38 started)
+- **Points in Lineup:** 292.00
 - **Points on the Bench:** 53.00
 - **Best Week:** 26.00 - 2022 Wk 2, [Jeremy's Neat Team](../owners/jeremy.md)
 - **Times Drafted:** 2 (first: 2021 R11 P107)
@@ -35,6 +35,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 1 | 1 | 13.00 | 13.00 - 2023 Wk 4 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | DEF | 5 | 5 | 36.00 | 14.00 - 2024 Wk 17 (consolation) |
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 1 | 1 | 2.00 | 2.00 - 2024 Wk 3 |
+| 2026 | [Bed Bath & Bijan](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 3 | 3 | 29.00 | 14.00 - 2026 Wk 14 |
 
 ## Draft History
 

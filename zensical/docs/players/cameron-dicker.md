@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Cameron Dicker has appeared on, se
 # Cameron Dicker
 
 - **Position:** K
-- **Seasons:** 2022-2025
+- **Seasons:** 2022-present
 - **Fantasy Teams:** 4
 
 ## Career Summary
 
-- **Weeks Rostered:** 37 (34 started)
-- **Points in Lineup:** 337.00
-- **Points on the Bench:** 21.00
+- **Weeks Rostered:** 46 (40 started)
+- **Points in Lineup:** 373.00
+- **Points on the Bench:** 45.00
 - **Best Week:** 21.00 - 2024 Wk 7, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 3 (first: 2024 R14 P158)
 
@@ -30,6 +30,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Ken Keenan Kum](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | K | 2 | 2 | 10.00 | 6.00 - 2023 Wk 4 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | K | 11 | 10 | 103.00 | 21.00 - 2024 Wk 7 |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | K | 17 | 15 | 163.00 | 20.00 - 2025 Wk 14 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | K | 9 | 6 | 36.00 | 13.00 (benched) - 2026 Wk 9 |
 
 ## Draft History
 

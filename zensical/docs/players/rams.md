@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Rams has appeared on, season by se
 # Rams
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
+- **Seasons:** 2018-present
 - **Fantasy Teams:** 9
 - **Championships:** 1 - 2021 [varun's victorious team](../owners/varun.md) (benched)
 
 ## Career Summary
 
-- **Weeks Rostered:** 64 (39 started)
-- **Points in Lineup:** 327.00
-- **Points on the Bench:** 171.00
+- **Weeks Rostered:** 79 (46 started)
+- **Points in Lineup:** 386.00
+- **Points on the Bench:** 215.00
 - **Best Week:** 23.00 - 2018 Wk 7, [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 6 (first: 2018 R5 P27)
 
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Ken Keenan Kum](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | DEF | 1 | 1 | 2.00 | 2.00 - 2023 Wk 7 |
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | DEF | 12 | 11 | 92.00 | 18.00 - 2025 Wk 12 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 1 | 1 | 8.00 | 8.00 - 2025 Wk 2 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 15 | 7 | 59.00 | 17.00 - 2026 Wk 10 |
 
 ## Draft History
 

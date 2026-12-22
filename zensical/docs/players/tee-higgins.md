@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Tee Higgins has appeared on, seaso
 # Tee Higgins
 
 - **Position:** WR
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 8
 - **Championships:** 1 - 2024 [Stroud Boys](../owners/tanmay.md)
 - **Awards:** Finals MVP 2024
 
 ## Career Summary
 
-- **Weeks Rostered:** 92 (44 started)
-- **Points in Lineup:** 652.80
-- **Points on the Bench:** 419.00
+- **Weeks Rostered:** 107 (57 started)
+- **Points in Lineup:** 838.90
+- **Points on the Bench:** 445.80
 - **Best Week:** 43.40 - 2021 Wk 16 (consolation), [Michael's Marvelous Team](../owners/michael.md)
 - **Times Drafted:** 6 (first: 2021 R7 P63)
 
@@ -34,6 +34,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | WR | 17 | 6 | 59.90 | 28.90 - 2023 Wk 2 |
 | 2024 🏆 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 8 | 164.10 | 40.10 - 2024 Wk 17 (Final) |
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 17 | 4 | 56.20 | 33.10 (benched) - 2025 Wk 9 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | WR | 15 | 13 | 186.10 | 37.50 - 2026 Wk 8 |
 
 ## Draft History
 

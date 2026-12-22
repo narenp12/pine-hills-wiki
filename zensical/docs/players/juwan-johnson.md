@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Juwan Johnson has appeared on, sea
 # Juwan Johnson
 
 - **Position:** TE / WR
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 8
 - **Championships:** 1 - 2025 [Jeremy's Neat Team](../owners/jeremy.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 30 (22 started)
-- **Points in Lineup:** 149.20
-- **Points on the Bench:** 51.10
+- **Weeks Rostered:** 34 (25 started)
+- **Points in Lineup:** 166.70
+- **Points on the Bench:** 52.80
 - **Best Week:** 19.20 - 2025 Wk 10, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** Never drafted (added in-season)
 
@@ -33,6 +33,7 @@ season: the player was on the roster that won the Final.
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | TE | 7 | 6 | 47.90 | 11.10 - 2025 Wk 3 |
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | TE | 2 | 1 | 19.20 | 19.20 - 2025 Wk 10 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | TE | 1 | 1 | 13.50 | 13.50 - 2025 Wk 17 (Final) |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | TE | 4 | 3 | 17.50 | 11.90 - 2026 Wk 4 |
 
 ## Draft History
 

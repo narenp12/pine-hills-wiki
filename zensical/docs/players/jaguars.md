@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Jaguars has appeared on, season by
 # Jaguars
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 11
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 12
 
 ## Career Summary
 
-- **Weeks Rostered:** 29 (24 started)
-- **Points in Lineup:** 138.00
+- **Weeks Rostered:** 34 (29 started)
+- **Points in Lineup:** 180.00
 - **Points on the Bench:** 33.00
-- **Best Week:** 18.00 (benched) - 2023 Wk 17 (consolation), [Stroud Boys](../owners/tanmay.md)
+- **Best Week:** 20.00 - 2026 Wk 8, [silversur4](../owners/abhinav.md)
 - **Times Drafted:** 2 (first: 2018 R5 P26)
 
 ## Team History
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | DEF | 3 | 3 | 5.00 | 4.00 - 2024 Wk 4 |
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | DEF | 1 | 1 | 9.00 | 9.00 - 2024 Wk 17 (Final) |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 9 | 9 | 80.00 | 14.00 - 2025 Wk 13 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | DEF | 5 | 5 | 42.00 | 20.00 - 2026 Wk 8 |
 
 ## Draft History
 

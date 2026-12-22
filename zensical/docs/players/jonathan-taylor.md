@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Jonathan Taylor has appeared on, s
 # Jonathan Taylor
 
 - **Position:** RB
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 7
 - **Championships:** 2 - 2021 [varun's victorious team](../owners/varun.md), 2023 [Super Squirrels](../owners/abhinav.md)
 - **Awards:** Team of the Season 2020 · Newcomer of the Year 2020
 
 ## Career Summary
 
-- **Weeks Rostered:** 99 (72 started)
-- **Points in Lineup:** 1308.60
+- **Weeks Rostered:** 114 (86 started)
+- **Points in Lineup:** 1547.20
 - **Points on the Bench:** 117.70
 - **Best Week:** 53.40 - 2021 Wk 11, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 7 (first: 2020 R5 P46)
@@ -34,6 +34,7 @@ season: the player was on the roster that won the Final.
 | 2023 🏆 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 17 | 7 | 112.90 | 21.10 - 2023 Wk 12 |
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 17 | 12 | 209.60 | 39.80 - 2024 Wk 16 (consolation) |
 | 2025 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | RB | 17 | 17 | 356.40 | 49.60 - 2025 Wk 10 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 15 | 14 | 238.60 | 32.90 - 2026 Wk 12 |
 
 ## Draft History
 

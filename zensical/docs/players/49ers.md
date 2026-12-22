@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster 49ers has appeared on, season by s
 # 49ers
 
 - **Position:** DEF
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 10
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 11
 
 ## Career Summary
 
-- **Weeks Rostered:** 84 (57 started)
-- **Points in Lineup:** 433.00
+- **Weeks Rostered:** 90 (63 started)
+- **Points in Lineup:** 473.00
 - **Points on the Bench:** 182.00
 - **Best Week:** 22.00 - 2024 Wk 4, [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 5 (first: 2020 R3 P27)
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Joe Sheisty](../owners/anish.md) | [Anish](../owners/anish.md) | DEF | 8 | 8 | 20.00 | 13.00 - 2024 Wk 14 |
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | DEF | 7 | 4 | 40.00 | 22.00 - 2024 Wk 4 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 1 | 1 | 0.00 | 0.00 - 2025 Wk 15 (Quarterfinal) |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | DEF | 6 | 6 | 40.00 | 20.00 - 2026 Wk 5 |
 
 ## Draft History
 

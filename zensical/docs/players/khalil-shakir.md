@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Khalil Shakir has appeared on, sea
 # Khalil Shakir
 
 - **Position:** WR
-- **Seasons:** 2024-2025
-- **Fantasy Teams:** 2
+- **Seasons:** 2024-present
+- **Fantasy Teams:** 3
 
 ## Career Summary
 
-- **Weeks Rostered:** 34 (10 started)
-- **Points in Lineup:** 114.80
+- **Weeks Rostered:** 37 (13 started)
+- **Points in Lineup:** 181.10
 - **Points on the Bench:** 246.50
-- **Best Week:** 21.60 (benched) - 2024 Wk 14, [Jeremy's Neat Team](../owners/jeremy.md)
+- **Best Week:** 25.00 - 2026 Wk 15 (Quarterfinal), [Love Hurts](../owners/lokesh.md)
 - **Times Drafted:** 2 (first: 2024 R12 P142)
 
 ## Team History
@@ -27,6 +27,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | WR | 17 | 8 | 100.60 | 21.60 (benched) - 2024 Wk 14 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 17 | 2 | 14.20 | 21.60 (benched) - 2025 Wk 8 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | WR | 3 | 3 | 66.30 | 25.00 - 2026 Wk 15 (Quarterfinal) |
 
 ## Draft History
 

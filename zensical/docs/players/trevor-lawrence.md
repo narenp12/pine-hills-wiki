@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Trevor Lawrence has appeared on, s
 # Trevor Lawrence
 
 - **Position:** QB
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 8
 - **Championships:** 4 - 2021 [varun's victorious team](../owners/varun.md) (benched), 2023 [Super Squirrels](../owners/abhinav.md) (benched), 2024 [Stroud Boys](../owners/tanmay.md) (benched), 2025 [Jeremy's Neat Team](../owners/jeremy.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 66 (19 started)
-- **Points in Lineup:** 315.22
-- **Points on the Bench:** 562.04
+- **Weeks Rostered:** 81 (31 started)
+- **Points in Lineup:** 521.00
+- **Points on the Bench:** 588.14
 - **Best Week:** 33.42 - 2022 Wk 14, [Michael's Marvelous Team](../owners/michael.md)
 - **Times Drafted:** 6 (first: 2021 R13 P129)
 
@@ -33,6 +33,7 @@ season: the player was on the roster that won the Final.
 | 2023 🏆 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | QB | 17 | 10 | 154.66 | 32.18 (benched) - 2023 Wk 11 |
 | 2024 🏆 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | QB | 17 | 0 | 0.00 | 24.32 (benched) - 2024 Wk 8 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | QB | 8 | 2 | 41.76 | 27.24 (benched) - 2025 Wk 5 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 15 | 12 | 205.78 | 28.34 - 2026 Wk 6 |
 
 ## Draft History
 

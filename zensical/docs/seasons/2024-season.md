@@ -285,7 +285,7 @@ Post-draft and end-of-season lineups as the league's platform recorded them. Ben
     | K | [Jason Myers](../players/jason-myers.md) | K | 10.00 |
     | DEF | [Seahawks](../players/seahawks.md) | DEF | 9.00 |
     | BN | [Tua Tagovailoa](../players/tua-tagovailoa.md) | QB | 18.62 |
-    | BN | [Brian Robinson](../players/brian-robinson.md) | RB | 17.90 |
+    | BN | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB | 17.90 |
     | BN | [Colby Parkinson](../players/colby-parkinson.md) | TE | 8.70 |
     | BN | [Keenan Allen](../players/keenan-allen.md) | WR | 6.90 |
     | BN | [Christian Kirk](../players/christian-kirk.md) | WR | 4.00 |
@@ -308,7 +308,7 @@ Post-draft and end-of-season lineups as the league's platform recorded them. Ben
     | DEF | [Colts](../players/colts.md) | DEF | -4.00 |
     | BN | [Michael Pittman Jr.](../players/michael-pittman-jr.md) | WR | 25.90 |
     | BN | [Jalen McMillan](../players/jalen-mcmillan.md) | WR | 23.00 |
-    | BN | [Brian Robinson](../players/brian-robinson.md) | RB | 8.90 |
+    | BN | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB | 8.90 |
     | BN | [Darnell Mooney](../players/darnell-mooney.md) | WR | 5.70 |
     | BN | [Kendre Miller](../players/kendre-miller.md) | RB | 2.90 |
     | BN | [Alvin Kamara](../players/alvin-kamara.md) | RB | 0.00 |

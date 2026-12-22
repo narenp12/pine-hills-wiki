@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Evan McPherson has appeared on, se
 # Evan McPherson
 
 - **Position:** K
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 11
 
 ## Career Summary
 
-- **Weeks Rostered:** 49 (37 started)
-- **Points in Lineup:** 265.00
+- **Weeks Rostered:** 58 (46 started)
+- **Points in Lineup:** 350.00
 - **Points on the Bench:** 81.00
 - **Best Week:** 24.00 (benched) - 2025 Wk 13, [Sharman's Scorpions](../owners/sharman.md)
 - **Times Drafted:** 4 (first: 2022 R9 P85)
@@ -34,6 +34,9 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | K | 1 | 0 | 0.00 | 9.00 (benched) - 2024 Wk 3 |
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | K | 1 | 1 | 6.00 | 6.00 - 2024 Wk 1 |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | K | 17 | 11 | 88.00 | 24.00 (benched) - 2025 Wk 13 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | K | 5 | 5 | 48.00 | 16.00 - 2026 Wk 14 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | K | 3 | 3 | 25.00 | 13.00 - 2026 Wk 9 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | K | 1 | 1 | 12.00 | 12.00 - 2026 Wk 2 |
 
 ## Draft History
 

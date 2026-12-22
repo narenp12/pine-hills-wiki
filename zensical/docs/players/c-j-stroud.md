@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster C.J. Stroud has appeared on, seaso
 # C.J. Stroud
 
 - **Position:** QB
-- **Seasons:** 2023-2025
-- **Fantasy Teams:** 3
+- **Seasons:** 2023-present
+- **Fantasy Teams:** 4
 
 ## Career Summary
 
-- **Weeks Rostered:** 47 (19 started)
-- **Points in Lineup:** 287.98
-- **Points on the Bench:** 323.56
+- **Weeks Rostered:** 58 (26 started)
+- **Points in Lineup:** 411.94
+- **Points on the Bench:** 402.82
 - **Best Week:** 41.80 (benched) - 2023 Wk 9, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 2 (first: 2024 R5 P52)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | QB | 5 | 1 | 14.16 | 41.80 (benched) - 2023 Wk 9 |
 | 2024 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 17 | 13 | 189.58 | 23.50 - 2024 Wk 4 |
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | QB | 17 | 3 | 37.32 | 28.76 (benched) - 2025 Wk 5 |
+| 2026 | [Bed Bath & Bijan](../owners/michael.md) | [Michael](../owners/michael.md) | QB | 11 | 7 | 123.96 | 36.36 (benched) - 2026 Wk 9 |
 
 ## Draft History
 

@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster D'Andre Swift has appeared on, sea
 # D'Andre Swift
 
 - **Position:** RB
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 8
 - **Awards:** Biggest Bust 2022
 
 ## Career Summary
 
-- **Weeks Rostered:** 101 (48 started)
-- **Points in Lineup:** 695.70
+- **Weeks Rostered:** 116 (63 started)
+- **Points in Lineup:** 910.60
 - **Points on the Bench:** 472.00
-- **Best Week:** 29.50 - 2024 Wk 4, [varun's victorious team](../owners/varun.md)
+- **Best Week:** 32.40 - 2026 Wk 1, [bigbootytan](../owners/tanmay.md)
 - **Times Drafted:** 7 (first: 2020 R8 P74)
 
 ## Team History
@@ -33,6 +33,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 17 | 5 | 61.40 | 27.10 (benched) - 2023 Wk 2 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | RB | 17 | 15 | 193.80 | 29.50 - 2024 Wk 4 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 17 | 4 | 47.90 | 25.50 (benched) - 2025 Wk 6 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 15 | 15 | 214.90 | 32.40 - 2026 Wk 1 |
 
 ## Draft History
 

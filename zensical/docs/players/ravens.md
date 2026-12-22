@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Ravens has appeared on, season by 
 # Ravens
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 17
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 19
 
 ## Career Summary
 
-- **Weeks Rostered:** 80 (61 started)
-- **Points in Lineup:** 526.00
+- **Weeks Rostered:** 83 (64 started)
+- **Points in Lineup:** 540.00
 - **Points on the Bench:** 114.00
 - **Best Week:** 26.00 - 2020 Wk 5, [Aryan's Amazing Team](../owners/aryan.md)
 - **Times Drafted:** 9 (first: 2018 R12 P71)
@@ -46,6 +46,8 @@ season: the player was on the roster that won the Final.
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | DEF | 6 | 6 | 49.00 | 23.00 - 2025 Wk 15 (Quarterfinal) |
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | DEF | 2 | 2 | 12.00 | 15.00 - 2025 Wk 2 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 2 | 1 | 9.00 | 9.00 - 2025 Wk 11 |
+| 2026 | [Bed Bath & Bijan](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 2 | 2 | 10.00 | 7.00 - 2026 Wk 1 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | DEF | 1 | 1 | 4.00 | 4.00 - 2026 Wk 10 |
 
 ## Draft History
 
@@ -59,7 +61,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 11 | 102 | [Stroud Boys](../owners/tanmay.md) |
 | 2024 | 8 | 89 | [Big black big back](../owners/lokesh.md) |
 | 2025 | 14 | 160 | [Indiana Jones](../owners/anish.md) |
-| 2026 | 12 | 119 | [micjes71](../owners/michael.md) |
+| 2026 | 12 | 119 | [Bed Bath & Bijan](../owners/michael.md) |
 
 ## Related
 

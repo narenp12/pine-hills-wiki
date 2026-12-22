@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster DK Metcalf has appeared on, season
 # DK Metcalf
 
 - **Position:** WR
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 7
 - **Awards:** Team of the Season 2020 · Biggest Bust 2021
 
 ## Career Summary
 
-- **Weeks Rostered:** 105 (83 started)
-- **Points in Lineup:** 1138.90
-- **Points on the Bench:** 205.00
+- **Weeks Rostered:** 120 (94 started)
+- **Points in Lineup:** 1237.40
+- **Points on the Bench:** 248.30
 - **Best Week:** 40.10 - 2020 Wk 8, [Imagine Losing](../owners/om.md)
 - **Times Drafted:** 7 (first: 2020 R7 P66)
 
@@ -33,6 +33,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | WR | 17 | 16 | 223.40 | 37.40 - 2023 Wk 13 |
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 17 | 14 | 176.90 | 28.90 - 2024 Wk 2 |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 17 | 15 | 187.20 | 23.60 - 2025 Wk 4 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 15 | 11 | 98.50 | 20.30 - 2026 Wk 6 |
 
 ## Draft History
 

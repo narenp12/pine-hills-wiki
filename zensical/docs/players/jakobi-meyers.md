@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Jakobi Meyers has appeared on, sea
 # Jakobi Meyers
 
 - **Position:** WR
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 10
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 11
 
 ## Career Summary
 
-- **Weeks Rostered:** 72 (20 started)
+- **Weeks Rostered:** 87 (20 started)
 - **Points in Lineup:** 236.60
-- **Points on the Bench:** 503.00
+- **Points on the Bench:** 650.60
 - **Best Week:** 24.10 (benched) - 2022 Wk 5, [Anish's Awesome Team](../owners/anish.md)
 - **Times Drafted:** 3 (first: 2024 R13 P154)
 
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 2 | 2 | 20.80 | 15.50 - 2023 Wk 3 |
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 17 | 10 | 125.00 | 22.10 - 2024 Wk 12 |
 | 2025 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 0 | 0.00 | 21.30 (benched) - 2025 Wk 13 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 15 | 0 | 0.00 | 23.80 (benched) - 2026 Wk 14 |
 
 ## Draft History
 

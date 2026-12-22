@@ -315,13 +315,13 @@ def main() -> None:
         out = transform(f.read_text(), title_map, rel)
         dst = DST / rel
         # The home page (index.md) is hand-authored chrome (hero, explore links)
-        # committed in git; only its champions table is generated data. Inject
-        # the generated table between the markers instead of overwriting, then
+        # committed in git; only its stats and champions table are generated. Inject
+        # the generated blocks between their markers instead of overwriting, then
         # run the result back through transform() so the hand-authored
         # [[wikilinks]] resolve too - without this pass they ship as literal
         # "[[Seasons]]" text in the site's main navigation block.
         if rel == "index.md" and dst.exists():
-            merged = inject_champions_table(dst.read_text(), out)
+            merged = inject_home_blocks(dst.read_text(), out)
             out = transform(merged, title_map, rel)
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.write_text(with_glossary(dash_normalize(out)))
@@ -397,19 +397,18 @@ def prune_stale(written: set[str]) -> None:
         print(f"[transform] pruned {len(stale)} stale pages")
 
 
-def inject_champions_table(committed: str, generated: str) -> str:
-    """Replace the champions-table block in the committed home page with the
-    generated one (between <!-- champions-table:start/end --> markers)."""
-    m_gen = re.search(
-        r"<!-- champions-table:start -->.*?<!-- champions-table:end -->",
-        generated, re.DOTALL,
-    )
-    if not m_gen:
-        return committed
-    return re.sub(
-        r"<!-- champions-table:start -->.*?<!-- champions-table:end -->",
-        m_gen.group(0), committed, flags=re.DOTALL,
-    )
+HOME_BLOCKS = ("home-stats", "champions-table")
+
+
+def inject_home_blocks(committed: str, generated: str) -> str:
+    """Replace each generated block in the committed home page, found by its
+    <!-- name:start --> / <!-- name:end --> markers."""
+    for name in HOME_BLOCKS:
+        block = re.compile(rf"<!-- {name}:start -->.*?<!-- {name}:end -->", re.DOTALL)
+        fresh = block.search(generated)
+        if fresh:
+            committed = block.sub(lambda _: fresh.group(0), committed)
+    return committed
 
 
 if __name__ == "__main__":

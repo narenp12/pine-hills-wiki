@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Patriots has appeared on, season b
 # Patriots
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 14
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 15
 - **Awards:** Team of the Season 2019 · Undrafted Player of the Year 2019
 
 ## Career Summary
 
-- **Weeks Rostered:** 80 (69 started)
-- **Points in Lineup:** 698.00
+- **Weeks Rostered:** 86 (75 started)
+- **Points in Lineup:** 746.00
 - **Points on the Bench:** 40.00
 - **Best Week:** 37.00 - 2019 Wk 2, [Kaushal's Potatoes](../owners/kaushal.md)
 - **Times Drafted:** 5 (first: 2020 R9 P88)
@@ -45,6 +45,7 @@ season: the player was on the roster that won the Final.
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 4 | 3 | 31.00 | 19.00 - 2025 Wk 7 |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | DEF | 2 | 2 | 12.00 | 7.00 - 2025 Wk 17 (consolation) |
 | 2025 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | DEF | 1 | 1 | 5.00 | 5.00 - 2025 Wk 11 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | DEF | 6 | 6 | 48.00 | 23.00 - 2026 Wk 2 |
 
 ## Draft History
 

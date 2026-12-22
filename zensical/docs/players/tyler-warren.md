@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Tyler Warren has appeared on, seas
 # Tyler Warren
 
 - **Position:** TE
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 17 (0 started)
-- **Points in Lineup:** 0.00
-- **Points on the Bench:** 180.90
-- **Best Week:** 18.30 (benched) - 2025 Wk 4, [Jayesh's Great Team](../owners/jayesh.md)
+- **Weeks Rostered:** 32 (11 started)
+- **Points in Lineup:** 102.00
+- **Points on the Bench:** 199.80
+- **Best Week:** 21.40 - 2026 Wk 5, [anishattarde](../owners/anish.md)
 - **Times Drafted:** 2 (first: 2025 R10 P116)
 
 ## Team History
@@ -26,6 +26,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | TE | 17 | 0 | 0.00 | 18.30 (benched) - 2025 Wk 4 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | TE | 15 | 11 | 102.00 | 21.40 - 2026 Wk 5 |
 
 ## Draft History
 

@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Kyren Williams has appeared on, se
 # Kyren Williams
 
 - **Position:** RB
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 53 (42 started)
-- **Points in Lineup:** 736.20
-- **Points on the Bench:** 29.10
+- **Weeks Rostered:** 68 (52 started)
+- **Points in Lineup:** 900.50
+- **Points on the Bench:** 65.50
 - **Best Week:** 38.40 - 2023 Wk 12, [Stroud Boys](../owners/tanmay.md)
 - **Times Drafted:** 3 (first: 2024 R2 P17)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 16 | 10 | 209.90 | 38.40 - 2023 Wk 12 |
 | 2024 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 17 | 16 | 273.30 | 31.60 - 2024 Wk 3 |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | RB | 17 | 16 | 253.00 | 31.10 - 2025 Wk 5 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | RB | 15 | 10 | 164.30 | 36.70 - 2026 Wk 4 |
 
 ## Draft History
 

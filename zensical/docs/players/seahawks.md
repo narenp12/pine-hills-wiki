@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Seahawks has appeared on, season b
 # Seahawks
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 12
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 13
 
 ## Career Summary
 
-- **Weeks Rostered:** 47 (38 started)
-- **Points in Lineup:** 352.00
-- **Points on the Bench:** 36.00
+- **Weeks Rostered:** 62 (51 started)
+- **Points in Lineup:** 473.00
+- **Points on the Bench:** 40.00
 - **Best Week:** 30.00 - 2025 Wk 13, [Save Me](../owners/naren.md)
 - **Times Drafted:** 2 (first: 2024 R15 P179)
 - **Season Position Highs:** DEF 2025
@@ -41,6 +41,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 1 | 1 | 9.00 | 9.00 - 2024 Wk 1 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 8 | 6 | 88.00 | 30.00 - 2025 Wk 13 |
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | DEF | 5 | 5 | 44.00 | 16.00 - 2025 Wk 3 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | DEF | 15 | 13 | 121.00 | 18.00 - 2026 Wk 14 |
 
 ## Draft History
 

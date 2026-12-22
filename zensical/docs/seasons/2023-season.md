@@ -330,7 +330,7 @@ Post-draft and end-of-season lineups as the league's platform recorded them. Ben
     | K | [Tyler Bass](../players/tyler-bass.md) | K | 13.00 |
     | DEF | [Cowboys](../players/cowboys.md) | DEF | 37.00 |
     | BN | [Kirk Cousins](../players/kirk-cousins.md) | QB | 17.46 |
-    | BN | [Brian Robinson](../players/brian-robinson.md) | RB | 13.60 |
+    | BN | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB | 13.60 |
     | BN | [Isiah Pacheco](../players/isiah-pacheco.md) | RB | 9.40 |
     | BN | [Elijah Moore](../players/elijah-moore.md) | WR | 9.20 |
     | BN | [Dalton Kincaid](../players/dalton-kincaid.md) | TE | 6.60 |
@@ -352,7 +352,7 @@ Post-draft and end-of-season lineups as the league's platform recorded them. Ben
     | BN | [Isiah Pacheco](../players/isiah-pacheco.md) | RB | 29.50 |
     | BN | [Elijah Moore](../players/elijah-moore.md) | WR | 17.10 |
     | BN | [Derek Carr](../players/derek-carr.md) | QB | 15.58 |
-    | BN | [Brian Robinson](../players/brian-robinson.md) | RB | 11.60 |
+    | BN | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB | 11.60 |
     | BN | [Tyler Boyd](../players/tyler-boyd.md) | WR | 4.90 |
     | BN | [Clyde Edwards-Helaire](../players/clyde-edwards-helaire.md) | RB | 0.00 |
     | IR | [Kirk Cousins](../players/kirk-cousins.md) | QB | 0.00 |

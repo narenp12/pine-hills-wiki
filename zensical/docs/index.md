@@ -16,9 +16,11 @@ description: The collaborative history of the Pine Hills Fantasy League, establi
     <a href="records/" class="md-button">All-Time Records</a>
   </div>
   <div class="ph-hero__stats">
-    <div class="stat"><span class="num">8</span><span class="cap">Seasons, 2018-2025</span></div>
-    <div class="stat"><span class="num">33</span><span class="cap">Franchises</span></div>
-    <div class="stat"><span class="num">527</span><span class="cap">Matchups Played</span></div>
+    <!-- home-stats:start -->
+    <div class="stat"><span class="num">9</span><span class="cap">Seasons, 2018-2026</span></div>
+    <div class="stat"><span class="num">41</span><span class="cap">Franchises</span></div>
+    <div class="stat"><span class="num">690</span><span class="cap">Matchups Played</span></div>
+    <!-- home-stats:end -->
   </div>
 </div>
 
@@ -56,6 +58,6 @@ The **Pine Hills Fantasy League** (**PHFL**) is a fantasy football league founde
 
 ---
 
-*Built with [Zensical](https://zensical.org). Results are derived from Yahoo Fantasy Football; lore and other unrecorded facts are community-contributed.*
+*Built with [Zensical](https://zensical.org). Results are derived from Yahoo Fantasy Football and Sleeper; lore and other unrecorded facts are community-contributed.*
 
 *[PHFL]: Pine Hills Fantasy League

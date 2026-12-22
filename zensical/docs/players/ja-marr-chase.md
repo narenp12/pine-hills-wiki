@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Ja'Marr Chase has appeared on, sea
 # Ja'Marr Chase
 
 - **Position:** WR
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 8
 - **Championships:** 1 - 2021 [varun's victorious team](../owners/varun.md)
 - **Awards:** MVP 2025 · Finals MVP 2021 · Team of the Season 2025
 
 ## Career Summary
 
-- **Weeks Rostered:** 85 (72 started)
-- **Points in Lineup:** 1416.02
+- **Weeks Rostered:** 100 (86 started)
+- **Points in Lineup:** 1691.72
 - **Points on the Bench:** 28.00
 - **Best Week:** 55.60 - 2021 Wk 17 (Final), [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 6 (first: 2021 R10 P92)
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 17 | 14 | 249.72 | 52.20 - 2023 Wk 5 |
 | 2024 | [Joe Sheisty](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 17 | 16 | 377.40 | 55.40 - 2024 Wk 10 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | WR | 17 | 15 | 290.00 | 38.10 - 2025 Wk 7 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 15 | 14 | 275.70 | 34.10 - 2026 Wk 10 |
 
 ## Draft History
 

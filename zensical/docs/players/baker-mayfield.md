@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Baker Mayfield has appeared on, se
 # Baker Mayfield
 
 - **Position:** QB
-- **Seasons:** 2018-2025
+- **Seasons:** 2018-present
 - **Fantasy Teams:** 6
 
 ## Career Summary
 
-- **Weeks Rostered:** 48 (20 started)
-- **Points in Lineup:** 382.56
+- **Weeks Rostered:** 50 (22 started)
+- **Points in Lineup:** 407.38
 - **Points on the Bench:** 453.78
 - **Best Week:** 34.56 - 2024 Wk 17 (consolation), [Roger That](../owners/pranav.md)
 - **Times Drafted:** 6 (first: 2019 R4 P31)
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2020 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 4 | 0 | 0.00 | 16.26 (benched) - 2020 Wk 2 |
 | 2024 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 17 | 4 | 107.90 | 34.56 - 2024 Wk 17 (consolation) |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | QB | 17 | 12 | 207.96 | 26.66 - 2025 Wk 5 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 2 | 2 | 24.82 | 13.18 - 2026 Wk 2 |
 
 ## Draft History
 

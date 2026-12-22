@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Caleb Williams has appeared on, se
 # Caleb Williams
 
 - **Position:** QB
-- **Seasons:** 2024-2025
-- **Fantasy Teams:** 2
+- **Seasons:** 2024-present
+- **Fantasy Teams:** 3
 
 ## Career Summary
 
-- **Weeks Rostered:** 34 (8 started)
-- **Points in Lineup:** 153.40
-- **Points on the Bench:** 403.82
+- **Weeks Rostered:** 49 (11 started)
+- **Points in Lineup:** 213.36
+- **Points on the Bench:** 571.42
 - **Best Week:** 38.70 - 2025 Wk 9, [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 3 (first: 2024 R10 P111)
 
@@ -27,6 +27,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 17 | 3 | 47.16 | 29.64 - 2024 Wk 6 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | QB | 17 | 5 | 106.24 | 38.70 - 2025 Wk 9 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 15 | 3 | 59.96 | 37.26 - 2026 Wk 1 |
 
 ## Draft History
 

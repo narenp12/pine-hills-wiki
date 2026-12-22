@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster DJ Moore has appeared on, season b
 # DJ Moore
 
 - **Position:** WR
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 11
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 12
 - **Championships:** 3 - 2021 [varun's victorious team](../owners/varun.md) (benched), 2022 [Jeremy's Neat Team](../owners/jeremy.md), 2024 [Stroud Boys](../owners/tanmay.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 117 (66 started)
-- **Points in Lineup:** 922.40
-- **Points on the Bench:** 551.08
+- **Weeks Rostered:** 132 (75 started)
+- **Points in Lineup:** 1040.50
+- **Points on the Bench:** 595.28
 - **Best Week:** 49.00 - 2023 Wk 5, [Stroud Boys](../owners/tanmay.md)
 - **Times Drafted:** 8 (first: 2019 R11 P87)
 
@@ -39,6 +39,7 @@ season: the player was on the roster that won the Final.
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 11 | 3 | 31.00 | 22.98 (benched) - 2025 Wk 9 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 2 | 2 | 23.60 | 21.90 - 2025 Wk 16 (Semifinal) |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 1 | 0 | 0.00 | 4.70 (benched) - 2025 Wk 13 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 15 | 9 | 118.10 | 29.30 - 2026 Wk 15 (Quarterfinal) |
 
 ## Draft History
 

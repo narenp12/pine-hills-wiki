@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Brock Purdy has appeared on, seaso
 # Brock Purdy
 
 - **Position:** QB
-- **Seasons:** 2023-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2023-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 37 (33 started)
-- **Points in Lineup:** 634.90
-- **Points on the Bench:** 23.84
+- **Weeks Rostered:** 52 (44 started)
+- **Points in Lineup:** 886.86
+- **Points on the Bench:** 74.42
 - **Best Week:** 37.92 - 2025 Wk 17 (consolation), [Save Me](../owners/naren.md)
 - **Times Drafted:** 4 (first: 2023 R14 P136)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | QB | 17 | 16 | 278.86 | 32.28 - 2024 Wk 17 (consolation) |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 4 | 4 | 106.34 | 37.92 - 2025 Wk 17 (consolation) |
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | QB | 2 | 1 | 18.78 | 18.78 - 2025 Wk 1 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | QB | 15 | 11 | 251.96 | 31.66 - 2026 Wk 10 |
 
 ## Draft History
 

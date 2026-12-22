@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Elijah Mitchell has appeared on, s
 # Elijah Mitchell
 
 - **Position:** RB
-- **Seasons:** 2021-2023
-- **Fantasy Teams:** 4
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 35 (6 started)
+- **Weeks Rostered:** 38 (6 started)
 - **Points in Lineup:** 103.10
-- **Points on the Bench:** 62.30
+- **Points on the Bench:** 75.60
 - **Best Week:** 27.80 - 2021 Wk 12, [The Herbs](../owners/naren.md)
 - **Times Drafted:** 2 (first: 2022 R4 P33)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2021 | [The Johnson and Johnson team](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 3 | 1 | 7.30 | 7.30 - 2021 Wk 2 |
 | 2022 | [L takes only](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 17 | 0 | 0.00 | 9.80 (benched) - 2022 Wk 10 |
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 4 | 0 | 0.00 | 7.40 (benched) - 2023 Wk 3 |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 3 | 0 | 0.00 | 7.70 (benched) - 2026 Wk 8 |
 
 ## Draft History
 

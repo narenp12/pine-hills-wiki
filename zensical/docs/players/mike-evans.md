@@ -6,18 +6,18 @@ description: "Every Pine Hills fantasy roster Mike Evans has appeared on, season
 # Mike Evans
 
 - **Position:** WR
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 - **Awards:** Team of the Season 2022 · Best Draft Pick 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 131 (96 started)
-- **Points in Lineup:** 1487.30
-- **Points on the Bench:** 238.40
+- **Weeks Rostered:** 146 (100 started)
+- **Points in Lineup:** 1523.50
+- **Points on the Bench:** 347.80
 - **Best Week:** 48.70 - 2022 Wk 17 (consolation), [Anish's Awesome Team](../owners/anish.md)
 - **Times Drafted:** 9 (first: 2018 R4 P23)
-- **League Records:** Most Weeks Rostered - 131 weeks
+- **League Records:** Most Weeks Rostered - 146 weeks
 - **Season Position Highs:** WR 2019
 
 ## Team History
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 17 | 16 | 277.30 | 29.20 - 2023 Wk 13 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | WR | 17 | 12 | 210.70 | 36.90 - 2024 Wk 15 (consolation) |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 17 | 4 | 34.00 | 19.20 (benched) - 2025 Wk 15 (consolation) |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 15 | 4 | 36.20 | 26.30 (benched) - 2026 Wk 5 |
 
 ## Draft History
 

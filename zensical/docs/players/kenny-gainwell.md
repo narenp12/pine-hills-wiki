@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Kenny Gainwell has appeared on, se
 # Kenny Gainwell
 
 - **Position:** RB
-- **Seasons:** 2021-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2021-present
+- **Fantasy Teams:** 6
 
 ## Career Summary
 
-- **Weeks Rostered:** 22 (7 started)
-- **Points in Lineup:** 103.50
-- **Points on the Bench:** 111.20
+- **Weeks Rostered:** 29 (10 started)
+- **Points in Lineup:** 131.80
+- **Points on the Bench:** 156.00
 - **Best Week:** 28.70 - 2025 Wk 16 (consolation), [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 2 (first: 2023 R11 P110)
 
@@ -31,13 +31,14 @@ season: the player was on the roster that won the Final.
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 6 | 0 | 0.00 | 12.50 (benched) - 2025 Wk 8 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 5 | 5 | 89.60 | 28.70 - 2025 Wk 16 (consolation) |
 | 2025 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 1 | 0 | 0.00 | 20.00 (benched) - 2025 Wk 12 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | RB | 7 | 3 | 28.30 | 19.00 (benched) - 2026 Wk 3 |
 
 ## Draft History
 
 | Year | Round | Overall | Drafted By |
 |------|-------|---------|------------|
 | 2023 | 11 | 110 | [Jeremy's Neat Team](../owners/jeremy.md) |
-| 2026 | 11 | 109 | [all hail dallas](../owners/varun.md) |
+| 2026 | 11 | 109 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

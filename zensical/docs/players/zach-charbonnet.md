@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Zach Charbonnet has appeared on, s
 # Zach Charbonnet
 
 - **Position:** RB
-- **Seasons:** 2023-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2023-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 39 (6 started)
-- **Points in Lineup:** 85.20
-- **Points on the Bench:** 281.70
+- **Weeks Rostered:** 54 (9 started)
+- **Points in Lineup:** 136.30
+- **Points on the Bench:** 316.60
 - **Best Week:** 38.30 (benched) - 2024 Wk 14, [Jeremy's Neat Team](../owners/jeremy.md)
 - **Times Drafted:** 4 (first: 2023 R11 P109)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 1 | 0 | 0.00 | 9.80 (benched) - 2023 Wk 12 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 17 | 2 | 43.60 | 38.30 (benched) - 2024 Wk 14 |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | RB | 17 | 4 | 41.60 | 26.20 (benched) - 2025 Wk 17 (consolation) |
+| 2026 | [anishattarde](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 15 | 3 | 51.10 | 26.50 - 2026 Wk 13 |
 
 ## Draft History
 

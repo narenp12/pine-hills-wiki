@@ -34,7 +34,7 @@ Games can end level. Yahoo drops a drawn game from the standings W-L entirely, s
 |---------|----------|
 | Home | League summary and the champions-by-year table |
 | Seasons | One page per year: standings, playoff bracket, awards, post-draft and end-of-season rosters |
-| Teams | One page per franchise: infobox, season log, rivalries |
+| Teams | Every team name used in the league, and the manager behind it |
 | Owners | One page per manager: career totals across every franchise they have run |
 | Players | One page per player ever rostered: team history, draft history, awards |
 | Records | Regular season only: single-season and single-game leaders by franchise, career records by manager, and a player book keyed to the player |
@@ -48,7 +48,7 @@ Games can end level. Yahoo drops a drawn game from the standings W-L entirely, s
 ## Project layout
 
 - `raw/` - source data: JSON season files and `bible.yaml`. **Committed**, so the pipeline runs from a plain checkout without the scraper.
-- `scraper/` - Rust capture tool that writes `raw/<year>.json` from Yahoo.
+- `scraper/` - Rust capture tool that writes `raw/<year>.json` from Sleeper (2026 on) or Yahoo (2018-2025).
 - `scripts/` - Python generation pipeline:
   - `generate.py` loads the season JSON and the bible, computes franchise and owner aggregates, and emits Markdown into `zensical/.stage/`.
   - `extract.py` is the Yahoo extraction toolkit; `import_export.py` adapts Fantasy Helper CSV/JSON exports into the canonical `raw/<year>.json`.
@@ -108,6 +108,8 @@ uv run pytest --cov -q
 Coverage is deliberately not in `addopts` - it roughly doubles the runtime of a suite that is otherwise quick enough to run on every save. The number measures executed Python lines only, so it credits nothing for the template assertions above.
 
 ## Adding new data
+
+Run `./scripts/update.sh`. [MAINTAINING.md](MAINTAINING.md) covers weekly updates, the end of a season and starting a new one. By hand:
 
 1. **Update the league bible** (`raw/bible.yaml`) with franchise aliases, owner aliases, franchise notes, team images, or lore. Champions and owners are derived from the data and must not be hand-edited.
 2. **Add new season JSON** (`raw/<year>.json`) - the generator ingests every file it finds.
@@ -188,12 +190,12 @@ eras:
   - name: Pine Hills V2
     platform: Sleeper
     first_season: 2026
-    captured: false
+    captured: true
 ```
 
 Omit `last_season` while an era is still running. The History page's "In This Wiki" column counts the seasons actually present in `raw/`, so an era whose data has not landed yet reads "None captured" rather than implying pages that do not exist.
 
-The 2018-2025 seasons on this wiki are the Yahoo era. The league moved to Sleeper for 2026 as **Pine Hills V2**, a new ten-team league rather than a continuation. Sleeper publishes a free read-only API, so 2026 needs no browser capture and lands in `raw/2026.json` directly; the scraper in `scraper/` remains Yahoo-only. The 2026 draft is captured; no game has been played, so the season carries a roster and a draft board but no record, finish or champion.
+The 2018-2025 seasons on this wiki are the Yahoo era. The league moved to Sleeper for 2026 as **Pine Hills V2**, a new ten-team league rather than a continuation. Sleeper publishes a free read-only API, so its seasons need no browser capture: `scripts/update.sh` writes `raw/<year>.json` directly. A season in progress carries rosters and results; its awards and champion follow the final.
 
 ### Lore
 

@@ -6,18 +6,18 @@ description: "Every Pine Hills fantasy roster Travis Kelce has appeared on, seas
 # Travis Kelce
 
 - **Position:** TE
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 - **Awards:** Team of the Season 2019, 2020, 2021, 2022
 
 ## Career Summary
 
-- **Weeks Rostered:** 131 (119 started)
-- **Points in Lineup:** 1949.86
-- **Points on the Bench:** 23.40
+- **Weeks Rostered:** 146 (131 started)
+- **Points in Lineup:** 2109.46
+- **Points on the Bench:** 45.20
 - **Best Week:** 41.10 - 2021 Wk 15 (Quarterfinal), [Roger That](../owners/pranav.md)
 - **Times Drafted:** 9 (first: 2018 R2 P10)
-- **League Records:** Most Weeks Rostered - 131 weeks · Most Career Starts - 119 starts · Most Awards - 4
+- **League Records:** Most Weeks Rostered - 146 weeks · Most Career Starts - 131 starts · Most Awards - 4
 - **Season Position Highs:** TE 2023
 
 ## Team History
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Ken Keenan Kum](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | TE | 17 | 15 | 219.40 | 35.90 - 2023 Wk 7 |
 | 2024 | [Joe Sheisty](../owners/anish.md) | [Anish](../owners/anish.md) | TE | 17 | 16 | 195.40 | 25.00 - 2024 Wk 8 |
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | TE | 17 | 16 | 189.00 | 24.10 - 2025 Wk 11 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | TE | 15 | 12 | 159.60 | 25.40 - 2026 Wk 11 |
 
 ## Draft History
 

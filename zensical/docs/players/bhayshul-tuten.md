@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Bhayshul Tuten has appeared on, se
 # Bhayshul Tuten
 
 - **Position:** RB
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 17 (11 started)
-- **Points in Lineup:** 87.90
-- **Points on the Bench:** 46.30
-- **Best Week:** 18.60 - 2025 Wk 15 (consolation), [Stroud Boys](../owners/tanmay.md)
+- **Weeks Rostered:** 32 (17 started)
+- **Points in Lineup:** 191.60
+- **Points on the Bench:** 126.20
+- **Best Week:** 29.90 - 2026 Wk 8, [silversur4](../owners/abhinav.md)
 - **Times Drafted:** 2 (first: 2025 R10 P114)
 
 ## Team History
@@ -26,6 +26,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 17 | 11 | 87.90 | 18.60 - 2025 Wk 15 (consolation) |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 15 | 6 | 103.70 | 29.90 - 2026 Wk 8 |
 
 ## Draft History
 

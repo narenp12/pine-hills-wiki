@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Texans has appeared on, season by 
 # Texans
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 
 ## Career Summary
 
-- **Weeks Rostered:** 47 (45 started)
-- **Points in Lineup:** 349.00
-- **Points on the Bench:** 20.00
+- **Weeks Rostered:** 62 (55 started)
+- **Points in Lineup:** 407.00
+- **Points on the Bench:** 58.00
 - **Best Week:** 20.00 - 2018 Wk 6, [Anish's Awesome Team](../owners/anish.md)
 - **Times Drafted:** 5 (first: 2018 R11 P63)
 
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | DEF | 17 | 17 | 128.00 | 19.00 - 2024 Wk 11 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | DEF | 10 | 10 | 91.00 | 15.00 - 2025 Wk 12 |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 5 | 5 | 43.00 | 14.00 - 2025 Wk 4 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | DEF | 15 | 10 | 58.00 | 16.00 - 2026 Wk 5 |
 
 ## Draft History
 

@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Tank Bigsby has appeared on, seaso
 # Tank Bigsby
 
 - **Position:** RB
-- **Seasons:** 2023-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2023-present
+- **Fantasy Teams:** 5
 
 ## Career Summary
 
-- **Weeks Rostered:** 15 (9 started)
+- **Weeks Rostered:** 16 (9 started)
 - **Points in Lineup:** 89.70
-- **Points on the Bench:** 13.70
+- **Points on the Bench:** 13.20
 - **Best Week:** 23.80 - 2024 Wk 7, [Big black big back](../owners/lokesh.md)
 - **Times Drafted:** 2 (first: 2023 R14 P139)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 12 | 9 | 89.70 | 23.80 - 2024 Wk 7 |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | RB | 1 | 0 | 0.00 | 3.20 (benched) - 2025 Wk 1 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 1 | 0 | 0.00 | 0.70 (benched) - 2025 Wk 10 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 1 | 0 | 0.00 | -0.50 (benched) - 2026 Wk 3 |
 
 ## Draft History
 

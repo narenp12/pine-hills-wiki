@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Colts has appeared on, season by s
 # Colts
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 11
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 12
 - **Awards:** Team of the Season 2020
 
 ## Career Summary
 
-- **Weeks Rostered:** 63 (45 started)
-- **Points in Lineup:** 355.00
+- **Weeks Rostered:** 69 (51 started)
+- **Points in Lineup:** 401.00
 - **Points on the Bench:** 96.00
 - **Best Week:** 26.00 - 2020 Wk 3, [Imagine Losing](../owners/om.md)
 - **Times Drafted:** 4 (first: 2020 R11 P106)
@@ -41,6 +41,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 1 | 1 | -4.00 | -4.00 - 2024 Wk 17 (consolation) |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | DEF | 13 | 6 | 34.00 | 17.00 - 2025 Wk 5 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 1 | 1 | 15.00 | 15.00 - 2025 Wk 3 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | DEF | 6 | 6 | 46.00 | 19.00 - 2026 Wk 14 |
 
 ## Draft History
 

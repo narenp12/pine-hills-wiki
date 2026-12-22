@@ -6,19 +6,19 @@ description: "Every Pine Hills fantasy roster Patrick Mahomes has appeared on, s
 # Patrick Mahomes
 
 - **Position:** QB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 - **Championships:** 1 - 2022 [Jeremy's Neat Team](../owners/jeremy.md)
 - **Awards:** Finals MVP 2022
 
 ## Career Summary
 
-- **Weeks Rostered:** 131 (112 started)
-- **Points in Lineup:** 2511.46
-- **Points on the Bench:** 139.68
+- **Weeks Rostered:** 146 (123 started)
+- **Points in Lineup:** 2685.48
+- **Points on the Bench:** 216.76
 - **Best Week:** 40.00 - 2020 Wk 3, [Sharman's Scorpions](../owners/sharman.md)
 - **Times Drafted:** 9 (first: 2018 R12 P67)
-- **League Records:** Most Weeks Rostered - 131 weeks · Most Career Points - 2511.46
+- **League Records:** Most Weeks Rostered - 146 weeks · Most Career Points - 2685.48
 - **Season Position Highs:** QB 2020
 
 ## Team History
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Ken Keenan Kum](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | QB | 17 | 14 | 261.30 | 34.86 - 2023 Wk 7 |
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 17 | 14 | 252.26 | 28.76 - 2024 Wk 12 |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | QB | 17 | 14 | 296.68 | 31.48 - 2025 Wk 6 |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | QB | 15 | 11 | 174.02 | 35.42 - 2026 Wk 10 |
 
 ## Draft History
 

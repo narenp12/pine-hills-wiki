@@ -7,7 +7,7 @@ site_url = "https://narenp12.github.io/pine-hills-wiki"   # required for instant
 site_description = "The collaborative history of the Pine Hills Fantasy League."
 site_author = "Pine Hills League"
 # Plain hyphen, per the project's no-en/em-dash rule (zensical/transform.py).
-copyright = "&copy; 2018-2026 Pine Hills Fantasy League"
+copyright = "&copy; 2018-present Pine Hills Fantasy League"
 repo_url = "https://github.com/narenp12/pine-hills-wiki"
 repo_name = "narenp12/pine-hills-wiki"
 docs_dir = "docs"

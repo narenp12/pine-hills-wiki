@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Jaxson Dart has appeared on, seaso
 # Jaxson Dart
 
 - **Position:** QB
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 - **Championships:** 1 - 2025 [Jeremy's Neat Team](../owners/jeremy.md) (benched)
 
 ## Career Summary
 
-- **Weeks Rostered:** 10 (1 started)
+- **Weeks Rostered:** 16 (1 started)
 - **Points in Lineup:** 19.42
-- **Points on the Bench:** 116.32
+- **Points on the Bench:** 143.72
 - **Best Week:** 27.24 (benched) - 2025 Wk 9, [Jeremy's Neat Team](../owners/jeremy.md)
 - **Times Drafted:** 1 (first: 2026 R11 P101)
 
@@ -27,6 +27,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | QB | 10 | 1 | 19.42 | 27.24 (benched) - 2025 Wk 9 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | QB | 6 | 0 | 0.00 | 26.60 (benched) - 2026 Wk 1 |
 
 ## Draft History
 

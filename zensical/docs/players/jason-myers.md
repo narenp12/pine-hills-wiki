@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Jason Myers has appeared on, seaso
 # Jason Myers
 
 - **Position:** K
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 10
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 11
 
 ## Career Summary
 
-- **Weeks Rostered:** 64 (64 started)
-- **Points in Lineup:** 598.00
+- **Weeks Rostered:** 74 (74 started)
+- **Points in Lineup:** 663.00
 - **Points on the Bench:** 0.00
 - **Best Week:** 24.00 - 2025 Wk 15 (consolation), [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 2 (first: 2021 R15 P150)
@@ -38,6 +38,8 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | K | 1 | 1 | 10.00 | 10.00 - 2024 Wk 1 |
 | 2025 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | K | 9 | 9 | 121.00 | 24.00 - 2025 Wk 15 (consolation) |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | K | 3 | 3 | 25.00 | 10.00 - 2025 Wk 6 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | K | 9 | 9 | 58.00 | 15.00 - 2026 Wk 15 (Quarterfinal) |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | K | 1 | 1 | 7.00 | 7.00 - 2026 Wk 1 |
 
 ## Draft History
 

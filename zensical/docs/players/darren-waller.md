@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Darren Waller has appeared on, sea
 # Darren Waller
 
 - **Position:** TE
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 9
 - **Championships:** 1 - 2019 [Curry's legit team](../owners/lokesh.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 89 (59 started)
-- **Points in Lineup:** 744.50
+- **Weeks Rostered:** 90 (60 started)
+- **Points in Lineup:** 749.30
 - **Points on the Bench:** 68.40
 - **Best Week:** 45.00 - 2020 Wk 13, [My team is Koo(l)](../owners/lokesh.md)
 - **Times Drafted:** 4 (first: 2020 R4 P31)
@@ -36,6 +36,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | TE | 17 | 8 | 80.40 | 22.80 - 2023 Wk 7 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | TE | 5 | 2 | 9.20 | 18.80 (benched) - 2025 Wk 5 |
 | 2025 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | TE | 1 | 1 | 7.00 | 7.00 - 2025 Wk 16 (Semifinal) |
+| 2026 | [Bed Bath & Bijan](../owners/michael.md) | [Michael](../owners/michael.md) | TE | 1 | 1 | 4.80 | 4.80 - 2026 Wk 1 |
 
 ## Draft History
 

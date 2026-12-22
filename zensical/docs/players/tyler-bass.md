@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Tyler Bass has appeared on, season
 # Tyler Bass
 
 - **Position:** K
-- **Seasons:** 2020-2024
-- **Fantasy Teams:** 6
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 7
 
 ## Career Summary
 
-- **Weeks Rostered:** 68 (65 started)
-- **Points in Lineup:** 549.00
+- **Weeks Rostered:** 73 (70 started)
+- **Points in Lineup:** 589.00
 - **Points on the Bench:** 8.00
 - **Best Week:** 23.00 - 2022 Wk 11, [Sharman's Scorpions](../owners/sharman.md)
 - **Times Drafted:** 4 (first: 2021 R11 P105)
@@ -32,6 +32,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | K | 17 | 17 | 130.00 | 17.00 - 2023 Wk 11 |
 | 2024 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | K | 11 | 11 | 99.00 | 14.00 - 2024 Wk 9 |
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | K | 4 | 3 | 29.00 | 15.00 - 2024 Wk 15 (Quarterfinal) |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | K | 5 | 5 | 40.00 | 13.00 - 2026 Wk 9 |
 
 ## Draft History
 

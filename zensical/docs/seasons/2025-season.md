@@ -249,7 +249,7 @@ Post-draft and end-of-season lineups as the league's platform recorded them. Ben
     | BN | [Christian McCaffrey](../players/christian-mccaffrey.md) | RB | 23.20 |
     | BN | [Dylan Sampson](../players/dylan-sampson.md) | RB | 17.30 |
     | BN | [Zach Ertz](../players/zach-ertz.md) | TE | 11.60 |
-    | BN | [Brian Robinson](../players/brian-robinson.md) | RB | 4.70 |
+    | BN | [Brian Robinson Jr.](../players/brian-robinson-jr.md) | RB | 4.70 |
     | BN | [Josh Downs](../players/josh-downs.md) | WR | 3.20 |
 
     **End of season - week 17**

@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Cowboys has appeared on, season by
 # Cowboys
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 10
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 11
 - **Championships:** 1 - 2021 [varun's victorious team](../owners/varun.md)
 - **Awards:** Team of the Season 2022
 
 ## Career Summary
 
-- **Weeks Rostered:** 66 (58 started)
-- **Points in Lineup:** 523.00
+- **Weeks Rostered:** 79 (69 started)
+- **Points in Lineup:** 574.00
 - **Points on the Bench:** 55.00
 - **Best Week:** 37.00 - 2023 Wk 1, [Roger That](../owners/pranav.md)
 - **Times Drafted:** 5 (first: 2020 R15 P150)
@@ -45,6 +45,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 17 | 14 | 145.00 | 37.00 - 2023 Wk 1 |
 | 2024 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 17 | 17 | 103.00 | 22.00 - 2024 Wk 12 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 1 | 1 | 9.00 | 9.00 - 2025 Wk 11 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | DEF | 13 | 11 | 51.00 | 9.00 - 2026 Wk 8 |
 
 ## Draft History
 
@@ -54,7 +55,7 @@ season: the player was on the roster that won the Final.
 | 2022 | 15 | 150 | [Super Squirrels](../owners/abhinav.md) |
 | 2023 | 8 | 74 | [Roger That](../owners/pranav.md) |
 | 2024 | 8 | 93 | [Roger That](../owners/pranav.md) |
-| 2026 | 12 | 112 | [all hail dallas](../owners/varun.md) |
+| 2026 | 12 | 112 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster A.J. Brown has appeared on, season
 # A.J. Brown
 
 - **Position:** WR
-- **Seasons:** 2019-2025
-- **Fantasy Teams:** 5
+- **Seasons:** 2019-present
+- **Fantasy Teams:** 6
 - **Championships:** 1 - 2020 [Roger That](../owners/pranav.md)
 
 ## Career Summary
 
-- **Weeks Rostered:** 103 (83 started)
-- **Points in Lineup:** 1337.90
-- **Points on the Bench:** 100.30
+- **Weeks Rostered:** 114 (84 started)
+- **Points in Lineup:** 1343.50
+- **Points on the Bench:** 118.50
 - **Best Week:** 39.60 - 2022 Wk 8, [Roger That](../owners/pranav.md)
 - **Times Drafted:** 7 (first: 2020 R4 P39)
 
@@ -34,6 +34,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | WR | 17 | 15 | 287.90 | 38.50 - 2023 Wk 4 |
 | 2024 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 17 | 13 | 193.30 | 25.00 - 2024 Wk 15 (Quarterfinal) |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | WR | 17 | 15 | 220.30 | 35.20 - 2025 Wk 13 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | WR | 11 | 1 | 5.60 | 7.80 (benched) - 2026 Wk 7 |
 
 ## Draft History
 

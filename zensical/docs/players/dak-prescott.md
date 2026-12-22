@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Dak Prescott has appeared on, seas
 # Dak Prescott
 
 - **Position:** QB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 
 ## Career Summary
 
-- **Weeks Rostered:** 111 (62 started)
-- **Points in Lineup:** 1250.86
-- **Points on the Bench:** 500.50
+- **Weeks Rostered:** 126 (71 started)
+- **Points in Lineup:** 1453.46
+- **Points on the Bench:** 606.06
 - **Best Week:** 39.80 - 2020 Wk 2, [Kaushal's Potatoes](../owners/kaushal.md)
 - **Times Drafted:** 8 (first: 2019 R6 P41)
 
@@ -33,6 +33,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 17 | 8 | 180.44 | 38.86 - 2023 Wk 10 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | QB | 17 | 7 | 108.90 | 29.86 - 2024 Wk 3 |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | QB | 17 | 13 | 239.52 | 30.96 (benched) - 2025 Wk 4 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | QB | 15 | 9 | 202.60 | 35.90 - 2026 Wk 11 |
 
 ## Draft History
 
@@ -45,7 +46,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 10 | 98 | [BBigg MACKS](../owners/naren.md) |
 | 2024 | 6 | 71 | [varun's victorious team](../owners/varun.md) |
 | 2025 | 7 | 74 | [Michael's Marvelous Team](../owners/michael.md) |
-| 2026 | 7 | 69 | [all hail dallas](../owners/varun.md) |
+| 2026 | 7 | 69 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

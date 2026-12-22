@@ -6,13 +6,13 @@ description: "Every Pine Hills fantasy roster Chiefs has appeared on, season by 
 # Chiefs
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 9
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 11
 
 ## Career Summary
 
-- **Weeks Rostered:** 81 (57 started)
-- **Points in Lineup:** 419.00
+- **Weeks Rostered:** 85 (61 started)
+- **Points in Lineup:** 443.00
 - **Points on the Bench:** 128.00
 - **Best Week:** 24.00 - 2020 Wk 7, [Roger That](../owners/pranav.md)
 - **Times Drafted:** 6 (first: 2020 R10 P100)
@@ -37,6 +37,8 @@ season: the player was on the roster that won the Final.
 | 2023 | [Ken Keenan Kum](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | DEF | 2 | 2 | 24.00 | 14.00 - 2023 Wk 6 |
 | 2024 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | DEF | 17 | 12 | 93.00 | 21.00 - 2024 Wk 15 (Quarterfinal) |
 | 2025 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | DEF | 17 | 17 | 81.00 | 13.00 - 2025 Wk 7 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 3 | 3 | 16.00 | 9.00 - 2026 Wk 3 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | DEF | 1 | 1 | 8.00 | 8.00 - 2026 Wk 11 |
 
 ## Draft History
 

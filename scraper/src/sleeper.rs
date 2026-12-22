@@ -422,6 +422,47 @@ fn round_label(rounds_from_final: i64) -> String {
     }
 }
 
+/// Fill in `w`/`l` from the weekly scores where Sleeper has not yet done so.
+///
+/// Sleeper can leave a bracket game undecided for days after its week is
+/// scored. Without this the week's bracket games read as consolation. A result
+/// Sleeper has set is never overridden, and a level score stays undecided.
+fn decide_from_scores(
+    rows: &mut [BracketRow],
+    week_scores: &BTreeMap<u32, HashMap<i64, f64>>,
+    playoff_week_start: u32,
+) {
+    // Round order, so a later round can read the winners just filled in.
+    let mut order: Vec<usize> = (0..rows.len()).collect();
+    order.sort_by_key(|&i| rows[i].r);
+    for i in order {
+        if rows[i].w.is_some() {
+            continue;
+        }
+        let resolve = |slot: Option<i64>, feed: Option<(char, i64)>| {
+            slot.or_else(|| {
+                let (kind, m) = feed?;
+                let source = rows.iter().find(|g| g.m == m)?;
+                if kind == 'w' { source.w } else { source.l }
+            })
+        };
+        let t1 = resolve(rows[i].t1, rows[i].t1_from);
+        let t2 = resolve(rows[i].t2, rows[i].t2_from);
+        let week = playoff_week_start + (rows[i].r as u32).saturating_sub(1);
+        let (Some(t1), Some(t2), Some(scores)) = (t1, t2, week_scores.get(&week)) else {
+            continue;
+        };
+        let (Some(&s1), Some(&s2)) = (scores.get(&t1), scores.get(&t2)) else {
+            continue;
+        };
+        if s1 != s2 {
+            let (w, l) = if s1 > s2 { (t1, t2) } else { (t2, t1) };
+            rows[i].w = Some(w);
+            rows[i].l = Some(l);
+        }
+    }
+}
+
 fn build_bracket(
     rows: &[BracketRow],
     teams: &BTreeMap<i64, TeamRef>,
@@ -462,13 +503,14 @@ fn build_bracket(
         let scores = week_scores.get(&week);
 
         let mut match_teams = Vec::new();
-        for slot in [
-            resolve(g.t1, g.t1_from),
-            resolve(g.t2, g.t2_from),
-        ]
-        .into_iter()
-        .flatten()
-        {
+        // An unplayed round is emitted with no teams: a 0-0 pairing would be
+        // counted downstream as a playoff game that happened.
+        let slots = if scores.is_some() {
+            [resolve(g.t1, g.t1_from), resolve(g.t2, g.t2_from)]
+        } else {
+            [None, None]
+        };
+        for slot in slots.into_iter().flatten() {
             match_teams.push(MatchTeam {
                 name: teams
                     .get(&slot)
@@ -551,7 +593,7 @@ pub fn build_season(p: &Payloads, scored_through: u32) -> Result<Season> {
     let teams = team_refs(p, &league_id)?;
     let slots = starting_slots(league);
 
-    let winners = bracket_rows(&p.winners_bracket);
+    let mut winners = bracket_rows(&p.winners_bracket);
     let losers = bracket_rows(&p.losers_bracket);
 
     // The postseason runs one week per bracket round. Sleeper schedules matchups
@@ -569,7 +611,9 @@ pub fn build_season(p: &Payloads, scored_through: u32) -> Result<Season> {
     let mut points_against: HashMap<i64, f64> = HashMap::new();
 
     for (&week, json) in &p.matchups {
-        if week > scored_through {
+        // Weeks after the final are not fantasy games, but Sleeper still serves
+        // their rosters.
+        if week > scored_through || week > playoff_week_end {
             continue;
         }
         let entries = week_entries(json);
@@ -581,17 +625,21 @@ pub fn build_season(p: &Payloads, scored_through: u32) -> Result<Season> {
         let games: Vec<Matchup> = pair_week(&entries)
             .iter()
             .map(|(a, b)| {
-                *points_for.entry(a.roster_id).or_default() += a.points;
-                *points_for.entry(b.roster_id).or_default() += b.points;
-                *points_against.entry(a.roster_id).or_default() += b.points;
-                *points_against.entry(b.roster_id).or_default() += a.points;
+                // Regular season only, as Yahoo reported it. Playoff points would
+                // also corrupt the seeding tiebreak below.
+                if week < playoff_week_start {
+                    *points_for.entry(a.roster_id).or_default() += a.points;
+                    *points_for.entry(b.roster_id).or_default() += b.points;
+                    *points_against.entry(a.roster_id).or_default() += b.points;
+                    *points_against.entry(b.roster_id).or_default() += a.points;
+                }
                 to_matchup(a, b, &teams)
             })
             .collect();
 
         if !games.is_empty() {
             matchups.insert(week.to_string(), games.clone());
-            if (playoff_week_start..=playoff_week_end).contains(&week) {
+            if week >= playoff_week_start {
                 playoff_weeks.insert(week.to_string(), games);
             }
         }
@@ -611,6 +659,16 @@ pub fn build_season(p: &Payloads, scored_through: u32) -> Result<Season> {
     }
 
     // ---- bracket, final finish and seeds -----------------------------------
+    // Total points sum floats; scores carry two decimals.
+    for total in points_for.values_mut().chain(points_against.values_mut()) {
+        *total = (*total * 100.0).round() / 100.0;
+    }
+
+    // `playoff_round_type` 0 is one week per round, the only shape the
+    // round-to-week arithmetic covers.
+    if as_i64(&league["settings"]["playoff_round_type"]) == 0 {
+        decide_from_scores(&mut winners, &week_scores, playoff_week_start);
+    }
     let finish = finishes(&winners, &losers, playoff_teams);
 
     // Before a single game is played every team is 0-0 with 0 points, so any
@@ -769,7 +827,7 @@ fn build_draft(p: &Payloads, teams: &BTreeMap<i64, TeamRef>) -> Draft {
 // network
 // --------------------------------------------------------------------------- //
 
-async fn get_json(client: &reqwest::Client, url: &str) -> Result<Value> {
+pub async fn get_json(client: &reqwest::Client, url: &str) -> Result<Value> {
     let response = client
         .get(url)
         .send()
@@ -822,37 +880,31 @@ pub async fn fetch_payloads(
         client,
         &format!("{API_BASE}/league/{league_id}/winners_bracket"),
     )
-    .await
-    .unwrap_or(Value::Null);
+    .await?;
     let losers_bracket = get_json(
         client,
         &format!("{API_BASE}/league/{league_id}/losers_bracket"),
     )
-    .await
-    .unwrap_or(Value::Null);
+    .await?;
 
     // The draft id hangs off the league, so no separate /drafts call is needed.
     let draft_id = as_str(&league["draft_id"]);
     let picks = if draft_id.is_empty() {
         Value::Null
     } else {
-        get_json(client, &format!("{API_BASE}/draft/{draft_id}/picks"))
-            .await
-            .unwrap_or(Value::Null)
+        get_json(client, &format!("{API_BASE}/draft/{draft_id}/picks")).await?
     };
 
     let mut matchups = BTreeMap::new();
     for week in 1..=scored.min(MAX_WEEK) {
         let url = format!("{API_BASE}/league/{league_id}/matchups/{week}");
-        match get_json(client, &url).await {
-            Ok(json) => {
-                if json.as_array().is_some_and(|a| a.is_empty()) {
-                    break;
-                }
-                matchups.insert(week, json);
-            }
-            Err(err) => tracing::warn!("week {week}: {err:#}"),
+        // A failed request stops the capture: the season file is written whole,
+        // so skipping a week would erase it.
+        let json = get_json(client, &url).await?;
+        if json.as_array().is_some_and(|a| a.is_empty()) {
+            break;
         }
+        matchups.insert(week, json);
     }
 
     Ok(Payloads {
@@ -871,17 +923,30 @@ pub async fn fetch_payloads(
 // player dictionary
 // --------------------------------------------------------------------------- //
 
+/// How long the cached dictionary is trusted. An old one lacks new rookies,
+/// who would then appear under their numeric ids.
+const PLAYER_CACHE_MAX_AGE: std::time::Duration = std::time::Duration::from_secs(24 * 60 * 60);
+
+fn read_player_cache(cache: &std::path::Path) -> Option<HashMap<String, (String, String)>> {
+    let text = std::fs::read_to_string(cache).ok()?;
+    let map: HashMap<String, (String, String)> = serde_json::from_str(&text).ok()?;
+    (!map.is_empty()).then_some(map)
+}
+
 /// `/players/nfl` is ~15 MB and Sleeper's docs ask that it be pulled at most
 /// once a day, so it is trimmed to the two fields we need and cached on disk.
 pub async fn load_players(
     client: &reqwest::Client,
     cache: &std::path::Path,
 ) -> Result<HashMap<String, (String, String)>> {
-    if let Ok(text) = std::fs::read_to_string(cache) {
-        if let Ok(map) = serde_json::from_str::<HashMap<String, (String, String)>>(&text) {
-            if !map.is_empty() {
-                return Ok(map);
-            }
+    let fresh = std::fs::metadata(cache)
+        .and_then(|meta| meta.modified())
+        .ok()
+        .and_then(|modified| modified.elapsed().ok())
+        .is_some_and(|age| age < PLAYER_CACHE_MAX_AGE);
+    if fresh {
+        if let Some(map) = read_player_cache(cache) {
+            return Ok(map);
         }
     }
 

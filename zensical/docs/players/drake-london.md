@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Drake London has appeared on, seas
 # Drake London
 
 - **Position:** WR
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 5
 - **Awards:** Team of the Season 2024
 
 ## Career Summary
 
-- **Weeks Rostered:** 68 (38 started)
-- **Points in Lineup:** 504.60
+- **Weeks Rostered:** 83 (53 started)
+- **Points in Lineup:** 709.30
 - **Points on the Bench:** 246.48
 - **Best Week:** 38.80 - 2025 Wk 9, [Save Me](../owners/naren.md)
 - **Times Drafted:** 5 (first: 2022 R11 P101)
@@ -30,6 +30,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | WR | 17 | 5 | 50.00 | 29.20 (benched) - 2023 Wk 14 |
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | WR | 17 | 17 | 240.10 | 33.40 - 2024 Wk 5 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 17 | 11 | 184.10 | 38.80 - 2025 Wk 9 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | WR | 15 | 15 | 204.70 | 28.40 - 2026 Wk 3 |
 
 ## Draft History
 

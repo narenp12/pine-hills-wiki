@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Eagles has appeared on, season by 
 # Eagles
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
+- **Seasons:** 2018-present
 - **Fantasy Teams:** 13
 - **Awards:** Team of the Season 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 79 (64 started)
-- **Points in Lineup:** 519.00
-- **Points on the Bench:** 70.00
+- **Weeks Rostered:** 94 (72 started)
+- **Points in Lineup:** 568.00
+- **Points on the Bench:** 96.00
 - **Best Week:** 35.00 - 2019 Wk 5, [Curry's legit team](../owners/lokesh.md)
 - **Times Drafted:** 7 (first: 2018 R5 P30)
 
@@ -47,6 +47,7 @@ season: the player was on the roster that won the Final.
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 2 | 2 | 18.00 | 13.00 - 2025 Wk 17 (consolation) |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 2 | 2 | 4.00 | 3.00 - 2025 Wk 1 |
 | 2025 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | DEF | 1 | 1 | 16.00 | 16.00 - 2025 Wk 15 (Quarterfinal) |
+| 2026 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | DEF | 15 | 8 | 49.00 | 15.00 - 2026 Wk 13 |
 
 ## Draft History
 

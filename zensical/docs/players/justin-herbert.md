@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Justin Herbert has appeared on, se
 # Justin Herbert
 
 - **Position:** QB
-- **Seasons:** 2020-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2020-present
+- **Fantasy Teams:** 7
 
 ## Career Summary
 
-- **Weeks Rostered:** 96 (69 started)
+- **Weeks Rostered:** 99 (69 started)
 - **Points in Lineup:** 1292.18
-- **Points on the Bench:** 365.28
+- **Points on the Bench:** 403.16
 - **Best Week:** 42.82 - 2021 Wk 5, [The Herbs](../owners/naren.md)
 - **Times Drafted:** 6 (first: 2021 R6 P60)
 - **Season Position Highs:** QB 2021
@@ -33,6 +33,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | QB | 17 | 14 | 186.04 | 29.42 (benched) - 2023 Wk 10 |
 | 2024 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | QB | 17 | 1 | 13.72 | 24.44 (benched) - 2024 Wk 17 (consolation) |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 15 | 12 | 228.98 | 29.90 - 2025 Wk 7 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 3 | 0 | 0.00 | 14.26 (benched) - 2026 Wk 1 |
 
 ## Draft History
 

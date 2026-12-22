@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Travis Etienne Jr. has appeared on
 # Travis Etienne Jr.
 
 - **Position:** RB
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 4
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 5
 - **Championships:** 1 - 2025 [Jeremy's Neat Team](../owners/jeremy.md)
 - **Awards:** Team of the Season 2025
 
 ## Career Summary
 
-- **Weeks Rostered:** 68 (47 started)
-- **Points in Lineup:** 642.80
-- **Points on the Bench:** 195.90
+- **Weeks Rostered:** 83 (51 started)
+- **Points in Lineup:** 673.70
+- **Points on the Bench:** 264.50
 - **Best Week:** 36.40 - 2023 Wk 5, [Stroud Boys](../owners/tanmay.md)
 - **Times Drafted:** 5 (first: 2022 R5 P47)
 
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 17 | 16 | 268.70 | 36.40 - 2023 Wk 5 |
 | 2024 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | RB | 17 | 11 | 74.70 | 14.80 - 2024 Wk 2 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 17 | 13 | 202.00 | 31.50 - 2025 Wk 15 (Quarterfinal) |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 15 | 4 | 30.90 | 14.90 (benched) - 2026 Wk 14 |
 
 ## Draft History
 

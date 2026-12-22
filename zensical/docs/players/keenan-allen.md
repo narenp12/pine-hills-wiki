@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Keenan Allen has appeared on, seas
 # Keenan Allen
 
 - **Position:** WR
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 12
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 14
 - **Championships:** 1 - 2024 [Stroud Boys](../owners/tanmay.md) (benched)
 
 ## Career Summary
 
-- **Weeks Rostered:** 125 (86 started)
+- **Weeks Rostered:** 131 (86 started)
 - **Points in Lineup:** 1391.86
-- **Points on the Bench:** 270.20
+- **Points on the Bench:** 312.40
 - **Best Week:** 45.46 - 2023 Wk 3, [Ken Keenan Kum](../owners/lokesh.md)
 - **Times Drafted:** 8 (first: 2018 R4 P24)
 
@@ -38,6 +38,8 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | WR | 5 | 0 | 0.00 | 6.90 (benched) - 2024 Wk 1 |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | WR | 3 | 0 | 0.00 | 21.10 (benched) - 2024 Wk 6 |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | WR | 14 | 8 | 106.20 | 28.90 - 2025 Wk 7 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | WR | 5 | 0 | 0.00 | 22.90 (benched) - 2026 Wk 13 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 1 | 0 | 0.00 | 0.00 (benched) - 2026 Wk 4 |
 
 ## Draft History
 

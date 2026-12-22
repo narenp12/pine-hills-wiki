@@ -6,19 +6,19 @@ description: "Every Pine Hills fantasy roster Josh Allen has appeared on, season
 # Josh Allen
 
 - **Position:** QB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 9
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 10
 - **Awards:** MVP 2023 · Team of the Season 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 114 (97 started)
-- **Points in Lineup:** 2267.02
-- **Points on the Bench:** 273.96
+- **Weeks Rostered:** 129 (110 started)
+- **Points in Lineup:** 2581.54
+- **Points on the Bench:** 301.52
 - **Best Week:** 51.88 (benched) - 2024 Wk 14, [Michael's Marvelous Team](../owners/michael.md)
 - **Times Drafted:** 7 (first: 2020 R5 P45)
 - **League Records:** Highest-Scoring Benched Player - 51.88 (QB) · Highest QB Week - 44.68
-- **Season Position Highs:** QB 2023, 2025
+- **Season Position Highs:** QB 2023, 2025, 2026
 
 ## Team History
 
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | QB | 17 | 16 | 385.58 | 40.66 - 2023 Wk 12 |
 | 2024 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | QB | 17 | 11 | 228.32 | 51.88 (benched) - 2024 Wk 14 |
 | 2025 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | QB | 17 | 17 | 374.62 | 44.68 - 2025 Wk 11 |
+| 2026 | [bigbootytan](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | QB | 15 | 13 | 314.52 | 40.82 - 2026 Wk 2 |
 
 ## Draft History
 

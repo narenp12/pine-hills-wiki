@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Vikings has appeared on, season by
 # Vikings
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 8
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 9
 - **Awards:** Team of the Season 2024
 
 ## Career Summary
 
-- **Weeks Rostered:** 56 (44 started)
-- **Points in Lineup:** 386.00
-- **Points on the Bench:** 43.00
+- **Weeks Rostered:** 68 (55 started)
+- **Points in Lineup:** 484.00
+- **Points on the Bench:** 44.00
 - **Best Week:** 30.00 - 2025 Wk 3, [varun's victorious team](../owners/varun.md)
 - **Times Drafted:** 7 (first: 2018 R8 P48)
 - **Season Position Highs:** DEF 2025
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2024 | [Kamara's a b*tch](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 13 | 12 | 104.00 | 16.00 - 2024 Wk 5 |
 | 2024 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | DEF | 1 | 1 | 22.00 | 22.00 - 2024 Wk 1 |
 | 2025 | [varun's victorious team](../owners/varun.md) | [Varun](../owners/varun.md) | DEF | 9 | 6 | 47.00 | 30.00 - 2025 Wk 3 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 12 | 11 | 98.00 | 21.00 - 2026 Wk 10 |
 
 ## Draft History
 
@@ -48,7 +49,7 @@ season: the player was on the roster that won the Final.
 | 2022 | 15 | 148 | [L takes only](../owners/lokesh.md) |
 | 2024 | 11 | 126 | [Michael's Marvelous Team](../owners/michael.md) |
 | 2025 | 14 | 161 | [varun's victorious team](../owners/varun.md) |
-| 2026 | 15 | 145 | [CurryMan123](../owners/lokesh.md) |
+| 2026 | 15 | 145 | [Love Hurts](../owners/lokesh.md) |
 
 ## Related
 

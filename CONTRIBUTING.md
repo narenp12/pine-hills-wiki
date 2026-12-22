@@ -5,6 +5,8 @@ The wiki is generated. Almost nothing under `zensical/docs/` is edited by hand -
 a generated page is overwritten on the next build. Change the source, then
 regenerate.
 
+For updating the season's data, see [MAINTAINING.md](MAINTAINING.md).
+
 ## Where to make a change
 
 | To change | Edit | Notes |

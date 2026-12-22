@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Christian McCaffrey has appeared o
 # Christian McCaffrey
 
 - **Position:** RB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 7
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 8
 - **Championships:** 1 - 2020 [Roger That](../owners/pranav.md) (benched)
 - **Awards:** Team of the Season 2022 · Best Draft Pick 2018
 
 ## Career Summary
 
-- **Weeks Rostered:** 127 (89 started)
-- **Points in Lineup:** 2127.56
+- **Weeks Rostered:** 142 (103 started)
+- **Points in Lineup:** 2440.46
 - **Points on the Bench:** 61.30
 - **Best Week:** 48.70 - 2023 Wk 4, [BBigg MACKS](../owners/naren.md)
 - **Times Drafted:** 9 (first: 2018 R11 P65)
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 17 | 16 | 391.30 | 48.70 - 2023 Wk 4 |
 | 2024 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | RB | 13 | 4 | 31.10 | 16.70 (benched) - 2024 Wk 10 |
 | 2025 | [Indiana Jones](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 17 | 15 | 381.70 | 39.10 - 2025 Wk 7 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 15 | 14 | 312.90 | 46.30 - 2026 Wk 10 |
 
 ## Draft History
 
@@ -50,7 +51,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 1 | 3 | [BBigg MACKS](../owners/naren.md) |
 | 2024 | 1 | 1 | [Sharman's Scorpions](../owners/sharman.md) |
 | 2025 | 1 | 9 | [Indiana Jones](../owners/anish.md) |
-| 2026 | 1 | 5 | [CurryMan123](../owners/lokesh.md) |
+| 2026 | 1 | 5 | [Love Hurts](../owners/lokesh.md) |
 
 ## Related
 

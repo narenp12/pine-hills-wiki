@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Jared Goff has appeared on, season
 # Jared Goff
 
 - **Position:** QB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 9
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 10
 
 ## Career Summary
 
-- **Weeks Rostered:** 93 (30 started)
-- **Points in Lineup:** 616.08
-- **Points on the Bench:** 937.32
+- **Weeks Rostered:** 108 (35 started)
+- **Points in Lineup:** 717.04
+- **Points on the Bench:** 1093.06
 - **Best Week:** 41.06 - 2024 Wk 15 (consolation), [Jeremy's Neat Team](../owners/jeremy.md)
 - **Times Drafted:** 6 (first: 2019 R14 P106)
 
@@ -38,6 +38,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | QB | 17 | 1 | 21.12 | 31.12 (benched) - 2023 Wk 15 (Quarterfinal) |
 | 2024 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | QB | 17 | 8 | 185.70 | 41.06 - 2024 Wk 15 (consolation) |
 | 2025 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | QB | 15 | 3 | 55.34 | 33.96 (benched) - 2025 Wk 2 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | QB | 15 | 5 | 100.96 | 29.78 (benched) - 2026 Wk 2 |
 
 ## Draft History
 
@@ -48,7 +49,7 @@ season: the player was on the roster that won the Final.
 | 2023 | 14 | 131 | [Jeremy's Neat Team](../owners/jeremy.md) |
 | 2024 | 11 | 123 | [Jeremy's Neat Team](../owners/jeremy.md) |
 | 2025 | 10 | 117 | [Sharman's Scorpions](../owners/sharman.md) |
-| 2026 | 14 | 132 | [all hail dallas](../owners/varun.md) |
+| 2026 | 14 | 132 | [dr chapa's rb icu](../owners/varun.md) |
 
 ## Related
 

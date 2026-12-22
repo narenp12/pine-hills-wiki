@@ -13,8 +13,14 @@
 url_template = "https://football.fantasysports.yahoo.com/f1/{id}/{season}"
 
 # Past seasons each have a DISTINCT league id (from the Yahoo History tab).
-# Current 2026 season = 447010. Seasons 2018+ only (no 2016/2017 in this league).
+# Seasons 2018+ only (no 2016/2017 in this league).
 season_ids = { "2018" = "1578201", "2019" = "369572", "2020" = "698987", "2021" = "760144", "2022" = "703496", "2023" = "21996", "2024" = "489811", "2025" = "484479" }
+
+# Sleeper league ids, one per season (2026+). Sleeper issues a new id each year:
+# open the league at sleeper.com and copy the number from the URL,
+# sleeper.com/leagues/<ID>. The newest season listed is the one captured.
+[sleeper.league_ids]
+2026 = "1393689200049537024"
 
 [standings]
 # Final standings table.

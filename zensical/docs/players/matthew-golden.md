@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Matthew Golden has appeared on, se
 # Matthew Golden
 
 - **Position:** WR
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 12 (0 started)
-- **Points in Lineup:** 0.00
-- **Points on the Bench:** 59.90
-- **Best Week:** 13.20 (benched) - 2025 Wk 6, [Roger That](../owners/pranav.md)
+- **Weeks Rostered:** 27 (11 started)
+- **Points in Lineup:** 186.20
+- **Points on the Bench:** 117.90
+- **Best Week:** 32.40 - 2026 Wk 9, [Kaushal's Potatoes](../owners/kaushal.md)
 - **Times Drafted:** 2 (first: 2025 R9 P97)
 
 ## Team History
@@ -26,6 +26,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | WR | 12 | 0 | 0.00 | 13.20 (benched) - 2025 Wk 6 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | WR | 15 | 11 | 186.20 | 32.40 - 2026 Wk 9 |
 
 ## Draft History
 

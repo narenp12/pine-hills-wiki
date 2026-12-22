@@ -1,9 +1,13 @@
 # phf-scraper — Pine Hills FF Yahoo history scraper (Rust)
 
+> **2026 onward uses Sleeper**, with no browser or login: run `./scripts/update.sh`
+> from the repository root (see [MAINTAINING.md](../MAINTAINING.md)). The rest of
+> this page is the 2018-2025 Yahoo capture, kept for reference.
+
 Free, **no Yahoo API key** required. It attaches to *your* already-logged-in
 Chrome over the Chrome DevTools Protocol, renders each season's Yahoo pages,
 parses the tables, and writes the canonical `raw/<year>.json` that
-`scripts/generate.py` turns into the Quartz wiki.
+`scripts/generate.py` turns into the wiki.
 
 > **Rust edition:** uses `edition = "2024"` (latest released edition as of
 > 2026). There is **no "Rust 2026" edition** — the next one is planned for
@@ -77,7 +81,7 @@ cargo run -- --from-dump dump --seasons 2024,2025 --out raw
 
 # 3) build the wiki
 cp raw/2024.json raw/2025.json ../raw/
-cd .. && python3 scripts/generate.py
+cd .. && node zensical/build.mjs
 ```
 
 `capture_season.py` clicks the in-app nav (Standings / Draft Results / Matchups) and
@@ -118,8 +122,7 @@ To re-dump everything while tuning (no early stop): drop `--dry-run` and keep
 
 ```bash
 cd ..
-python3 scripts/generate.py
-npx quartz build --serve
+node zensical/build.mjs
 ```
 
 ## How the connection works (why `--connect` takes the HTTP URL)

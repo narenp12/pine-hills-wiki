@@ -15,7 +15,7 @@ use anyhow::Result;
 use clap::Parser;
 
 use phf_scraper::model::Season;
-use phf_scraper::{Cli, Dataset, extract, parse_v2, scrape, selectors, sleeper};
+use phf_scraper::{Cli, Dataset, LATEST_SLEEPER_LEAGUE, extract, parse_v2, scrape, selectors, sleeper};
 
 fn parse_seasons(s: &str) -> Vec<u32> {
     let mut out = Vec::new();
@@ -182,7 +182,20 @@ fn build_from_v2(cli: &Cli, dir: &std::path::Path, sel: &selectors::Selectors) -
 /// Unlike the Yahoo paths this writes the file outright rather than merging:
 /// Sleeper serves standings, matchups, rosters, bracket AND the draft from one
 /// league id, so a fresh `Season` is complete and has nothing to preserve.
-async fn build_from_sleeper(cli: &Cli, league_id: &str) -> Result<()> {
+async fn build_from_sleeper(
+    cli: &Cli,
+    requested: &str,
+    ids: &std::collections::BTreeMap<String, String>,
+) -> Result<()> {
+    use anyhow::Context;
+
+    let newest = ids.last_key_value();
+    let (expected_year, league_id) = if requested == LATEST_SLEEPER_LEAGUE {
+        let (year, id) = newest.context("no league id under [sleeper.league_ids]")?;
+        (Some(year.as_str()), id.as_str())
+    } else {
+        (None, requested)
+    };
     let client = reqwest::Client::builder()
         .user_agent(concat!("phf-scraper/", env!("CARGO_PKG_VERSION")))
         .build()?;
@@ -193,16 +206,37 @@ async fn build_from_sleeper(cli: &Cli, league_id: &str) -> Result<()> {
     )
     .send()
     .await?
+    .error_for_status()?
     .json::<serde_json::Value>()
     .await?;
+    let year = league["season"]
+        .as_str()
+        .with_context(|| format!("Sleeper has no league {league_id}; check selectors.toml"))?;
+    // A mistyped year or id would otherwise overwrite another season's file.
+    if let Some(expected) = expected_year {
+        anyhow::ensure!(
+            expected == year,
+            "selectors.toml lists league {league_id} as {expected}, but Sleeper says {year}"
+        );
+    }
 
     let scored = match cli.sleeper_weeks {
         Some(week) => week,
         None => sleeper::scored_through(&client, &league).await?,
     };
     let name = league["name"].as_str().unwrap_or("");
-    let year = league["season"].as_str().unwrap_or("");
     println!(">> Sleeper league {league_id} ({name}, {year}), scored through week {scored}");
+
+    if requested == LATEST_SLEEPER_LEAGUE {
+        let state = sleeper::get_json(&client, &format!("{}/state/nfl", sleeper::API_BASE)).await?;
+        let current = state["league_season"].as_str().unwrap_or("");
+        if current > year {
+            println!(
+                "!! Sleeper is on the {current} season. Add its league id under \
+                 [sleeper.league_ids] in scraper/selectors.toml."
+            );
+        }
+    }
 
     // The player dictionary is only needed to name players on weekly rosters.
     let players = if scored == 0 {
@@ -231,7 +265,7 @@ async fn build_from_sleeper(cli: &Cli, league_id: &str) -> Result<()> {
         season.matchups.len(),
         champ
     );
-    println!("\n>> done. Next: run scripts/generate.py to build the wiki.");
+    println!("\n>> done. Next: node zensical/build.mjs");
     Ok(())
 }
 
@@ -273,7 +307,7 @@ async fn main() -> Result<()> {
 
     // Sleeper era (2026+): straight off the public API, no browser.
     if let Some(league_id) = &cli.sleeper_league {
-        return build_from_sleeper(&cli, league_id).await;
+        return build_from_sleeper(&cli, league_id, &sel.sleeper.league_ids).await;
     }
 
     let seasons = parse_seasons(&cli.seasons);

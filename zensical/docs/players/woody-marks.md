@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Woody Marks has appeared on, seaso
 # Woody Marks
 
 - **Position:** RB
-- **Seasons:** 2025
-- **Fantasy Teams:** 2
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 3
 - **Championships:** 1 - 2025 [Jeremy's Neat Team](../owners/jeremy.md) (benched)
 
 ## Career Summary
 
-- **Weeks Rostered:** 13 (4 started)
-- **Points in Lineup:** 31.00
-- **Points on the Bench:** 74.40
+- **Weeks Rostered:** 23 (6 started)
+- **Points in Lineup:** 48.00
+- **Points on the Bench:** 122.30
 - **Best Week:** 16.10 (benched) - 2025 Wk 10, [Jeremy's Neat Team](../owners/jeremy.md)
 - **Times Drafted:** Never drafted (added in-season)
 
@@ -28,6 +28,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 11 | 3 | 28.60 | 16.10 (benched) - 2025 Wk 10 |
 | 2025 | [Save Me](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 2 | 1 | 2.40 | 2.40 - 2025 Wk 5 |
+| 2026 | [Love Hurts](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 10 | 2 | 17.00 | 10.10 (benched) - 2026 Wk 6 |
 
 ## Draft History
 

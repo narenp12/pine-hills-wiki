@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Jacory Croskey-Merritt has appeare
 # Jacory Croskey-Merritt
 
 - **Position:** RB
-- **Seasons:** 2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2025-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 17 (0 started)
-- **Points in Lineup:** 0.00
-- **Points on the Bench:** 137.40
+- **Weeks Rostered:** 32 (7 started)
+- **Points in Lineup:** 62.00
+- **Points on the Bench:** 179.40
 - **Best Week:** 27.00 (benched) - 2025 Wk 5, [Jayesh's Great Team](../owners/jayesh.md)
 - **Times Drafted:** 2 (first: 2025 R11 P125)
 
@@ -26,6 +26,7 @@ season: the player was on the roster that won the Final.
 | Season | Team | Owner | Pos | Weeks | Starts | Lineup Points | Best Week |
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2025 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | RB | 17 | 0 | 0.00 | 27.00 (benched) - 2025 Wk 5 |
+| 2026 | [sharwoman](../owners/sharman.md) | [Sharman](../owners/sharman.md) | RB | 15 | 7 | 62.00 | 15.70 - 2026 Wk 11 |
 
 ## Draft History
 

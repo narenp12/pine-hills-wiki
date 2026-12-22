@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Xavier Worthy has appeared on, sea
 # Xavier Worthy
 
 - **Position:** WR
-- **Seasons:** 2024-2025
-- **Fantasy Teams:** 1
+- **Seasons:** 2024-present
+- **Fantasy Teams:** 2
 
 ## Career Summary
 
-- **Weeks Rostered:** 34 (7 started)
+- **Weeks Rostered:** 38 (7 started)
 - **Points in Lineup:** 68.70
-- **Points on the Bench:** 228.40
+- **Points on the Bench:** 261.70
 - **Best Week:** 22.90 (benched) - 2024 Wk 17 (consolation), [Michael's Marvelous Team](../owners/michael.md)
 - **Times Drafted:** 3 (first: 2024 R10 P115)
 
@@ -27,6 +27,7 @@ season: the player was on the roster that won the Final.
 |--------|------|-------|-----|-------|--------|---------------|-----------|
 | 2024 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 17 | 1 | 11.80 | 22.90 (benched) - 2024 Wk 17 (consolation) |
 | 2025 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | WR | 17 | 6 | 56.90 | 17.10 - 2025 Wk 4 |
+| 2026 | [silversur4](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | WR | 4 | 0 | 0.00 | 13.50 (benched) - 2026 Wk 2 |
 
 ## Draft History
 

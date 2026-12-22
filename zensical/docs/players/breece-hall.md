@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Breece Hall has appeared on, seaso
 # Breece Hall
 
 - **Position:** RB
-- **Seasons:** 2022-2025
-- **Fantasy Teams:** 3
+- **Seasons:** 2022-present
+- **Fantasy Teams:** 4
 - **Championships:** 1 - 2023 [Super Squirrels](../owners/abhinav.md)
 - **Awards:** Finals MVP 2023 · Team of the Season 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 62 (49 started)
-- **Points in Lineup:** 711.56
-- **Points on the Bench:** 95.40
+- **Weeks Rostered:** 77 (57 started)
+- **Points in Lineup:** 790.16
+- **Points on the Bench:** 121.60
 - **Best Week:** 43.10 - 2023 Wk 16 (Semifinal), [Super Squirrels](../owners/abhinav.md)
 - **Times Drafted:** 5 (first: 2022 R4 P32)
 
@@ -31,6 +31,7 @@ season: the player was on the roster that won the Final.
 | 2023 🏆 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 17 | 14 | 247.90 | 43.10 - 2023 Wk 16 (Semifinal) |
 | 2024 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | RB | 17 | 17 | 222.70 | 31.10 - 2024 Wk 11 |
 | 2025 | [Roger That](../owners/pranav.md) | [Pranav](../owners/pranav.md) | RB | 17 | 16 | 207.66 | 32.86 - 2025 Wk 8 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | RB | 15 | 8 | 78.60 | 19.80 - 2026 Wk 1 |
 
 ## Draft History
 

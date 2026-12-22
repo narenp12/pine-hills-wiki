@@ -6,16 +6,16 @@ description: "Every Pine Hills fantasy roster Saquon Barkley has appeared on, se
 # Saquon Barkley
 
 - **Position:** RB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 6
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 7
 - **Championships:** 3 - 2021 [varun's victorious team](../owners/varun.md), 2024 [Stroud Boys](../owners/tanmay.md), 2025 [Jeremy's Neat Team](../owners/jeremy.md)
 - **Awards:** Team of the Season 2018, 2022, 2025
 
 ## Career Summary
 
-- **Weeks Rostered:** 117 (103 started)
-- **Points in Lineup:** 1742.40
-- **Points on the Bench:** 24.20
+- **Weeks Rostered:** 132 (109 started)
+- **Points in Lineup:** 1772.20
+- **Points on the Bench:** 104.80
 - **Best Week:** 46.20 - 2024 Wk 12, [Stroud Boys](../owners/tanmay.md)
 - **Times Drafted:** 9 (first: 2018 R7 P38)
 - **League Records:** Most Championships - 3
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Michael's Marvelous Team](../owners/michael.md) | [Michael](../owners/michael.md) | RB | 17 | 17 | 199.50 | 30.00 - 2023 Wk 11 |
 | 2024 🏆 | [Stroud Boys](../owners/tanmay.md) | [Tanmay](../owners/tanmay.md) | RB | 17 | 16 | 355.30 | 46.20 - 2024 Wk 12 |
 | 2025 🏆 | [Jeremy's Neat Team](../owners/jeremy.md) | [Jeremy](../owners/jeremy.md) | RB | 17 | 16 | 232.30 | 33.40 - 2025 Wk 8 |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 15 | 6 | 29.80 | 23.80 (benched) - 2026 Wk 13 |
 
 ## Draft History
 

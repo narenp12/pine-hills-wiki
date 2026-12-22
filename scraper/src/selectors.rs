@@ -12,6 +12,13 @@ pub struct LeagueCfg {
     pub season_ids: HashMap<String, String>,
 }
 
+/// Sleeper league ids by season. No recompile needed to add one.
+#[derive(Debug, Deserialize, Default)]
+pub struct SleeperCfg {
+    #[serde(default)]
+    pub league_ids: std::collections::BTreeMap<String, String>,
+}
+
 #[derive(Debug, Deserialize, Default)]
 pub struct TableCfg {
     #[serde(default)]
@@ -70,6 +77,8 @@ fn default_final_week() -> u32 {
 pub struct Selectors {
     #[serde(default)]
     pub league: LeagueCfg,
+    #[serde(default)]
+    pub sleeper: SleeperCfg,
     #[serde(default)]
     pub standings: TableCfg,
     #[serde(default)]

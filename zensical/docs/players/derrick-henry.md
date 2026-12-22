@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Derrick Henry has appeared on, sea
 # Derrick Henry
 
 - **Position:** RB
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 9
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 10
 - **Awards:** Team of the Season 2023
 
 ## Career Summary
 
-- **Weeks Rostered:** 118 (93 started)
-- **Points in Lineup:** 1702.12
-- **Points on the Bench:** 148.50
+- **Weeks Rostered:** 133 (103 started)
+- **Points in Lineup:** 1863.40
+- **Points on the Bench:** 199.20
 - **Best Week:** 47.70 - 2021 Wk 2, [The Johnson and Johnson team](../owners/lokesh.md)
 - **Times Drafted:** 8 (first: 2019 R6 P43)
 - **Playoff Records:** Highest RB Week - 45.60
@@ -37,6 +37,7 @@ season: the player was on the roster that won the Final.
 | 2023 | [Pukakke NaKupp](../owners/anish.md) | [Anish](../owners/anish.md) | RB | 17 | 15 | 209.16 | 25.00 - 2023 Wk 13 |
 | 2024 | [Super Squirrels](../owners/abhinav.md) | [Abhinav](../owners/abhinav.md) | RB | 17 | 16 | 306.30 | 35.90 - 2024 Wk 4 |
 | 2025 | [Big black big back](../owners/lokesh.md) | [Lokesh](../owners/lokesh.md) | RB | 17 | 16 | 266.90 | 45.60 - 2025 Wk 17 (Final) |
+| 2026 | [UC Barkley](../owners/naren.md) | [Naren](../owners/naren.md) | RB | 15 | 10 | 161.28 | 35.30 - 2026 Wk 1 |
 
 ## Draft History
 

@@ -6,14 +6,14 @@ description: "Every Pine Hills fantasy roster Sam Darnold has appeared on, seaso
 # Sam Darnold
 
 - **Position:** QB
-- **Seasons:** 2019-2025
+- **Seasons:** 2019-present
 - **Fantasy Teams:** 4
 
 ## Career Summary
 
-- **Weeks Rostered:** 24 (19 started)
-- **Points in Lineup:** 320.14
-- **Points on the Bench:** 71.08
+- **Weeks Rostered:** 36 (25 started)
+- **Points in Lineup:** 411.94
+- **Points on the Bench:** 119.84
 - **Best Week:** 34.58 - 2024 Wk 14, [Sharman's Scorpions](../owners/sharman.md)
 - **Times Drafted:** Never drafted (added in-season)
 
@@ -29,6 +29,7 @@ season: the player was on the roster that won the Final.
 | 2021 | [The Herbs](../owners/naren.md) | [Naren](../owners/naren.md) | QB | 3 | 1 | 3.48 | 16.08 (benched) - 2021 Wk 6 |
 | 2024 | [Sharman's Scorpions](../owners/sharman.md) | [Sharman](../owners/sharman.md) | QB | 11 | 9 | 190.32 | 34.58 - 2024 Wk 14 |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 8 | 8 | 98.14 | 23.26 - 2025 Wk 14 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | QB | 12 | 6 | 91.80 | 29.36 - 2026 Wk 14 |
 
 ## Draft History
 

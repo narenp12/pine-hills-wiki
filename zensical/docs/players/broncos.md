@@ -6,15 +6,15 @@ description: "Every Pine Hills fantasy roster Broncos has appeared on, season by
 # Broncos
 
 - **Position:** DEF
-- **Seasons:** 2018-2025
-- **Fantasy Teams:** 13
+- **Seasons:** 2018-present
+- **Fantasy Teams:** 14
 - **Championships:** 1 - 2019 [Curry's legit team](../owners/lokesh.md)
 - **Awards:** Team of the Season 2025
 
 ## Career Summary
 
-- **Weeks Rostered:** 78 (46 started)
-- **Points in Lineup:** 340.00
+- **Weeks Rostered:** 90 (58 started)
+- **Points in Lineup:** 427.00
 - **Points on the Bench:** 197.00
 - **Best Week:** 20.00 (benched) - 2024 Wk 7, [Jayesh's Great Team](../owners/jayesh.md)
 - **Times Drafted:** 7 (first: 2020 R15 P142)
@@ -43,6 +43,8 @@ season: the player was on the roster that won the Final.
 | 2023 | [BBigg MACKS](../owners/naren.md) | [Naren](../owners/naren.md) | DEF | 2 | 1 | 9.00 | 9.00 - 2023 Wk 17 (Final) |
 | 2024 | [Jayesh's Great Team](../owners/jayesh.md) | [Jayesh](../owners/jayesh.md) | DEF | 16 | 7 | 71.00 | 20.00 (benched) - 2024 Wk 7 |
 | 2025 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | DEF | 17 | 11 | 91.00 | 14.00 - 2025 Wk 1 |
+| 2026 | [Kaushal's Potatoes](../owners/kaushal.md) | [Kaushal](../owners/kaushal.md) | DEF | 9 | 9 | 72.00 | 15.00 - 2026 Wk 5 |
+| 2026 | [dr chapa's rb icu](../owners/varun.md) | [Varun](../owners/varun.md) | DEF | 3 | 3 | 15.00 | 8.00 - 2026 Wk 13 |
 
 ## Draft History
 
