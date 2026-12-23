@@ -6,8 +6,8 @@ description: The managers of the Pine Hills Fantasy League and every team name t
 
 # Owners
 
-Every manager in league history. Career totals span every team a manager
-has run, so renaming a team does not start a new record.
+Every manager in league history. Career totals include every team name a
+manager has used.
 
 ## Managers
 

@@ -146,8 +146,8 @@ def test_the_page_states_the_rule_the_code_enforces():
         first_season=2018,
     )
     share = f"{int(BUST_MIN_AVAILABILITY * 100)}%"
-    assert page.count(f"rounds 1-{BUST_MAX_ROUND}") == 2
-    assert page.count(share) == 2
+    assert page.count(f"rounds 1-{BUST_MAX_ROUND}") == 1
+    assert page.count(share) == 1
     # No prose spelling of a threshold that a constant change would not reach.
     assert "three quarters" not in page
     assert "rounds 1-3 " not in page.replace(f"rounds 1-{BUST_MAX_ROUND} ", "")

@@ -6,12 +6,10 @@ description: Every NFL player rostered in the Pine Hills Fantasy League, and the
 
 # Players
 
-Every player who has appeared on a league roster, drawn from the weekly roster
-captures. A player page carries the teams that held them, the seasons, weeks
-rostered, and points scored in the lineup.
+Every player who has been drafted or rostered in the league. Each player page
+lists fantasy teams, weeks rostered and points scored in the lineup.
 
-Weeks counts roster spots rather than games played: a player benched all season
-still occupied one.
+Weeks includes weeks on the bench.
 
 ## Players by Position
 

@@ -19,9 +19,8 @@ description: "Every Pine Hills fantasy roster De'Zhaun Stribling has appeared on
 
 ## Team History
 
-One row per team per season. Weeks counts roster spots rather than games
-played; lineup points exclude weeks spent on the bench. A 🏆 marks a title
-season: the player was on the roster that won the Final.
+One row per team per season. Weeks includes weeks on the bench; lineup points
+do not. A 🏆 marks a season the player was on the roster that won the Final.
 
 _Drafted, but never appeared on a captured weekly roster._
 

@@ -6,8 +6,7 @@ description: List of Pine Hills Fantasy League champions by season.
 
 # Champions
 
-Every champion in league history. The champion is the winner of the playoff bracket, not the
-regular-season top seed. The Finals MVP is the top scorer in the title game's winning lineup.
+Every champion in league history, decided by the playoff bracket. The Finals MVP is the top scorer in the title game's winning lineup.
 
 | Year | Champion | Runner-Up | Regular Season Top Seed | Finals MVP |
 |------|----------|-----------|-------------------------|------------|

@@ -10,7 +10,7 @@ description: The collaborative history of the Pine Hills Fantasy League, establi
 <div class="ph-hero">
   <div class="ph-hero__lead">
     <h1>Pine Hills Fantasy League</h1>
-    <p>A record of every season, franchise, champion, player and game in the Pine Hills Fantasy League since 2018.</p>
+    <p>A record of every season, team, player and game in the Pine Hills Fantasy League since 2018.</p>
     <a href="seasons/" class="md-button md-button--primary">Browse Seasons</a>
     <a href="teams/" class="md-button">Explore Teams</a>
     <a href="records/" class="md-button">All-Time Records</a>
@@ -18,13 +18,13 @@ description: The collaborative history of the Pine Hills Fantasy League, establi
   <div class="ph-hero__stats">
     <!-- home-stats:start -->
     <div class="stat"><span class="num">9</span><span class="cap">Seasons, 2018-2026</span></div>
-    <div class="stat"><span class="num">41</span><span class="cap">Franchises</span></div>
+    <div class="stat"><span class="num">41</span><span class="cap">Team Names</span></div>
     <div class="stat"><span class="num">690</span><span class="cap">Matchups Played</span></div>
     <!-- home-stats:end -->
   </div>
 </div>
 
-The **Pine Hills Fantasy League** (**PHFL**) is a fantasy football league founded in 2018. This wiki records its seasons, teams, managers, players, drafts and championships, computed from captured league data: eight seasons on Yahoo, and Sleeper from 2026.
+The **Pine Hills Fantasy League** (**PHFL**) is a fantasy football league founded in 2018. It was played on Yahoo through 2025 and has been on Sleeper since 2026.
 
 ## Champions by Year
 

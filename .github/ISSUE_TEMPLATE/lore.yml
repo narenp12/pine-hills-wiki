@@ -6,12 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        The Lore page records league history the scoreboard does not: disputed
-        trades, curses, group-chat arguments worth remembering. Nothing here is
-        derived from the captured data, so this form is the only way it gets in.
-
-        Fill this in and a maintainer copies it into `raw/bible.yaml` and
-        rebuilds. You do not need to clone anything.
+        The Lore page covers league history that scores do not show: disputed
+        trades, curses, group-chat arguments. A maintainer adds your entry to the
+        wiki.
 
   - type: dropdown
     id: kind
@@ -63,9 +60,8 @@ body:
     attributes:
       label: What happened
       description: >-
-        Write it the way you would tell it. Multiple paragraphs are fine. State
-        what happened rather than who was right - the wiki records the incident,
-        it does not settle it.
+        Write it the way you would tell it. Multiple paragraphs are fine. Stick
+        to what happened and leave out who was right.
       placeholder: |
         Roger That and Save Me agreed a trade on the Thursday. The commissioner
         vetoed it that night, and the group chat ran to four hundred messages
@@ -79,7 +75,6 @@ body:
       label: Accuracy
       options:
         - label: >-
-            This happened, and the people named in it are named accurately. I
-            understand the wiki never invents lore, so anything unverifiable is
-            left out rather than guessed at.
+            This happened, and the people involved are named correctly. Anything I
+            could not confirm is left out.
           required: true

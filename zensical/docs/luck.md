@@ -6,8 +6,7 @@ description: Actual wins against expected wins for every manager in the Pine Hil
 
 # Luck
 
-A team's record depends on its own score and on the opponent it drew. Luck is
-actual wins minus expected wins. A week's expected wins are the share of the
+Luck is actual wins minus expected wins. A week's expected wins are the share of the
 other teams that a score would have beaten: outscoring 7 of 9 is 0.78 of a win.
 A tie is half a win. Regular season only.
 

@@ -6,30 +6,27 @@ description: Every computed award in the Pine Hills Fantasy League, by season an
 
 # Awards
 
-Every league award is computed from the captured data; none is voted on. Four of
-the seven rank players by *wins swung*: games their team won by a smaller margin
-than the player scored from the starting lineup. The remaining three use other
-measures, defined below.
+League awards are computed from game results. There is no vote. Four of the seven
+rank players by *wins swung*: games their team won by a smaller margin than the
+player scored from the starting lineup.
 
 - **Most Valuable Player.** The most wins swung in a season, league-wide.
-- **Finals MVP.** The top scorer in the title game's winning lineup. One game
-  leaves nothing to rank by wins, so this is the ordinary sporting definition.
+- **Finals MVP.** The top scorer in the title game's winning lineup.
 - **Newcomer of the Year.** The most wins swung by a player in their first
-  season on a Pine Hills roster. A league debut, not an NFL rookie season: the
-  captured data records no NFL service time. The first captured season has no
-  award, since every player in it is new.
+  season on a Pine Hills roster. NFL veterans are eligible. There was no award
+  in the league's first season.
 - **Undrafted Player of the Year.** The most wins swung by a player nobody took
   in that year's draft.
 - **Team of the Season.** Each starting slot goes to the player who swung the
   most wins playing it, in the lineup shape the league started that year.
-- **Best Draft Pick.** The largest gain of draft slot on finish, within a
-  position: taken late at the position, finished high on season points.
-- **Biggest Bust.** The same measure inverted, restricted to rounds 1-3,
-  so a late-round miss cannot qualify, and to players who scored in at least
-  75% of the season's weeks, so an
-  injury-shortened season is not counted as a bust.
+- **Best Draft Pick.** The player who most outperformed their draft slot, comparing
+  draft order and season points within a position.
+- **Biggest Bust.** The player who fell furthest below their draft slot. Limited to
+  rounds 1-3 and to players who scored in at least
+  75% of the season's weeks, which excludes long
+  injuries.
 
-Ties are listed rather than arbitrated.
+Tied players share an award.
 
 ## By Season
 
@@ -47,7 +44,7 @@ Ties are listed rather than arbitrated.
 
 ## Draft Awards
 
-Both compare, within a position, where a player was taken against where they finished on season points. **Best Draft Pick** is the largest gain on the slot; **Biggest Bust** is the largest shortfall, restricted to rounds 1-3 so a late-round miss cannot qualify, and to players who scored in at least 75% of the season's weeks so an injury-shortened season cannot either.
+Draft slot against finish at the position, on season points.
 
 | Season | Best Draft Pick | Biggest Bust |
 |--------|-----------------|--------------|

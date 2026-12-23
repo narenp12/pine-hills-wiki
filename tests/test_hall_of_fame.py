@@ -144,9 +144,9 @@ def test_the_page_prints_the_case_beside_the_name():
     assert "Highest Week - 57.90 (WR)" in page
     assert "WR 2018, 2020, 2021" in page
     # The rule the page states is the rule the code applied.
-    assert f"A career is scored. {HALL_SCORE_TO_INDUCT} gets in." in page
+    assert f"A player needs {HALL_SCORE_TO_INDUCT} career points." in page
     assert f"**{HALL_WEIGHT_BIG_AWARD} points** - MVP, Finals MVP." in page
-    assert f"at least {HALL_AWARDS_REQUIRED} individual award" in page
+    assert f"At least {HALL_AWARDS_REQUIRED} individual award" in " ".join(page.split())
 
 
 def test_a_defense_is_inducted_as_the_season_that_earned_it():
@@ -221,7 +221,7 @@ def test_the_page_names_a_defense_by_its_season():
     assert "### 2019 Patriots (DEF)" in page
     # The link still points at the defense's own page, under the season label.
     assert "[[Patriots|2019 Patriots]]" in page
-    assert "inducted as a single season" in page
+    assert "inducted for a single season" in page
 
 
 def test_an_empty_hall_says_so_rather_than_printing_a_headless_table():

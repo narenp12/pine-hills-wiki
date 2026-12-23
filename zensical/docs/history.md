@@ -6,10 +6,7 @@ description: The eras of the Pine Hills Fantasy League and the platforms it has 
 
 # History
 
-The league has run on more than one platform, and the platform a season ran on
-determines what this wiki records about it. Every page is derived from data
-captured from the platform of its era; a season the league played but nobody
-captured has no page.
+The league played on Yahoo from 2018 to 2025 and moved to Sleeper in 2026.
 
 ## Eras
 
@@ -18,9 +15,9 @@ captured has no page.
 | Pine Hills | Yahoo Fantasy Football | 2018-2025 | 8 seasons (2018-2025) |
 | Pine Hills V2 | Sleeper | 2026-present | 1 season (2026) |
 
-**Pine Hills.** Eight seasons on Yahoo. Every season, franchise, record and award on this wiki is derived from the Yahoo capture of these years.
+**Pine Hills.** Eight seasons on Yahoo, with 6 to 12 teams.
 
-**Pine Hills V2.** The league moved to Sleeper for 2026, as a new ten-team league rather than a continuation of the Yahoo one. Sleeper publishes a free read-only API, so this era needs no browser capture. A season in progress carries rosters and results; its awards and champion follow the final.
+**Pine Hills V2.** A new ten-team league on Sleeper. All ten managers had played in the Yahoo league.
 
 ## Related
 

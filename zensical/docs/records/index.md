@@ -6,7 +6,7 @@ description: All-time, single-season and single-game records of the Pine Hills F
 
 # Records
 
-League records across 9 seasons and 690 captured matchups. Every mark on this page is regular season; postseason records are on [Playoffs](../playoffs.md).
+League records across 9 seasons and 690 matchups. Tables cover the regular season unless noted. Postseason records are on [Playoffs](../playoffs.md).
 
 ## Single-Season Records
 
@@ -32,9 +32,9 @@ League records across 9 seasons and 690 captured matchups. Every mark on this pa
 
 ## Career Records
 
-Career totals follow the manager, not the team name. Rate marks carry their sample size.[^rate]
+Career totals are by manager, across all team names. Averages show the number of games.[^rate]
 
-[^rate]: A rate mark qualifies at 11 games, one full regular season - the shortest the league has played. A higher bar would drop every manager who played a single season.
+[^rate]: Minimum 11 games, the length of the shortest regular season.
 
 | Record | Owner | Value |
 |--------|-------|-------|
@@ -45,7 +45,7 @@ Career totals follow the manager, not the team name. Rate marks carry their samp
 
 ## Single-Game Records (All Phases)
 
-Regular season, playoffs and consolation play together.
+Regular season, playoffs and consolation games.
 
 | Record | Holder | Value | When |
 |--------|--------|-------|------|
@@ -60,7 +60,7 @@ Regular season, playoffs and consolation play together.
 
 ## Blowouts
 
-Games decided by 80 points or more. Phase is tagged where it is not a regular-season week.
+Games decided by 80 points or more. Postseason games are labelled.
 
 | Margin | Team | Score | Opponent | When |
 |--------|------|-------|----------|------|
@@ -148,7 +148,7 @@ Every game a manager has played, in all phases.
 
 ## Player Records
 
-Regular season only; the playoff and Finals player books are on [Playoffs](../playoffs.md). Bench marks count a player who scored while benched. Weeks rostered spans every phase, since it counts time on a roster rather than a result.
+Regular season only. Playoff and Finals player records are on [Playoffs](../playoffs.md). Bench records count points scored while benched. Weeks rostered includes the postseason.
 
 | Record | Player | Mark | When |
 |--------|--------|------|------|
@@ -162,8 +162,8 @@ Regular season only; the playoff and Finals player books are on [Playoffs](../pl
 
 ### Career
 
-Whole careers rather than single weeks. Championships count the Finals a player
-was started in; awards count the six the [Hall of Fame](../hall-of-fame.md) reads.
+Championships count only title games the player started. Awards are the six counted by the
+[Hall of Fame](../hall-of-fame.md).
 
 | Record | Player | Mark | When |
 |--------|--------|------|------|
@@ -191,7 +191,7 @@ Highest single week at each position. Regular season, starters only.
 
 ## Player Awards
 
-MVP, Finals MVP, Team of the Season, Newcomer of the Year and Undrafted Player of the Year, season by season and by career, are on [Awards](../awards.md).
+Award winners by season and career are on [Awards](../awards.md).
 
 ## Postseason
 
@@ -200,5 +200,3 @@ Championships, playoff and Finals single-game records, career playoff leaders an
 ## Related
 
 - [Seasons](../seasons/index.md) · [Teams](../teams/index.md) · [Draft History](../draft/index.md) · [Lore](../lore.md) · [Champions](../champions.md)
-
-*[MVP]: Most Valuable Player

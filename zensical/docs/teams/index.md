@@ -6,9 +6,9 @@ description: Every team name in Pine Hills Fantasy League history and the manage
 
 # Teams
 
-Every team name used in the league. A name is not a franchise here: 28 of 41 names (68%) were used for a single season and then dropped.
+Every team name used in the league. Managers often rename their teams: 28 of 41 names (68%) lasted one season.
 
-Each name is listed against the manager who used it, whose page carries the season log, head-to-head records and career totals.
+Season logs, head-to-head records and career totals are on each manager's page.
 
 ## Every Team Name
 

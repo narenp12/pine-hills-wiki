@@ -59,7 +59,7 @@ flowchart LR
 
 ## Team Rosters
 
-Post-draft and end-of-season lineups as the league's platform recorded them. Bench and IR rows are included; points are that week's score.
+Lineups after the draft and at the end of the season, including bench and IR. Points are for that week.
 
 ??? abstract "UC Barkley"
     **Post-draft - week 1**
@@ -515,7 +515,7 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 |------|--------|-----|------------|----------------|-------------|
 | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
 
-Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
+Award definitions are on [Awards](../awards.md).
 
 ## Related
 

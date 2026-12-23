@@ -871,26 +871,22 @@ hide:
 
 # Stat Search
 
-Ad hoc queries over six tables. Four are the capture itself: one row per team per
-game, one per roster slot per week, one per team per season and one per draft
-pick. Two are computed the same way the rest of the wiki computes them: every
-[award](../awards.md) handed out, and every [Hall of Fame](../hall-of-fame.md)
-inductee. The tables are downloaded and queried in the browser, so a query is
-answered on the reader's own machine and nothing is sent anywhere.
+Search the league's matchups, weekly rosters, team seasons, draft picks,
+[awards](../awards.md) and [Hall of Fame](../hall-of-fame.md) inductees. Queries
+run in the browser and are not sent to a server.
 
 !!! tip "Start from a preset"
 
     Pick a preset chip, then adjust filters. Click a column header to sort.
     Use Copy link to share the exact query.
 
-The roster table carries one derived column, `swung`: the player started, their
-team won that game outright, and they outscored the margin of victory, so taking
-them out of the lineup flips the result. It is the measure four of the seven
-awards rank by, and `sum(swung)` over any grouping reproduces their numbers.
+In the roster table, `swung` marks a win the team would have lost without the
+points of that starter. Four of the seven awards
+rank players by the sum of `swung`.
 
 <div id="phfl-query" data-query-base="../query/">
   <p>Stat Search runs in the browser and needs JavaScript enabled. The
-  league's standing marks are on <a href="../records/index.md">Records</a>,
+  league's records are on <a href="../records/index.md">Records</a>,
   and the postseason ones on <a href="../playoffs.md">Playoffs</a>.</p>
 </div>
 

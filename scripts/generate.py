@@ -2581,7 +2581,7 @@ def gen_season(
         )
     elif played:
         standings_note = (
-            "**Finish** is the final playoff-adjusted rank, not W-L order. "
+            "**Finish** is the final rank after the playoffs. "
             "**Playoff Seed** is the seed the team entered the playoffs with; a "
             "dash means it did not qualify."
         )
@@ -2638,7 +2638,7 @@ year: {year}
 {bracket_section}
 ## Team Rosters
 
-Post-draft and end-of-season lineups as the league's platform recorded them. Bench and IR rows are included; points are that week's score.
+Lineups after the draft and at the end of the season, including bench and IR. Points are for that week.
 
 {roster_blocks}
 
@@ -2670,7 +2670,7 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 |------|--------|-----|------------|----------------|-------------|
 {chr(10).join(team_of_the_season_rows(all_league))}
 
-Every award is computed rather than voted. Full definitions are on {wikilink('Awards')}.
+Award definitions are on {wikilink('Awards')}.
 
 ## Related
 
@@ -2895,8 +2895,7 @@ description: Actual wins against expected wins for every manager in the Pine Hil
 
 # Luck
 
-A team's record depends on its own score and on the opponent it drew. Luck is
-actual wins minus expected wins. A week's expected wins are the share of the
+Luck is actual wins minus expected wins. A week's expected wins are the share of the
 other teams that a score would have beaten: outscoring 7 of 9 is 0.78 of a win.
 A tie is half a win. Regular season only.
 
@@ -3241,7 +3240,7 @@ description: All-time, single-season and single-game records of the Pine Hills F
 
 # Records
 
-League records across {sum(1 for d in seasons.values() if season_has_games(d))} seasons and {len(matchup_stats.get('log', [])) // 2} captured matchups. Every mark on this page is regular season; postseason records are on {wikilink('Playoffs')}.
+League records across {sum(1 for d in seasons.values() if season_has_games(d))} seasons and {len(matchup_stats.get('log', [])) // 2} matchups. Tables cover the regular season unless noted. Postseason records are on {wikilink('Playoffs')}.
 
 ## Single-Season Records
 
@@ -3257,9 +3256,9 @@ League records across {sum(1 for d in seasons.values() if season_has_games(d))} 
 
 ## Career Records
 
-Career totals follow the manager, not the team name. Rate marks carry their sample size.[^rate]
+Career totals are by manager, across all team names. Averages show the number of games.[^rate]
 
-[^rate]: A rate mark qualifies at {MIN_GAMES_FOR_AVERAGE} games, one full regular season - the shortest the league has played. A higher bar would drop every manager who played a single season.
+[^rate]: Minimum {MIN_GAMES_FOR_AVERAGE} games, the length of the shortest regular season.
 
 | Record | Owner | Value |
 |--------|-------|-------|
@@ -3267,7 +3266,7 @@ Career totals follow the manager, not the team name. Rate marks carry their samp
 
 ## Single-Game Records (All Phases)
 
-Regular season, playoffs and consolation play together.
+Regular season, playoffs and consolation games.
 
 | Record | Holder | Value | When |
 |--------|--------|-------|------|
@@ -3275,7 +3274,7 @@ Regular season, playoffs and consolation play together.
 
 ## Blowouts
 
-Games decided by {BLOWOUT_MARGIN:.0f} points or more. Phase is tagged where it is not a regular-season week.
+Games decided by {BLOWOUT_MARGIN:.0f} points or more. Postseason games are labelled.
 
 | Margin | Team | Score | Opponent | When |
 |--------|------|-------|----------|------|
@@ -3299,7 +3298,7 @@ Every game a manager has played, in all phases.
 
 ## Player Records
 
-Regular season only; the playoff and Finals player books are on {wikilink('Playoffs')}. Bench marks count a player who scored while benched. Weeks rostered spans every phase, since it counts time on a roster rather than a result.
+Regular season only. Playoff and Finals player records are on {wikilink('Playoffs')}. Bench records count points scored while benched. Weeks rostered includes the postseason.
 
 | Record | Player | Mark | When |
 |--------|--------|------|------|
@@ -3307,8 +3306,8 @@ Regular season only; the playoff and Finals player books are on {wikilink('Playo
 
 ### Career
 
-Whole careers rather than single weeks. Championships count the Finals a player
-was started in; awards count the six the {wikilink('Hall of Fame')} reads.
+Championships count only title games the player started. Awards are the six counted by the
+{wikilink('Hall of Fame')}.
 
 | Record | Player | Mark | When |
 |--------|--------|------|------|
@@ -3324,7 +3323,7 @@ Highest single week at each position. Regular season, starters only.
 
 ## Player Awards
 
-MVP, Finals MVP, Team of the Season, Newcomer of the Year and Undrafted Player of the Year, season by season and by career, are on {wikilink('Awards')}.
+Award winners by season and career are on {wikilink('Awards')}.
 
 ## Postseason
 
@@ -3458,7 +3457,7 @@ description: "Career record and team names of {owner} in the Pine Hills Fantasy 
 
 ## Rivalries
 
-Head-to-head by manager rather than team name, since either side may have renamed. Every meeting counts, playoffs included; most-played opponents first.
+Head-to-head records by manager, across all team names and including playoffs. Most-played opponents are first.
 
 | Opponent | H2H Record | Playoffs | Points For / Against | Biggest Rout | Closest Meeting |
 |----------|-----------|----------|----------------------|--------------|-----------------|
@@ -3501,8 +3500,8 @@ description: The managers of the Pine Hills Fantasy League and every team name t
 
 # Owners
 
-Every manager in league history. Career totals span every team a manager
-has run, so renaming a team does not start a new record.
+Every manager in league history. Career totals include every team name a
+manager has used.
 
 ## Managers
 
@@ -4143,9 +4142,8 @@ description: "Every Pine Hills fantasy roster {name} has appeared on, season by 
 
 ## Team History
 
-One row per team per season. Weeks counts roster spots rather than games
-played; lineup points exclude weeks spent on the bench. A 🏆 marks a title
-season: the player was on the roster that won the Final.
+One row per team per season. Weeks includes weeks on the bench; lineup points
+do not. A 🏆 marks a season the player was on the roster that won the Final.
 
 {team_history}
 
@@ -4202,12 +4200,10 @@ description: Every NFL player rostered in the Pine Hills Fantasy League, and the
 
 # Players
 
-Every player who has appeared on a league roster, drawn from the weekly roster
-captures. A player page carries the teams that held them, the seasons, weeks
-rostered, and points scored in the lineup.
+Every player who has been drafted or rostered in the league. Each player page
+lists fantasy teams, weeks rostered and points scored in the lineup.
 
-Weeks counts roster spots rather than games played: a player benched all season
-still occupied one.
+Weeks includes weeks on the bench.
 
 ## Players by Position
 
@@ -4260,9 +4256,9 @@ description: Every team name in Pine Hills Fantasy League history and the manage
 
 # Teams
 
-Every team name used in the league. A name is not a franchise here: {one_season} of {len(team_seasons)} names ({share}) were used for a single season and then dropped.
+Every team name used in the league. Managers often rename their teams: {one_season} of {len(team_seasons)} names ({share}) lasted one season.
 
-Each name is listed against the manager who used it, whose page carries the season log, head-to-head records and career totals.
+Season logs, head-to-head records and career totals are on each manager's page.
 
 ## Every Team Name
 
@@ -4292,9 +4288,8 @@ description: Year-by-year history of the Pine Hills Fantasy League.
 
 # Seasons
 
-Every completed season of the league, with its champion and MVP. A season page carries the final
-standings, playoff bracket, draft board, weekly rosters and computed awards. The MVP is defined
-on {wikilink('Awards')}.
+Every season of the league, with its champion and MVP. Season pages cover standings, the playoff
+bracket, rosters and awards. The MVP is defined on {wikilink('Awards')}.
 
 ## Season Index
 
@@ -4324,8 +4319,7 @@ description: List of Pine Hills Fantasy League champions by season.
 
 # Champions
 
-Every champion in league history. The champion is the winner of the playoff bracket, not the
-regular-season top seed. The Finals MVP is the top scorer in the title game's winning lineup.
+Every champion in league history, decided by the playoff bracket. The Finals MVP is the top scorer in the title game's winning lineup.
 
 | Year | Champion | Runner-Up | Regular Season Top Seed | Finals MVP |
 |------|----------|-----------|-------------------------|------------|
@@ -4602,43 +4596,36 @@ description: The Pine Hills Fantasy League Hall of Fame, computed from the leagu
 
 # Hall of Fame
 
-The most decorated players of the league's captured seasons. Induction is
-computed rather than voted, from the {wikilink('Awards')}, {wikilink('Records')}
-and {wikilink('Champions')} pages, and is recomputed on each build.
+The most decorated players in league history. Induction is by points, earned
+from {wikilink('Awards')}, {wikilink('Records')} and {wikilink('Champions', 'championships')}. There is
+no vote.
 
 ## Who Gets In
 
-A career is scored. {HALL_SCORE_TO_INDUCT} gets in.
+A player needs {HALL_SCORE_TO_INDUCT} career points.
 
 - **{HALL_WEIGHT_BIG_AWARD} points** - MVP, Finals MVP.
 - **{HALL_WEIGHT_CREDENTIAL} point** - Team of the Season, Newcomer of the Year,
   Undrafted Player of the Year, Best Draft Pick, each championship, each mark
-  in the {wikilink('Records')} book. Biggest Bust is excluded.
+  on {wikilink('Records')} or {wikilink('Playoffs')}. Biggest Bust is excluded.
 
-Credentials count once per season won. A case also needs
-at least {HALL_AWARDS_REQUIRED} individual award: titles and records are
-shared, so neither carries a career alone.
+An award counts once for each season it was won. At least
+{HALL_AWARDS_REQUIRED} individual award is required.
 
-A championship counts only when the player was started in the title game; a
-bench ring does not. Records are read from all three books - regular season,
-playoffs and Finals - and a mark set in a Final counts once. Tied records are
-shared, and both holders qualify.
+A championship counts only if the player started the title game. A record set in
+a Final counts once. All holders of a tied record get the point.
 
-Defenses are inducted as a single season - the 2019 Patriots - and need
-{HALL_SCORE_SEASON_UNIT} rather than {HALL_SCORE_TO_INDUCT}, having one season
-to collect what a career has eight for. Every other position is inducted on a
-whole career.{ineligible_line}
+Defenses are inducted for a single season, such as the 2019 Patriots, and need
+{HALL_SCORE_SEASON_UNIT} points.{ineligible_line}
 
 ## How the Classes Work
 
-Meeting the standard makes a player a candidate, not a member. Class sizes
-follow the Pro Football Hall of Fame's: a charter class of
-{HALL_CHARTER_CLASS_SIZE}, then no more than {HALL_ANNUAL_CLASS_SIZE} a season.
-The Hall opened in {HALL_CHARTER_YEAR}, so the charter class is drawn from
-every career built to that point.
+Class sizes follow the Pro Football Hall of Fame: up to
+{HALL_CHARTER_CLASS_SIZE} players in the {HALL_CHARTER_YEAR} charter class, then
+up to {HALL_ANNUAL_CLASS_SIZE} a season.
 
-Each class admits the best remaining résumés whose case was complete that
-season. Whoever the cap leaves out stays a candidate.{next_class_line}
+When more players qualify than a class can hold, the highest-ranked are inducted
+and the others remain eligible.{next_class_line}
 
 ## Classes
 
@@ -4742,30 +4729,27 @@ description: Every computed award in the Pine Hills Fantasy League, by season an
 
 # Awards
 
-Every league award is computed from the captured data; none is voted on. Four of
-the seven rank players by *wins swung*: games their team won by a smaller margin
-than the player scored from the starting lineup. The remaining three use other
-measures, defined below.
+League awards are computed from game results. There is no vote. Four of the seven
+rank players by *wins swung*: games their team won by a smaller margin than the
+player scored from the starting lineup.
 
 - **Most Valuable Player.** The most wins swung in a season, league-wide.
-- **Finals MVP.** The top scorer in the title game's winning lineup. One game
-  leaves nothing to rank by wins, so this is the ordinary sporting definition.
+- **Finals MVP.** The top scorer in the title game's winning lineup.
 - **Newcomer of the Year.** The most wins swung by a player in their first
-  season on a Pine Hills roster. A league debut, not an NFL rookie season: the
-  captured data records no NFL service time. The first captured season has no
-  award, since every player in it is new.
+  season on a Pine Hills roster. NFL veterans are eligible. There was no award
+  in the league's first season.
 - **Undrafted Player of the Year.** The most wins swung by a player nobody took
   in that year's draft.
 - **Team of the Season.** Each starting slot goes to the player who swung the
   most wins playing it, in the lineup shape the league started that year.
-- **Best Draft Pick.** The largest gain of draft slot on finish, within a
-  position: taken late at the position, finished high on season points.
-- **Biggest Bust.** The same measure inverted, restricted to rounds 1-{BUST_MAX_ROUND},
-  so a late-round miss cannot qualify, and to players who scored in at least
-  {int(BUST_MIN_AVAILABILITY * 100)}% of the season's weeks, so an
-  injury-shortened season is not counted as a bust.
+- **Best Draft Pick.** The player who most outperformed their draft slot, comparing
+  draft order and season points within a position.
+- **Biggest Bust.** The player who fell furthest below their draft slot. Limited to
+  rounds 1-{BUST_MAX_ROUND} and to players who scored in at least
+  {int(BUST_MIN_AVAILABILITY * 100)}% of the season's weeks, which excludes long
+  injuries.
 
-Ties are listed rather than arbitrated.
+Tied players share an award.
 
 ## By Season
 
@@ -4775,7 +4759,7 @@ Ties are listed rather than arbitrated.
 
 ## Draft Awards
 
-Both compare, within a position, where a player was taken against where they finished on season points. **Best Draft Pick** is the largest gain on the slot; **Biggest Bust** is the largest shortfall, restricted to rounds 1-{BUST_MAX_ROUND} so a late-round miss cannot qualify, and to players who scored in at least {int(BUST_MIN_AVAILABILITY * 100)}% of the season's weeks so an injury-shortened season cannot either.
+Draft slot against finish at the position, on season points.
 
 | Season | Best Draft Pick | Biggest Bust |
 |--------|-----------------|--------------|
@@ -4865,10 +4849,7 @@ description: The eras of the Pine Hills Fantasy League and the platforms it has 
 
 # History
 
-The league has run on more than one platform, and the platform a season ran on
-determines what this wiki records about it. Every page is derived from data
-captured from the platform of its era; a season the league played but nobody
-captured has no page.
+The league played on Yahoo from 2018 to 2025 and moved to Sleeper in 2026.
 
 ## Eras
 
@@ -5045,12 +5026,11 @@ description: Pine Hills Fantasy League playoff format, champions, and Finals his
 
 # Playoffs
 
-The league postseason. The title is decided by the bracket: the regular-season top seed is champion only by winning it.
+The league's postseason bracket, which decides the champion.
 
 ## Format
 
-- **Qualifiers:** {field}. The field has not been constant, so bracket membership is read from each season's captured bracket rather than assumed from a seed cutoff.
-- **Champion:** determined by the playoff bracket, not regular-season standing.
+- **Qualifiers:** {field}.
 - **Consolation (Toilet Bowl):** contested by non-qualifiers.
 
 ## Field by Year
@@ -5065,7 +5045,7 @@ The league postseason. The title is decided by the bracket: the regular-season t
     md += f"""
 ## All-Time Championships
 
-Titles follow the manager, not the team name.
+Titles are listed by manager, across all team names.
 
 | Owner | Titles | Years | Won With |
 |-------|--------|-------|----------|
@@ -5089,7 +5069,7 @@ The title game only.
 
 ## Playoff Player Records
 
-Keyed to the player rather than the manager. Bracket games only; consolation play runs in the same weeks and is excluded. Each mark names the team that had the player rostered. The regular-season player book is on {wikilink('Records')}.
+Bracket games only, excluding consolation games. Regular-season player records are on {wikilink('Records')}.
 
 | Record | Player | Mark | When |
 |--------|--------|------|------|
@@ -5105,9 +5085,9 @@ The title game only.
 
 ## Career Playoff Leaders
 
-By manager. Rate marks carry their sample size.[^playoffrate]
+By manager. Averages show the number of games.[^playoffrate]
 
-[^playoffrate]: A rate mark qualifies at {MIN_PLAYOFF_GAMES_FOR_RATE} playoff games, one full bracket run. At four, the league's best postseason scoring average disappears from the page.
+[^playoffrate]: Minimum {MIN_PLAYOFF_GAMES_FOR_RATE} playoff games, one full bracket run.
 
 | Record | Owner | Value |
 |--------|-------|-------|
@@ -5115,7 +5095,7 @@ By manager. Rate marks carry their sample size.[^playoffrate]
 
 ## Playoff Ledger
 
-Every manager who has reached a bracket. Consolation play is excluded.
+Every manager who has reached the playoffs. Consolation games are excluded.
 
 | Owner | Record | Win% | Appearances | Finals | Titles | Avg |
 |-------|--------|------|-------------|--------|--------|-----|
@@ -5168,7 +5148,7 @@ def gen_home_stats(seasons: dict, team_names: int, games: int) -> list[str]:
         f'<span class="cap">{caption}</span></div>'
         for number, caption in (
             (len(years), f"Seasons, {span}"),
-            (team_names, "Franchises"),
+            (team_names, "Team Names"),
             (games, "Matchups Played"),
         )
     ]

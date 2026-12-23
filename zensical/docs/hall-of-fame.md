@@ -6,45 +6,38 @@ description: The Pine Hills Fantasy League Hall of Fame, computed from the leagu
 
 # Hall of Fame
 
-The most decorated players of the league's captured seasons. Induction is
-computed rather than voted, from the [Awards](awards.md), [Records](records/index.md)
-and [Champions](champions.md) pages, and is recomputed on each build.
+The most decorated players in league history. Induction is by points, earned
+from [Awards](awards.md), [Records](records/index.md) and [championships](champions.md). There is
+no vote.
 
 ## Who Gets In
 
-A career is scored. 4 gets in.
+A player needs 4 career points.
 
 - **2 points** - MVP, Finals MVP.
 - **1 point** - Team of the Season, Newcomer of the Year,
   Undrafted Player of the Year, Best Draft Pick, each championship, each mark
-  in the [Records](records/index.md) book. Biggest Bust is excluded.
+  on [Records](records/index.md) or [Playoffs](playoffs.md). Biggest Bust is excluded.
 
-Credentials count once per season won. A case also needs
-at least 1 individual award: titles and records are
-shared, so neither carries a career alone.
+An award counts once for each season it was won. At least
+1 individual award is required.
 
-A championship counts only when the player was started in the title game; a
-bench ring does not. Records are read from all three books - regular season,
-playoffs and Finals - and a mark set in a Final counts once. Tied records are
-shared, and both holders qualify.
+A championship counts only if the player started the title game. A record set in
+a Final counts once. All holders of a tied record get the point.
 
-Defenses are inducted as a single season - the 2019 Patriots - and need
-3 rather than 4, having one season
-to collect what a career has eight for. Every other position is inducted on a
-whole career.
+Defenses are inducted for a single season, such as the 2019 Patriots, and need
+3 points.
 
 Permanently ineligible by league decision: [Deshaun Watson](players/deshaun-watson.md).
 
 ## How the Classes Work
 
-Meeting the standard makes a player a candidate, not a member. Class sizes
-follow the Pro Football Hall of Fame's: a charter class of
-17, then no more than 8 a season.
-The Hall opened in 2025, so the charter class is drawn from
-every career built to that point.
+Class sizes follow the Pro Football Hall of Fame: up to
+17 players in the 2025 charter class, then
+up to 8 a season.
 
-Each class admits the best remaining résumés whose case was complete that
-season. Whoever the cap leaves out stays a candidate. The next class is chosen after the 2026 season.
+When more players qualify than a class can hold, the highest-ranked are inducted
+and the others remain eligible. The next class is chosen after the 2026 season.
 
 ## Classes
 

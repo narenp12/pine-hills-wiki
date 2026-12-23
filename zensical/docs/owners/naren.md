@@ -55,7 +55,7 @@ A different name in each season: 9 names in 9 seasons, none of them repeated.
 
 ## Rivalries
 
-Head-to-head by manager rather than team name, since either side may have renamed. Every meeting counts, playoffs included; most-played opponents first.
+Head-to-head records by manager, across all team names and including playoffs. Most-played opponents are first.
 
 | Opponent | H2H Record | Playoffs | Points For / Against | Biggest Rout | Closest Meeting |
 |----------|-----------|----------|----------------------|--------------|-----------------|

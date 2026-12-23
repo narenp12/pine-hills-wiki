@@ -6,9 +6,8 @@ description: Year-by-year history of the Pine Hills Fantasy League.
 
 # Seasons
 
-Every completed season of the league, with its champion and MVP. A season page carries the final
-standings, playoff bracket, draft board, weekly rosters and computed awards. The MVP is defined
-on [Awards](../awards.md).
+Every season of the league, with its champion and MVP. Season pages cover standings, the playoff
+bracket, rosters and awards. The MVP is defined on [Awards](../awards.md).
 
 ## Season Index
 

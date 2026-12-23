@@ -14,7 +14,7 @@ year: 2021
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2021 Results](2021-results.md).
+**Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2021 Results](2021-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -59,7 +59,7 @@ flowchart LR
 
 ## Team Rosters
 
-Post-draft and end-of-season lineups as the league's platform recorded them. Bench and IR rows are included; points are that week's score.
+Lineups after the draft and at the end of the season, including bench and IR. Points are for that week.
 
 ??? abstract "varun's victorious team"
     **Post-draft - week 1**
@@ -525,7 +525,7 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 |  | [Matt Prater](../players/matt-prater.md) | K | 2 | 22.00 | [Roger That](../owners/pranav.md) |
 | DEF | [Bills](../players/bills.md) | DEF | 2 | 35.00 | [Sharman's Scorpions](../owners/sharman.md), [The Herbs](../owners/naren.md) |
 
-Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
+Award definitions are on [Awards](../awards.md).
 
 ## Related
 

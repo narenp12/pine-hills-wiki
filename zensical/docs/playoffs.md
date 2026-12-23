@@ -6,12 +6,11 @@ description: Pine Hills Fantasy League playoff format, champions, and Finals his
 
 # Playoffs
 
-The league postseason. The title is decided by the bracket: the regular-season top seed is champion only by winning it.
+The league's postseason bracket, which decides the champion.
 
 ## Format
 
-- **Qualifiers:** 6 teams in 2018, 8 in 2026. The field has not been constant, so bracket membership is read from each season's captured bracket rather than assumed from a seed cutoff.
-- **Champion:** determined by the playoff bracket, not regular-season standing.
+- **Qualifiers:** 6 teams in 2018, 8 in 2026.
 - **Consolation (Toilet Bowl):** contested by non-qualifiers.
 
 ## Field by Year
@@ -30,7 +29,7 @@ The league postseason. The title is decided by the bracket: the regular-season t
 
 ## All-Time Championships
 
-Titles follow the manager, not the team name.
+Titles are listed by manager, across all team names.
 
 | Owner | Titles | Years | Won With |
 |-------|--------|-------|----------|
@@ -69,7 +68,7 @@ The title game only.
 
 ## Playoff Player Records
 
-Keyed to the player rather than the manager. Bracket games only; consolation play runs in the same weeks and is excluded. Each mark names the team that had the player rostered. The regular-season player book is on [Records](records/index.md).
+Bracket games only, excluding consolation games. Regular-season player records are on [Records](records/index.md).
 
 | Record | Player | Mark | When |
 |--------|--------|------|------|
@@ -87,9 +86,9 @@ The title game only.
 
 ## Career Playoff Leaders
 
-By manager. Rate marks carry their sample size.[^playoffrate]
+By manager. Averages show the number of games.[^playoffrate]
 
-[^playoffrate]: A rate mark qualifies at 3 playoff games, one full bracket run. At four, the league's best postseason scoring average disappears from the page.
+[^playoffrate]: Minimum 3 playoff games, one full bracket run.
 
 | Record | Owner | Value |
 |--------|-------|-------|
@@ -102,7 +101,7 @@ By manager. Rate marks carry their sample size.[^playoffrate]
 
 ## Playoff Ledger
 
-Every manager who has reached a bracket. Consolation play is excluded.
+Every manager who has reached the playoffs. Consolation games are excluded.
 
 | Owner | Record | Win% | Appearances | Finals | Titles | Avg |
 |-------|--------|------|-------------|--------|--------|-----|

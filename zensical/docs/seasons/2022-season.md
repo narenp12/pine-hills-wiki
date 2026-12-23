@@ -14,7 +14,7 @@ year: 2022
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2022 Results](2022-results.md).
+**Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2022 Results](2022-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -59,7 +59,7 @@ flowchart LR
 
 ## Team Rosters
 
-Post-draft and end-of-season lineups as the league's platform recorded them. Bench and IR rows are included; points are that week's score.
+Lineups after the draft and at the end of the season, including bench and IR. Points are for that week.
 
 ??? abstract "Jeremy's Neat Team"
     **Post-draft - week 1**
@@ -522,7 +522,7 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 | K | [Nick Folk](../players/nick-folk.md) | K | 3 | 38.00 | [Michael's Marvelous Team](../owners/michael.md) |
 | DEF | [Cowboys](../players/cowboys.md) | DEF | 2 | 14.00 | [Hill We Go… Again (feat Kyler)](../owners/naren.md), [Tanmay's Hospital](../owners/tanmay.md) |
 
-Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
+Award definitions are on [Awards](../awards.md).
 
 ## Related
 

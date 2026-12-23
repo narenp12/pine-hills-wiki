@@ -14,7 +14,7 @@ year: 2023
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2023 Results](2023-results.md).
+**Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2023 Results](2023-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -59,7 +59,7 @@ flowchart LR
 
 ## Team Rosters
 
-Post-draft and end-of-season lineups as the league's platform recorded them. Bench and IR rows are included; points are that week's score.
+Lineups after the draft and at the end of the season, including bench and IR. Points are for that week.
 
 ??? abstract "Super Squirrels"
     **Post-draft - week 1**
@@ -524,7 +524,7 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 | K | [Jake Elliott](../players/jake-elliott.md) | K | 3 | 33.00 | [Super Squirrels](../owners/abhinav.md) |
 | DEF | [Eagles](../players/eagles.md) | DEF | 3 | 24.00 | [Pukakke NaKupp](../owners/anish.md) |
 
-Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
+Award definitions are on [Awards](../awards.md).
 
 ## Related
 
