@@ -7,7 +7,6 @@ description: "Career record and team names of Pranav in the Pine Hills Fantasy L
 
 <div class="infobox">
   <div class="infobox-title">Pranav</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2018-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">52-68 (43.3%)</div></div>
@@ -69,7 +68,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | Roger That | 5-9 | 7 | Yes |
 | 2024 | Roger That | 2-12 | 12 | No |
 | 2025 | Roger That | 10-4 | 3 | Yes |
-| 2026 | Roger That | 6-8 | 7 | Yes |
+| 2026 | Roger That | 6-8 | - | Yes |
 
 ## Related
 

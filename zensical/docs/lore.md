@@ -31,7 +31,7 @@ captured data.
     **Involved:** [Roger That](owners/pranav.md), [Anish's Awesome Team](owners/anish.md)
 
     In week 8 of 2018, Roger That and Anish's Awesome Team both scored
-    143.20. It is the only tie in the captured seasons, across 615 matchups.
+    143.20. It is the only tie in 615 matchups from 2018 through 2025.
 
     Neither was credited with a win, and neither carried a tie column, so
     both finished an eleven-week regular season with ten decisions: Roger

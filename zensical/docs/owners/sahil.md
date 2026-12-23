@@ -7,7 +7,6 @@ description: "Career record and team names of sahil in the Pine Hills Fantasy Le
 
 <div class="infobox">
   <div class="infobox-title">sahil</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2019-2020</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Former</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">7-19 (26.9%)</div></div>

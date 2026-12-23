@@ -7,6 +7,7 @@ that is not a team name changes behaviour.
 """
 
 import os
+import pathlib
 import sys
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
@@ -171,3 +172,13 @@ def test_no_early_round_pick_means_no_bust_rather_than_a_late_round_scapegoat():
     }
     _, bust = draft_value_winners(season)
     assert bust is None
+
+
+def test_no_generated_page_has_an_unresolved_link():
+    docs = pathlib.Path(__file__).resolve().parent.parent / "zensical" / "docs"
+    broken = [
+        str(page.relative_to(docs))
+        for page in docs.rglob("*.md")
+        if 'class="wiki-new"' in page.read_text()
+    ]
+    assert broken == []

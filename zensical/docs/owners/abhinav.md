@@ -7,7 +7,6 @@ description: "Career record and team names of Abhinav in the Pine Hills Fantasy 
 
 <div class="infobox">
   <div class="infobox-title">Abhinav</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2018-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">68-53 (56.2%)</div></div>
@@ -70,7 +69,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | Super Squirrels | 7-7 | 1 | Yes |
 | 2024 | Super Squirrels | 11-3 | 8 | Yes |
 | 2025 | Super Squirrels | 6-8 | 9 | No |
-| 2026 | silversur4 | 6-8 | 6 | Yes |
+| 2026 | silversur4 | 6-8 | - | Yes |
 
 ## Related
 

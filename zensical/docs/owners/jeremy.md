@@ -7,7 +7,6 @@ description: "Career record and team names of Jeremy in the Pine Hills Fantasy L
 
 <div class="infobox">
   <div class="infobox-title">Jeremy</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2022-2025</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Former</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">24-32 (42.9%)</div></div>

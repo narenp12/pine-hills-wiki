@@ -127,7 +127,6 @@ def test_owner_infobox_uses_its_own_fields():
     transform = load_transform()
     page = """# Naren
 
-- **Franchises:** 8
 - **Seasons:** 2018-present
 - **Status:** Active
 
@@ -138,10 +137,10 @@ def test_owner_infobox_uses_its_own_fields():
 - **All-Time Points For / Against:** 13898.38 / 12907.72
 """
     out = transform.inject_infobox(page, transform.OWNER_INFOBOX_FIELDS)
-    assert '<div class="label">Franchises</div><div class="value">8</div>' in out
-    assert '<div class="label">Seasons</div>' in out
+    assert '<div class="label">Seasons</div><div class="value">2018-present</div>' in out
+    assert "TBD" not in out
     assert "Owner</div>" not in out
-    assert "- **Franchises:**" not in out
+    assert "- **Seasons:**" not in out
 
 
 # --------------------------------------------------------------------------- #

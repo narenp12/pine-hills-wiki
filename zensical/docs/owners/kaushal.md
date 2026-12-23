@@ -7,7 +7,6 @@ description: "Career record and team names of Kaushal in the Pine Hills Fantasy 
 
 <div class="infobox">
   <div class="infobox-title">Kaushal</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2019-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">37-31 (54.4%)</div></div>
@@ -65,7 +64,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2020 | Kaushal's Potatoes | 6-7 | 3 | Yes |
 | 2024 | Kaushal's Potatoes | 8-6 | 4 | Yes |
 | 2025 | Kaushal's Potatoes | 7-7 | 8 | Yes |
-| 2026 | Kaushal's Potatoes | 8-6 | 4 | Yes |
+| 2026 | Kaushal's Potatoes | 8-6 | - | Yes |
 
 ## Related
 

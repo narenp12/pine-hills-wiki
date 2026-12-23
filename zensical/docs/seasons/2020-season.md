@@ -14,7 +14,7 @@ year: 2020
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2020 Results](2020-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -506,15 +506,15 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Kyler Murray](../players/kyler-murray.md) | QB | 9 | 249.48 | <span class="wiki-new" title="This page has not been written yet">Anish's Awesome Team</span> |
-| RB | [Aaron Jones Sr.](../players/aaron-jones-sr.md) | RB | 7 | 162.80 | <span class="wiki-new" title="This page has not been written yet">Anish's Awesome Team</span> |
-|  | [Jonathan Taylor](../players/jonathan-taylor.md) | RB | 6 | 112.60 | <span class="wiki-new" title="This page has not been written yet">Imagine Losing</span> |
-| WR | [Calvin Ridley](../players/calvin-ridley.md) | WR | 7 | 175.10 | <span class="wiki-new" title="This page has not been written yet">Imagine Losing</span> |
-|  | [Tyreek Hill](../players/tyreek-hill.md) | WR | 6 | 156.30 | <span class="wiki-new" title="This page has not been written yet">My team is Koo(l)</span> |
-| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 4 | 104.36 | <span class="wiki-new" title="This page has not been written yet">Kaushal's Potatoes</span> |
-| W/R/T | [DK Metcalf](../players/dk-metcalf.md) | WR | 6 | 127.30 | <span class="wiki-new" title="This page has not been written yet">Imagine Losing</span> |
-| K | [Jason Sanders](../players/jason-sanders.md) | K | 3 | 39.00 | <span class="wiki-new" title="This page has not been written yet">Anish's Awesome Team</span> |
-| DEF | [Colts](../players/colts.md) | DEF | 4 | 50.00 | <span class="wiki-new" title="This page has not been written yet">Imagine Losing</span> |
+| QB | [Kyler Murray](../players/kyler-murray.md) | QB | 9 | 249.48 | [Anish's Awesome Team](../owners/anish.md) |
+| RB | [Aaron Jones Sr.](../players/aaron-jones-sr.md) | RB | 7 | 162.80 | [Anish's Awesome Team](../owners/anish.md) |
+|  | [Jonathan Taylor](../players/jonathan-taylor.md) | RB | 6 | 112.60 | [Imagine Losing](../owners/om.md) |
+| WR | [Calvin Ridley](../players/calvin-ridley.md) | WR | 7 | 175.10 | [Imagine Losing](../owners/om.md) |
+|  | [Tyreek Hill](../players/tyreek-hill.md) | WR | 6 | 156.30 | [My team is Koo(l)](../owners/lokesh.md) |
+| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 4 | 104.36 | [Kaushal's Potatoes](../owners/kaushal.md) |
+| W/R/T | [DK Metcalf](../players/dk-metcalf.md) | WR | 6 | 127.30 | [Imagine Losing](../owners/om.md) |
+| K | [Jason Sanders](../players/jason-sanders.md) | K | 3 | 39.00 | [Anish's Awesome Team](../owners/anish.md) |
+| DEF | [Colts](../players/colts.md) | DEF | 4 | 50.00 | [Imagine Losing](../owners/om.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 

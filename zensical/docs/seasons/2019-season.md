@@ -14,7 +14,7 @@ year: 2019
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2019 Results](2019-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -414,15 +414,15 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Lamar Jackson](../players/lamar-jackson.md) | QB | 3 | 80.44 | <span class="wiki-new" title="This page has not been written yet">Curry's legit team</span> |
-| RB | [Dalvin Cook](../players/dalvin-cook.md) | RB | 6 | 151.10 | <span class="wiki-new" title="This page has not been written yet">CHOPSTIX</span>, <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-|  | [Alvin Kamara](../players/alvin-kamara.md) | RB | 5 | 107.80 | <span class="wiki-new" title="This page has not been written yet">Anish's Awesome Team</span> |
-| WR | [Amari Cooper](../players/amari-cooper.md) | WR | 4 | 103.40 | <span class="wiki-new" title="This page has not been written yet">CHOPSTIX</span> |
-|  | [Julio Jones](../players/julio-jones.md) | WR | 4 | 82.60 | <span class="wiki-new" title="This page has not been written yet">Ju Let The Dogs Out</span> |
-| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 4 | 71.80 | <span class="wiki-new" title="This page has not been written yet">Kaushal's Potatoes</span> |
-| W/R/T | [Leonard Fournette](../players/leonard-fournette.md) | RB | 4 | 84.20 | <span class="wiki-new" title="This page has not been written yet">Anish's Awesome Team</span> |
-| K | [Greg Zuerlein](../players/greg-zuerlein.md) | K | 2 | 17.00 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-| DEF | [Patriots](../players/patriots.md) | DEF | 4 | 98.00 | <span class="wiki-new" title="This page has not been written yet">Kaushal's Potatoes</span> |
+| QB | [Lamar Jackson](../players/lamar-jackson.md) | QB | 3 | 80.44 | [Curry's legit team](../owners/lokesh.md) |
+| RB | [Dalvin Cook](../players/dalvin-cook.md) | RB | 6 | 151.10 | [CHOPSTIX](../owners/sahil.md), [Super Squirrels](../owners/abhinav.md) |
+|  | [Alvin Kamara](../players/alvin-kamara.md) | RB | 5 | 107.80 | [Anish's Awesome Team](../owners/anish.md) |
+| WR | [Amari Cooper](../players/amari-cooper.md) | WR | 4 | 103.40 | [CHOPSTIX](../owners/sahil.md) |
+|  | [Julio Jones](../players/julio-jones.md) | WR | 4 | 82.60 | [Ju Let The Dogs Out](../owners/naren.md) |
+| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 4 | 71.80 | [Kaushal's Potatoes](../owners/kaushal.md) |
+| W/R/T | [Leonard Fournette](../players/leonard-fournette.md) | RB | 4 | 84.20 | [Anish's Awesome Team](../owners/anish.md) |
+| K | [Greg Zuerlein](../players/greg-zuerlein.md) | K | 2 | 17.00 | [Sharman's Scorpions](../owners/sharman.md) |
+| DEF | [Patriots](../players/patriots.md) | DEF | 4 | 98.00 | [Kaushal's Potatoes](../owners/kaushal.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 

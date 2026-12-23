@@ -7,7 +7,6 @@ description: "Career record and team names of Michael in the Pine Hills Fantasy 
 
 <div class="infobox">
   <div class="infobox-title">Michael</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2021-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">31-53 (36.9%)</div></div>
@@ -67,7 +66,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | Michael's Marvelous Team | 6-8 | 6 | Yes |
 | 2024 | Michael's Marvelous Team | 3-11 | 11 | No |
 | 2025 | Michael's Marvelous Team | 5-9 | 11 | No |
-| 2026 | Bed Bath & Bijan | 8-6 | 3 | Yes |
+| 2026 | Bed Bath & Bijan | 8-6 | - | Yes |
 
 ## Related
 

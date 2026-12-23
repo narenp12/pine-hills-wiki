@@ -14,7 +14,7 @@ year: 2025
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2025 Results](2025-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -594,16 +594,16 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Lamar Jackson](../players/lamar-jackson.md) | QB | 6 | 101.84 | <span class="wiki-new" title="This page has not been written yet">Jeremy's Neat Team</span> |
-| RB | [Saquon Barkley](../players/saquon-barkley.md) | RB | 6 | 92.30 | <span class="wiki-new" title="This page has not been written yet">Jeremy's Neat Team</span> |
-|  | [Jahmyr Gibbs](../players/jahmyr-gibbs.md) | RB | 5 | 142.20 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-| WR | [Ja'Marr Chase](../players/ja-marr-chase.md) | WR | 6 | 138.70 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-|  | [Davante Adams](../players/davante-adams.md) | WR | 6 | 82.00 | <span class="wiki-new" title="This page has not been written yet">Save Me</span> |
-| TE | [Trey McBride](../players/trey-mcbride.md) | TE | 5 | 109.50 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-| W/R/T | [Travis Etienne Jr.](../players/travis-etienne-jr.md) | RB | 5 | 103.70 | <span class="wiki-new" title="This page has not been written yet">Jeremy's Neat Team</span> |
-| K | [Eddy Pineiro](../players/eddy-pineiro.md) | K | 5 | 69.00 | <span class="wiki-new" title="This page has not been written yet">Save Me</span>, <span class="wiki-new" title="This page has not been written yet">Jeremy's Neat Team</span> |
-| DEF (2-way tie) | [Broncos](../players/broncos.md) | DEF | 3 | 37.00 | <span class="wiki-new" title="This page has not been written yet">Kaushal's Potatoes</span> |
-|  | [Lions](../players/lions.md) | DEF | 3 | 37.00 | <span class="wiki-new" title="This page has not been written yet">Save Me</span>, <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
+| QB | [Lamar Jackson](../players/lamar-jackson.md) | QB | 6 | 101.84 | [Jeremy's Neat Team](../owners/jeremy.md) |
+| RB | [Saquon Barkley](../players/saquon-barkley.md) | RB | 6 | 92.30 | [Jeremy's Neat Team](../owners/jeremy.md) |
+|  | [Jahmyr Gibbs](../players/jahmyr-gibbs.md) | RB | 5 | 142.20 | [Sharman's Scorpions](../owners/sharman.md) |
+| WR | [Ja'Marr Chase](../players/ja-marr-chase.md) | WR | 6 | 138.70 | [Roger That](../owners/pranav.md) |
+|  | [Davante Adams](../players/davante-adams.md) | WR | 6 | 82.00 | [Save Me](../owners/naren.md) |
+| TE | [Trey McBride](../players/trey-mcbride.md) | TE | 5 | 109.50 | [Roger That](../owners/pranav.md) |
+| W/R/T | [Travis Etienne Jr.](../players/travis-etienne-jr.md) | RB | 5 | 103.70 | [Jeremy's Neat Team](../owners/jeremy.md) |
+| K | [Eddy Pineiro](../players/eddy-pineiro.md) | K | 5 | 69.00 | [Save Me](../owners/naren.md), [Jeremy's Neat Team](../owners/jeremy.md) |
+| DEF (2-way tie) | [Broncos](../players/broncos.md) | DEF | 3 | 37.00 | [Kaushal's Potatoes](../owners/kaushal.md) |
+|  | [Lions](../players/lions.md) | DEF | 3 | 37.00 | [Save Me](../owners/naren.md), [Sharman's Scorpions](../owners/sharman.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 

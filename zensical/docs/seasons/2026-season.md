@@ -13,11 +13,11 @@ status: incomplete
 - **Regular Season Top Seed:** _TBD_
 - **Toilet Bowl Winner:** _TBD_
 
-## Final Standings
+## Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+The season is in progress; ranks are not final. A dash under **Playoff Seed** means the team holds no seed. Every score is on [2026 Results](2026-results.md).
 
-| Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
+| Rank | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
 | 1 | UC Barkley | Naren | 9-5 | 1825.46 | 1594.8 | 1 |
 | 2 | Love Hurts | Lokesh | 9-5 | 1679.96 | 1590.78 | 2 |

@@ -14,7 +14,7 @@ year: 2021
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2021 Results](2021-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -514,16 +514,16 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Matthew Stafford](../players/matthew-stafford.md) | QB | 6 | 142.82 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-| RB | [Ezekiel Elliott](../players/ezekiel-elliott.md) | RB | 6 | 107.60 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-|  | [Najee Harris](../players/najee-harris.md) | RB | 5 | 104.50 | <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-| WR | [Cooper Kupp](../players/cooper-kupp.md) | WR | 6 | 184.30 | <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-|  | [Davante Adams](../players/davante-adams.md) | WR | 5 | 103.80 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 4 | 110.50 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-| W/R/T | [CeeDee Lamb](../players/ceedee-lamb.md) | WR | 5 | 103.80 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-| K (2-way tie) | [Ryan Succop](../players/ryan-succop.md) | K | 2 | 22.00 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-|  | [Matt Prater](../players/matt-prater.md) | K | 2 | 22.00 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-| DEF | [Bills](../players/bills.md) | DEF | 2 | 35.00 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span>, <span class="wiki-new" title="This page has not been written yet">The Herbs</span> |
+| QB | [Matthew Stafford](../players/matthew-stafford.md) | QB | 6 | 142.82 | [Sharman's Scorpions](../owners/sharman.md) |
+| RB | [Ezekiel Elliott](../players/ezekiel-elliott.md) | RB | 6 | 107.60 | [Sharman's Scorpions](../owners/sharman.md) |
+|  | [Najee Harris](../players/najee-harris.md) | RB | 5 | 104.50 | [Super Squirrels](../owners/abhinav.md) |
+| WR | [Cooper Kupp](../players/cooper-kupp.md) | WR | 6 | 184.30 | [Super Squirrels](../owners/abhinav.md) |
+|  | [Davante Adams](../players/davante-adams.md) | WR | 5 | 103.80 | [Roger That](../owners/pranav.md) |
+| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 4 | 110.50 | [Roger That](../owners/pranav.md) |
+| W/R/T | [CeeDee Lamb](../players/ceedee-lamb.md) | WR | 5 | 103.80 | [Roger That](../owners/pranav.md) |
+| K (2-way tie) | [Ryan Succop](../players/ryan-succop.md) | K | 2 | 22.00 | [Sharman's Scorpions](../owners/sharman.md) |
+|  | [Matt Prater](../players/matt-prater.md) | K | 2 | 22.00 | [Roger That](../owners/pranav.md) |
+| DEF | [Bills](../players/bills.md) | DEF | 2 | 35.00 | [Sharman's Scorpions](../owners/sharman.md), [The Herbs](../owners/naren.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 

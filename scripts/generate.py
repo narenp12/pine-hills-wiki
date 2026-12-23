@@ -901,7 +901,7 @@ def player_book_marks(player_log: list, scope: str = PHASE_REGULAR) -> list[dict
     ]
 
     def teams_when(row) -> str:
-        return more_list([wikilink(t) for t in row["teams"]], PLAYER_BOOK_TEAMS_SHOWN)
+        return more_list([team_link(t) for t in row["teams"]], PLAYER_BOOK_TEAMS_SHOWN)
 
     def mark(label, items, key, value, when) -> dict:
         return {
@@ -1463,7 +1463,7 @@ def team_of_the_season_rows(selected: list) -> list:
             rows.append(
                 f"| {label} | {wikilink(row['player'])} | {row['position']} "
                 f"| {row['wins']} | {row['points']:.2f} "
-                f"| {more_list([wikilink(t) for t in teams], PLAYER_BOOK_TEAMS_SHOWN)} |"
+                f"| {more_list([team_link(t) for t in teams], PLAYER_BOOK_TEAMS_SHOWN)} |"
             )
     return rows or [f"| {TBD} | {TBD} | {TBD} | {TBD} | {TBD} | {TBD} |"]
 
@@ -2569,7 +2569,14 @@ def gen_season(
     # `status` renders the badge configured in zensical.toml.
     status_line = "status: incomplete\n" if champion == TBD else ""
 
-    if played:
+    # A rank held mid-season is a position, not a finish.
+    in_progress = played and champion == TBD
+    if in_progress:
+        standings_note = (
+            "The season is in progress; ranks are not final. A dash under "
+            "**Playoff Seed** means the team holds no seed."
+        )
+    elif played:
         standings_note = (
             "**Finish** is the final playoff-adjusted rank, not W-L order. "
             "**Playoff Seed** is the seed the team entered the playoffs with; a "
@@ -2583,6 +2590,12 @@ def gen_season(
             "The season has not begun. The league and its draft are on record; "
             "no game has been played, so no finish, seed or result exists yet."
         )
+
+    results_note = (
+        f" Every score is on {wikilink(f'{year} Results')}."
+        if season_data.get("matchups")
+        else ""
+    )
 
     # No bracket, no section: a heading over an empty block reads as data that
     # failed to load rather than a postseason that has not happened.
@@ -2612,11 +2625,11 @@ year: {year}
 - **Regular Season Top Seed:** {champ_cell(top_seed)}
 - **Toilet Bowl Winner:** {champ_cell(toilet_bowl_winner)}
 
-## {"Final Standings" if played else "Teams"}
+## {"Teams" if not played else "Standings" if in_progress else "Final Standings"}
 
-{standings_note}
+{standings_note}{results_note}
 
-| Finish | Team | Owner | W–L | PF | PA | Playoff Seed |
+| {"Rank" if in_progress else "Finish"} | Team | Owner | W–L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
 {chr(10).join(rows)}
 {bracket_section}
@@ -2667,6 +2680,124 @@ def record_str(wins: int, losses: int, ties: int = 0) -> str:
     """W-L, or W-L-T when the league has actually tied one. Sports convention:
     the third number appears only when it is not zero."""
     return f"{wins}-{losses}-{ties}" if ties else f"{wins}-{losses}"
+
+
+def weekly_standings(games: list) -> dict:
+    """{team: {"ranks": {week: rank}, "record": (w, l, t)}} from regular-season rows.
+
+    Ranked on wins, then points for. The platforms do not publish past weekly
+    ranks, so this order is computed.
+    """
+    regular = [row for row in games if row["phase"] == PHASE_REGULAR]
+    totals = {
+        row["team"]: {"ranks": {}, "wins": 0, "losses": 0, "ties": 0, "pf": 0.0}
+        for row in regular
+    }
+    for week in sorted({row["week"] for row in regular}):
+        for row in regular:
+            if row["week"] != week:
+                continue
+            team = totals[row["team"]]
+            result = "ties" if row["tied"] else "wins" if row["won"] else "losses"
+            team[result] += 1
+            team["pf"] += row["score"]
+        order = sorted(
+            totals, key=lambda name: (-totals[name]["wins"], -round(totals[name]["pf"], 2), name)
+        )
+        for rank, name in enumerate(order, 1):
+            totals[name]["ranks"][week] = rank
+    return {
+        name: {"ranks": t["ranks"], "record": (t["wins"], t["losses"], t["ties"])}
+        for name, t in totals.items()
+    }
+
+
+def week_result_rows(games: list, with_round: bool) -> list[str]:
+    """One table row per game, winner first. `games` holds two rows per game."""
+    rows = []
+    for first, second in zip(games[::2], games[1::2]):
+        winner, loser = (second, first) if second["won"] and not first["won"] else (first, second)
+        margin = f"{abs(winner['margin']):.2f}" + (" (tie)" if winner["tied"] else "")
+        cells = [
+            team_link(winner["team"]),
+            f"{winner['score']:.2f} - {loser['score']:.2f}",
+            team_link(loser["team"]),
+            margin,
+        ]
+        if with_round:
+            cells.insert(0, winner["round"] or winner["phase"].capitalize())
+        rows.append(f"| {' | '.join(cells)} |")
+    return rows
+
+
+def gen_season_results(year: int, games: list, decided: bool) -> str:
+    """Every game of one season by week, or "" when none has been played.
+
+    `games` is that season's slice of `build_game_log`. A season in progress
+    lists its newest week first.
+    """
+    if not games:
+        return ""
+
+    standings = weekly_standings(games)
+    grid = ""
+    if standings:
+        weeks = sorted(next(iter(standings.values()))["ranks"])
+        order = sorted(standings, key=lambda name: standings[name]["ranks"][weeks[-1]])
+        grid_rows = [
+            f"| {team_link(name)} | {record_str(*standings[name]['record'])} | "
+            + " | ".join(str(standings[name]["ranks"][week]) for week in weeks)
+            + " |"
+            for name in order
+        ]
+        grid = f"""
+## Standings by Week
+
+Rank after each regular-season week, numbered across the top, by wins and then points for. Computed from the results below; the platform's own tiebreaks may differ.
+
+<div class="week-grid" markdown="1">
+
+| Team | Record | {' | '.join(str(week) for week in weeks)} |
+|------|--------|{'----|' * len(weeks)}
+{chr(10).join(grid_rows)}
+
+</div>
+"""
+
+    sections = []
+    for heading, postseason in (("Regular Season", False), ("Postseason", True)):
+        phase_games = [g for g in games if (g["phase"] != PHASE_REGULAR) == postseason]
+        if not phase_games:
+            continue
+        columns = ["Winner", "Score", "Loser", "Margin"]
+        if postseason:
+            columns.insert(0, "Round")
+        blocks = [f"## {heading}"]
+        for week in sorted({g["week"] for g in phase_games}, reverse=not decided):
+            rows = week_result_rows([g for g in phase_games if g["week"] == week], postseason)
+            blocks.append(
+                f"### Week {week}\n\n| {' | '.join(columns)} |\n"
+                f"|{'------|' * len(columns)}\n" + "\n".join(rows)
+            )
+        sections.append("\n\n".join(blocks))
+    if not decided:
+        sections.reverse()
+
+    return f"""---
+title: "{year} Results"
+description: "Every score of the Pine Hills Fantasy League's {year} season, week by week."
+---
+
+# {year} Results
+
+{len(games) // 2} games, from week {games[0]['week']} to week {games[-1]['week']}.
+{grid}
+{(chr(10) * 2).join(sections)}
+
+## Related
+
+- {wikilink(f'{year} Season')} · {wikilink('Seasons')} · {wikilink('Records')} · {wikilink('Playoffs')}
+"""
 
 
 def streak_str(streak) -> str:
@@ -3083,9 +3214,14 @@ def _year_range(years: list, latest_year=None) -> str:
 
 
 def gen_owner_page(
-    owner: str, record: dict, latest_year, images: dict, game_stats: dict
+    owner: str, record: dict, latest_year, images: dict, game_stats: dict,
+    decided: set = None,
 ) -> str:
-    """Generate a manager page: career totals across every franchise they ran."""
+    """Generate a manager page: career totals across every franchise they ran.
+
+    `decided` holds the seasons with a champion; a rank in any other season is
+    not a finish. None treats every season as decided.
+    """
     season_span = _year_range(record["years"], latest_year)
     status = "Active" if latest_year in record["years"] else "Former"
     win_pct_str = f"{record['wpct']*100:.1f}%"
@@ -3094,7 +3230,8 @@ def gen_owner_page(
     # `finishes` holds only seasons that actually finished, so it doubles as the
     # denominator for playoff appearances: a season still being played is not
     # one the manager missed the playoffs in.
-    best_rank, best_year = record["finishes"][0] if record["finishes"] else (TBD, TBD)
+    finishes = [f for f in record["finishes"] if decided is None or f[1] in decided]
+    best_finish = f"{finishes[0][0]} ({finishes[0][1]})" if finishes else TBD
     playoff_wins = game_stats.get("playoff_wins", 0)
     playoff_losses = game_stats.get("playoff_losses", 0)
     playoff_record = f"{playoff_wins}-{playoff_losses}" if (playoff_wins or playoff_losses) else TBD
@@ -3110,7 +3247,7 @@ def gen_owner_page(
         # A season still in progress has no finish and no answer to "made the
         # playoffs" yet; a printed 0 and "No" would both be claims about a
         # season nobody has played.
-        finish = rank if rank else "—"
+        finish = rank if rank and (decided is None or year in decided) else "—"
         playoffs_cell = ("Yes" if made_playoffs else "No") if rank else "—"
         # Plain text: this is the manager's own page, so linking the name here
         # would only point back at the page the reader is already on.
@@ -3161,7 +3298,7 @@ description: "Career record and team names of {owner} in the Pine Hills Fantasy 
 - **Championships:** {titles_str}
 - **Playoff Appearances:** {appearances} / {len(record['finishes'])} seasons
 - **Playoff Record:** {playoff_record}
-- **Best Finish:** {best_rank} ({best_year})
+- **Best Finish:** {best_finish}
 - **All-Time Record:** {record['wins']}-{record['losses']} ({win_pct_str})
 - **All-Time Points For / Against:** {record['pf']:.2f} / {record['pa']:.2f}
 
@@ -3208,7 +3345,8 @@ def gen_owners_index(owner_aggregates: dict, latest_year) -> str:
             f["name"] for f in sorted(record["teams"].values(), key=lambda f: min(f["years"]))
         ]
         franchises = more_list(
-            [wikilink(name) for name in team_names], OWNER_INDEX_TEAMS_SHOWN
+            # Plain text: the row already links to the manager.
+            team_names, OWNER_INDEX_TEAMS_SHOWN
         )
         rows.append(
             f"| {wikilink(owner)} | {franchises} | {_year_range(record['years'], latest_year)} "
@@ -4002,7 +4140,8 @@ def gen_seasons_index(seasons: dict, bible: dict, mvps: dict) -> str:
         champion = champ_year(bible, year).get("champion") or TBD
         rows.append(
             f"| {wikilink(f'{year} Season', year)} | {champion} "
-            f"| {season_mvp_cell(mvps.get(year, []))} |"
+            f"| {season_mvp_cell(mvps.get(year, []))} "
+            f"| {wikilink(f'{year} Results', 'Scores') if seasons[year].get('matchups') else '—'} |"
         )
     # include 2018/2019 placeholders if referenced
     md = f"""---
@@ -4019,8 +4158,8 @@ on {wikilink('Awards')}.
 
 ## Season Index
 
-| Year | Champion | Most Valuable Player |
-|------|----------|----------------------|
+| Year | Champion | Most Valuable Player | Results |
+|------|----------|----------------------|---------|
 {chr(10).join(rows)}
 
 """
@@ -4442,7 +4581,7 @@ def gen_awards_page(
                 lineups.append(
                     f"    | {label} | {wikilink(row['player'])} | {row['position']} "
                     f"| {row['wins']} "
-                    f"| {more_list([wikilink(t) for t in teams], PLAYER_BOOK_TEAMS_SHOWN)} |"
+                    f"| {more_list([team_link(t) for t in teams], PLAYER_BOOK_TEAMS_SHOWN)} |"
                 )
         lineups.append("")
 
@@ -4681,7 +4820,7 @@ def gen_playoffs_page(
         )
         champ_rows.append(
             f"| {wikilink(owner)} | {len(years)} | {', '.join(str(y) for y in years)} "
-            f"| {', '.join(wikilink(t) for t in teams_won)} |"
+            f"| {', '.join(team_link(t) for t in teams_won)} |"
         )
     if not champ_rows:
         champ_rows.append(f"| {TBD} | 0 | {TBD} | {TBD} |")
@@ -5008,6 +5147,16 @@ def main():
         )
         print(f"  wrote {sp.relative_to(ROOT)}")
 
+        results = gen_season_results(
+            year,
+            [row for row in matchup_stats["log"] if row["year"] == year],
+            year in award_book["decided"],
+        )
+        if results:
+            wp = CONTENT / "seasons" / f"{year}-results.md"
+            wp.write_text(dash_normalize(results))
+            print(f"  wrote {wp.relative_to(ROOT)}")
+
         # team pages data
         for t in standings_teams(d):
             name = t.get("name", "Unknown")
@@ -5056,7 +5205,7 @@ def main():
     warn_slug_collisions("owner", owner_aggregates)
     for owner, record in owner_aggregates.items():
         op = CONTENT / "owners" / f"{slug(owner)}.md"
-        op.write_text(dash_normalize(gen_owner_page(owner, record, latest_year, images, owner_game_stats.get(owner, {}))))
+        op.write_text(dash_normalize(gen_owner_page(owner, record, latest_year, images, owner_game_stats.get(owner, {}), award_book["decided"])))
         print(f"  wrote {op.relative_to(ROOT)}")
 
     oip = CONTENT / "owners" / "index.md"

@@ -14,7 +14,7 @@ year: 2018
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2018 Results](2018-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -328,15 +328,15 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Drew Brees](../players/drew-brees.md) | QB | 5 | 116.56 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-| RB | [Saquon Barkley](../players/saquon-barkley.md) | RB | 4 | 101.00 | <span class="wiki-new" title="This page has not been written yet">D4rthSi Dragons</span> |
-|  | [Ezekiel Elliott](../players/ezekiel-elliott.md) | RB | 4 | 93.40 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-| WR | [Adam Thielen](../players/adam-thielen.md) | WR | 6 | 132.40 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-|  | [Antonio Brown](../players/antonio-brown.md) | WR | 5 | 136.00 | <span class="wiki-new" title="This page has not been written yet">D4rthSi Dragons</span> |
-| TE | [Eric Ebron](../players/eric-ebron.md) | TE | 4 | 78.70 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-| W/R/T | [Davante Adams](../players/davante-adams.md) | WR | 3 | 83.70 | <span class="wiki-new" title="This page has not been written yet">Curry's legit team</span> |
-| K | [Harrison Butker](../players/harrison-butker.md) | K | 3 | 31.00 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span>, <span class="wiki-new" title="This page has not been written yet">Curry's legit team</span> |
-| DEF | [Bears](../players/bears.md) | DEF | 4 | 52.00 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
+| QB | [Drew Brees](../players/drew-brees.md) | QB | 5 | 116.56 | [Sharman's Scorpions](../owners/sharman.md) |
+| RB | [Saquon Barkley](../players/saquon-barkley.md) | RB | 4 | 101.00 | [D4rthSi Dragons](../owners/naren.md) |
+|  | [Ezekiel Elliott](../players/ezekiel-elliott.md) | RB | 4 | 93.40 | [Sharman's Scorpions](../owners/sharman.md) |
+| WR | [Adam Thielen](../players/adam-thielen.md) | WR | 6 | 132.40 | [Sharman's Scorpions](../owners/sharman.md) |
+|  | [Antonio Brown](../players/antonio-brown.md) | WR | 5 | 136.00 | [D4rthSi Dragons](../owners/naren.md) |
+| TE | [Eric Ebron](../players/eric-ebron.md) | TE | 4 | 78.70 | [Sharman's Scorpions](../owners/sharman.md) |
+| W/R/T | [Davante Adams](../players/davante-adams.md) | WR | 3 | 83.70 | [Curry's legit team](../owners/lokesh.md) |
+| K | [Harrison Butker](../players/harrison-butker.md) | K | 3 | 31.00 | [Sharman's Scorpions](../owners/sharman.md), [Curry's legit team](../owners/lokesh.md) |
+| DEF | [Bears](../players/bears.md) | DEF | 4 | 52.00 | [Sharman's Scorpions](../owners/sharman.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 

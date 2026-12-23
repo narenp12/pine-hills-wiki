@@ -34,12 +34,12 @@ Titles follow the manager, not the team name.
 
 | Owner | Titles | Years | Won With |
 |-------|--------|-------|----------|
-| [Jeremy](owners/jeremy.md) | 2 | 2022, 2025 | <span class="wiki-new" title="This page has not been written yet">Jeremy's Neat Team</span> |
-| [Lokesh](owners/lokesh.md) | 2 | 2018, 2019 | <span class="wiki-new" title="This page has not been written yet">Curry's legit team</span> |
-| [Abhinav](owners/abhinav.md) | 1 | 2023 | <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-| [Pranav](owners/pranav.md) | 1 | 2020 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-| [Tanmay](owners/tanmay.md) | 1 | 2024 | <span class="wiki-new" title="This page has not been written yet">Stroud Boys</span> |
-| [Varun](owners/varun.md) | 1 | 2021 | <span class="wiki-new" title="This page has not been written yet">varun's victorious team</span> |
+| [Jeremy](owners/jeremy.md) | 2 | 2022, 2025 | [Jeremy's Neat Team](owners/jeremy.md) |
+| [Lokesh](owners/lokesh.md) | 2 | 2018, 2019 | [Curry's legit team](owners/lokesh.md) |
+| [Abhinav](owners/abhinav.md) | 1 | 2023 | [Super Squirrels](owners/abhinav.md) |
+| [Pranav](owners/pranav.md) | 1 | 2020 | [Roger That](owners/pranav.md) |
+| [Tanmay](owners/tanmay.md) | 1 | 2024 | [Stroud Boys](owners/tanmay.md) |
+| [Varun](owners/varun.md) | 1 | 2021 | [varun's victorious team](owners/varun.md) |
 
 ## Playoff Records
 

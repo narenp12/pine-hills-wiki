@@ -7,7 +7,6 @@ description: "Career record and team names of Sharman in the Pine Hills Fantasy 
 
 <div class="infobox">
   <div class="infobox-title">Sharman</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2018-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">64-57 (52.9%)</div></div>
@@ -70,7 +69,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | Sharman's Scorpions | 4-10 | 10 | No |
 | 2024 | Sharman's Scorpions | 5-9 | 9 | No |
 | 2025 | Sharman's Scorpions | 8-6 | 6 | Yes |
-| 2026 | sharwoman | 5-9 | 10 | No |
+| 2026 | sharwoman | 5-9 | - | No |
 
 ## Related
 

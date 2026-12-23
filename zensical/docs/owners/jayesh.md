@@ -7,7 +7,6 @@ description: "Career record and team names of Jayesh in the Pine Hills Fantasy L
 
 <div class="infobox">
   <div class="infobox-title">Jayesh</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2024-2025</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Former</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">12-16 (42.9%)</div></div>

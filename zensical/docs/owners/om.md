@@ -7,7 +7,6 @@ description: "Career record and team names of Om in the Pine Hills Fantasy Leagu
 
 <div class="infobox">
   <div class="infobox-title">Om</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2020</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Former</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">7-6 (53.8%)</div></div>

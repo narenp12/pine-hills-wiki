@@ -14,7 +14,7 @@ year: 2024
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2024 Results](2024-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -594,15 +594,15 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Jalen Hurts](../players/jalen-hurts.md) | QB | 7 | 153.48 | <span class="wiki-new" title="This page has not been written yet">Kamara's a b*tch</span> |
-| RB | [Bijan Robinson](../players/bijan-robinson.md) | RB | 6 | 138.70 | <span class="wiki-new" title="This page has not been written yet">Jayesh's Great Team</span> |
-|  | [James Cook III](../players/james-cook-iii.md) | RB | 6 | 134.80 | <span class="wiki-new" title="This page has not been written yet">Jayesh's Great Team</span> |
-| WR | [Drake London](../players/drake-london.md) | WR | 5 | 106.10 | <span class="wiki-new" title="This page has not been written yet">Jayesh's Great Team</span> |
-|  | [Justin Jefferson](../players/justin-jefferson.md) | WR | 4 | 91.08 | <span class="wiki-new" title="This page has not been written yet">Big black big back</span> |
-| TE | [Cade Otton](../players/cade-otton.md) | TE | 3 | 35.70 | <span class="wiki-new" title="This page has not been written yet">Kamara's a b*tch</span> |
-| W/R/T | [Jahmyr Gibbs](../players/jahmyr-gibbs.md) | RB | 5 | 121.40 | <span class="wiki-new" title="This page has not been written yet">Kamara's a b*tch</span> |
-| K | [Chase McLaughlin](../players/chase-mclaughlin.md) | K | 5 | 53.00 | <span class="wiki-new" title="This page has not been written yet">Stroud Boys</span>, <span class="wiki-new" title="This page has not been written yet">Big black big back</span> |
-| DEF | [Vikings](../players/vikings.md) | DEF | 4 | 42.00 | <span class="wiki-new" title="This page has not been written yet">Kamara's a b*tch</span>, <span class="wiki-new" title="This page has not been written yet">Michael's Marvelous Team</span> |
+| QB | [Jalen Hurts](../players/jalen-hurts.md) | QB | 7 | 153.48 | [Kamara's a b*tch](../owners/naren.md) |
+| RB | [Bijan Robinson](../players/bijan-robinson.md) | RB | 6 | 138.70 | [Jayesh's Great Team](../owners/jayesh.md) |
+|  | [James Cook III](../players/james-cook-iii.md) | RB | 6 | 134.80 | [Jayesh's Great Team](../owners/jayesh.md) |
+| WR | [Drake London](../players/drake-london.md) | WR | 5 | 106.10 | [Jayesh's Great Team](../owners/jayesh.md) |
+|  | [Justin Jefferson](../players/justin-jefferson.md) | WR | 4 | 91.08 | [Big black big back](../owners/lokesh.md) |
+| TE | [Cade Otton](../players/cade-otton.md) | TE | 3 | 35.70 | [Kamara's a b*tch](../owners/naren.md) |
+| W/R/T | [Jahmyr Gibbs](../players/jahmyr-gibbs.md) | RB | 5 | 121.40 | [Kamara's a b*tch](../owners/naren.md) |
+| K | [Chase McLaughlin](../players/chase-mclaughlin.md) | K | 5 | 53.00 | [Stroud Boys](../owners/tanmay.md), [Big black big back](../owners/lokesh.md) |
+| DEF | [Vikings](../players/vikings.md) | DEF | 4 | 42.00 | [Kamara's a b*tch](../owners/naren.md), [Michael's Marvelous Team](../owners/michael.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 

@@ -227,13 +227,12 @@ TEAM_INFOBOX_FIELDS = {
     "Points For/Ag.": r"\*\*All-Time Points For / Against:\*\*\s*(.+)",
 }
 OWNER_INFOBOX_FIELDS = {
-    "Franchises": r"\*\*Franchises:\*\*\s*(.+)",
     "Seasons": r"\*\*Seasons:\*\*\s*(.+)",
     "Status": r"\*\*Status:\*\*\s*(.+)",
     "All-Time": r"\*\*All-Time Record:\*\*\s*(.+)",
     "Points For/Ag.": r"\*\*All-Time Points For / Against:\*\*\s*(.+)",
 }
-LEAD_LINE_LABELS = ("Owner", "Joined", "Status", "Franchises", "Seasons", "Image")
+LEAD_LINE_LABELS = ("Owner", "Joined", "Status", "Seasons", "Image")
 IMAGE_LINE_RE = re.compile(r"^- \*\*Image:\*\*\s*!\[([^\]]*)\]\(([^)\s]+)\)\s*$", re.MULTILINE)
 
 

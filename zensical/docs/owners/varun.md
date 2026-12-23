@@ -7,7 +7,6 @@ description: "Career record and team names of Varun in the Pine Hills Fantasy Le
 
 <div class="infobox">
   <div class="infobox-title">Varun</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2021-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">36-48 (42.9%)</div></div>
@@ -67,7 +66,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | varun's victorious team | 5-9 | 9 | No |
 | 2024 | varun's victorious team | 8-6 | 3 | Yes |
 | 2025 | varun's victorious team | 9-5 | 7 | Yes |
-| 2026 | dr chapa's rb icu | 6-8 | 8 | Yes |
+| 2026 | dr chapa's rb icu | 6-8 | - | Yes |
 
 ## Related
 

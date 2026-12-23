@@ -7,7 +7,6 @@ description: "Career record and team names of Naren in the Pine Hills Fantasy Le
 
 <div class="infobox">
   <div class="infobox-title">Naren</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2018-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">73-48 (60.3%)</div></div>
@@ -24,7 +23,7 @@ description: "Career record and team names of Naren in the Pine Hills Fantasy Le
 - **Championships:** 0
 - **Playoff Appearances:** 8 / 9 seasons
 - **Playoff Record:** 4-8
-- **Best Finish:** 1 (2026)
+- **Best Finish:** 2 (2019)
 - **All-Time Record:** 73-48 (60.3%)
 - **All-Time Points For / Against:** 15723.84 / 14502.52
 
@@ -77,7 +76,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | BBigg MACKS | 11-3 | 2 | Yes |
 | 2024 | Kamara's a b*tch | 11-3 | 6 | Yes |
 | 2025 | Save Me | 7-7 | 4 | Yes |
-| 2026 | UC Barkley | 9-5 | 1 | Yes |
+| 2026 | UC Barkley | 9-5 | - | Yes |
 
 ## Related
 

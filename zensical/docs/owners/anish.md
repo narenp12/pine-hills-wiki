@@ -7,7 +7,6 @@ description: "Career record and team names of Anish in the Pine Hills Fantasy Le
 
 <div class="infobox">
   <div class="infobox-title">Anish</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2018-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">63-57 (52.5%)</div></div>
@@ -73,7 +72,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | Pukakke NaKupp | 8-6 | 5 | Yes |
 | 2024 | Joe Sheisty | 9-5 | 7 | Yes |
 | 2025 | Indiana Jones | 8-6 | 5 | Yes |
-| 2026 | anishattarde | 7-7 | 5 | Yes |
+| 2026 | anishattarde | 7-7 | - | Yes |
 
 ## Related
 

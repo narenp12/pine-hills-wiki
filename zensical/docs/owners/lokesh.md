@@ -7,7 +7,6 @@ description: "Career record and team names of Lokesh in the Pine Hills Fantasy L
 
 <div class="infobox">
   <div class="infobox-title">Lokesh</div>
-<div class="infobox-row"><div class="label">Franchises</div><div class="value"><em class="tbd">TBD</em></div></div>
 <div class="infobox-row"><div class="label">Seasons</div><div class="value">2018-present</div></div>
 <div class="infobox-row"><div class="label">Status</div><div class="value">Active</div></div>
 <div class="infobox-row"><div class="label">All-Time</div><div class="value">70-51 (57.9%)</div></div>
@@ -75,7 +74,7 @@ Head-to-head by manager rather than team name, since either side may have rename
 | 2023 | Ken Keenan Kum | 8-6 | 4 | Yes |
 | 2024 | Big black big back | 9-5 | 5 | Yes |
 | 2025 | Big black big back | 7-7 | 2 | Yes |
-| 2026 | Love Hurts | 9-5 | 2 | Yes |
+| 2026 | Love Hurts | 9-5 | - | Yes |
 
 ## Related
 

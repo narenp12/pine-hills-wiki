@@ -14,7 +14,7 @@ year: 2023
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2023 Results](2023-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -514,15 +514,15 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Josh Allen](../players/josh-allen.md) | QB | 8 | 210.22 | <span class="wiki-new" title="This page has not been written yet">Pukakke NaKupp</span> |
-| RB | [Breece Hall](../players/breece-hall.md) | RB | 5 | 135.70 | <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-|  | [Derrick Henry](../players/derrick-henry.md) | RB | 5 | 66.38 | <span class="wiki-new" title="This page has not been written yet">Pukakke NaKupp</span> |
-| WR | [Brandon Aiyuk](../players/brandon-aiyuk.md) | WR | 5 | 86.10 | <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-|  | [CeeDee Lamb](../players/ceedee-lamb.md) | WR | 4 | 124.40 | <span class="wiki-new" title="This page has not been written yet">Michael's Marvelous Team</span> |
-| TE | [T.J. Hockenson](../players/t-j-hockenson.md) | TE | 4 | 64.70 | <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-| W/R/T | [Tyreek Hill](../players/tyreek-hill.md) | WR | 4 | 103.70 | <span class="wiki-new" title="This page has not been written yet">Pukakke NaKupp</span> |
-| K | [Jake Elliott](../players/jake-elliott.md) | K | 3 | 33.00 | <span class="wiki-new" title="This page has not been written yet">Super Squirrels</span> |
-| DEF | [Eagles](../players/eagles.md) | DEF | 3 | 24.00 | <span class="wiki-new" title="This page has not been written yet">Pukakke NaKupp</span> |
+| QB | [Josh Allen](../players/josh-allen.md) | QB | 8 | 210.22 | [Pukakke NaKupp](../owners/anish.md) |
+| RB | [Breece Hall](../players/breece-hall.md) | RB | 5 | 135.70 | [Super Squirrels](../owners/abhinav.md) |
+|  | [Derrick Henry](../players/derrick-henry.md) | RB | 5 | 66.38 | [Pukakke NaKupp](../owners/anish.md) |
+| WR | [Brandon Aiyuk](../players/brandon-aiyuk.md) | WR | 5 | 86.10 | [Super Squirrels](../owners/abhinav.md) |
+|  | [CeeDee Lamb](../players/ceedee-lamb.md) | WR | 4 | 124.40 | [Michael's Marvelous Team](../owners/michael.md) |
+| TE | [T.J. Hockenson](../players/t-j-hockenson.md) | TE | 4 | 64.70 | [Super Squirrels](../owners/abhinav.md) |
+| W/R/T | [Tyreek Hill](../players/tyreek-hill.md) | WR | 4 | 103.70 | [Pukakke NaKupp](../owners/anish.md) |
+| K | [Jake Elliott](../players/jake-elliott.md) | K | 3 | 33.00 | [Super Squirrels](../owners/abhinav.md) |
+| DEF | [Eagles](../players/eagles.md) | DEF | 3 | 24.00 | [Pukakke NaKupp](../owners/anish.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 

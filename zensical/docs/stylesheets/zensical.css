@@ -350,6 +350,25 @@
   }
 }
 
+/* Results pages: one narrow column per week, so a full season fits the page. */
+.md-typeset .week-grid table:not([class]) th,
+.md-typeset .week-grid table:not([class]) td {
+  min-width: 0;
+  padding: 0.4em 0.45em;
+  text-align: center;
+  white-space: nowrap;
+}
+.md-typeset .week-grid table:not([class]) th:first-child,
+.md-typeset .week-grid table:not([class]) td:first-child {
+  text-align: left;
+}
+.md-typeset .week-grid table:not([class]) th:not(:first-child) .sort-toggle {
+  justify-content: center;
+}
+.md-typeset .week-grid table:not([class]) th[aria-sort="none"] .sort-toggle::after {
+  display: none;
+}
+
 /* Inline team thumbnail used in list tables (teams index, owner pages). Sized
    to the line so a row with an image is the same height as one without. */
 .md-typeset img.team-thumb {

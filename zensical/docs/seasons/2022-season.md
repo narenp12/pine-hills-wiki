@@ -14,7 +14,7 @@ year: 2022
 
 ## Final Standings
 
-**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify.
+**Finish** is the final playoff-adjusted rank, not W-L order. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2022 Results](2022-results.md).
 
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
@@ -512,15 +512,15 @@ Each starting slot goes to the player who swung the most wins in it; the flex ta
 
 | Slot | Player | Pos | Wins Swung | Points in Them | Rostered By |
 |------|--------|-----|------------|----------------|-------------|
-| QB | [Jalen Hurts](../players/jalen-hurts.md) | QB | 6 | 162.66 | <span class="wiki-new" title="This page has not been written yet">L takes only</span> |
-| RB | [Christian McCaffrey](../players/christian-mccaffrey.md) | RB | 5 | 134.96 | <span class="wiki-new" title="This page has not been written yet">Michael's Marvelous Team</span> |
-|  | [Saquon Barkley](../players/saquon-barkley.md) | RB | 5 | 90.50 | <span class="wiki-new" title="This page has not been written yet">Michael's Marvelous Team</span> |
-| WR | [Davante Adams](../players/davante-adams.md) | WR | 5 | 150.40 | <span class="wiki-new" title="This page has not been written yet">Sharman's Scorpions</span> |
-|  | [Mike Evans](../players/mike-evans.md) | WR | 5 | 97.00 | <span class="wiki-new" title="This page has not been written yet">Anish's Awesome Team</span> |
-| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 3 | 56.70 | <span class="wiki-new" title="This page has not been written yet">Roger That</span> |
-| W/R/T | [Tyreek Hill](../players/tyreek-hill.md) | WR | 4 | 121.60 | <span class="wiki-new" title="This page has not been written yet">Hill We Go… Again (feat Kyler)</span> |
-| K | [Nick Folk](../players/nick-folk.md) | K | 3 | 38.00 | <span class="wiki-new" title="This page has not been written yet">Michael's Marvelous Team</span> |
-| DEF | [Cowboys](../players/cowboys.md) | DEF | 2 | 14.00 | <span class="wiki-new" title="This page has not been written yet">Hill We Go… Again (feat Kyler)</span>, <span class="wiki-new" title="This page has not been written yet">Tanmay's Hospital</span> |
+| QB | [Jalen Hurts](../players/jalen-hurts.md) | QB | 6 | 162.66 | [L takes only](../owners/lokesh.md) |
+| RB | [Christian McCaffrey](../players/christian-mccaffrey.md) | RB | 5 | 134.96 | [Michael's Marvelous Team](../owners/michael.md) |
+|  | [Saquon Barkley](../players/saquon-barkley.md) | RB | 5 | 90.50 | [Michael's Marvelous Team](../owners/michael.md) |
+| WR | [Davante Adams](../players/davante-adams.md) | WR | 5 | 150.40 | [Sharman's Scorpions](../owners/sharman.md) |
+|  | [Mike Evans](../players/mike-evans.md) | WR | 5 | 97.00 | [Anish's Awesome Team](../owners/anish.md) |
+| TE | [Travis Kelce](../players/travis-kelce.md) | TE | 3 | 56.70 | [Roger That](../owners/pranav.md) |
+| W/R/T | [Tyreek Hill](../players/tyreek-hill.md) | WR | 4 | 121.60 | [Hill We Go… Again (feat Kyler)](../owners/naren.md) |
+| K | [Nick Folk](../players/nick-folk.md) | K | 3 | 38.00 | [Michael's Marvelous Team](../owners/michael.md) |
+| DEF | [Cowboys](../players/cowboys.md) | DEF | 2 | 14.00 | [Hill We Go… Again (feat Kyler)](../owners/naren.md), [Tanmay's Hospital](../owners/tanmay.md) |
 
 Every award is computed rather than voted. Full definitions are on [Awards](../awards.md).
 
