@@ -26,6 +26,7 @@ description: "Career record and team names of Kaushal in the Pine Hills Fantasy 
 - **Best Finish:** 3 (2019)
 - **All-Time Record:** 37-31 (54.4%)
 - **All-Time Points For / Against:** 8205.36 / 7892.52
+- **Schedule Luck:** +0.9 wins ([method](../luck.md))
 
 ## Scoring
 

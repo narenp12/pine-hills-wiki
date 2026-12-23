@@ -26,6 +26,7 @@ description: "Career record and team names of Om in the Pine Hills Fantasy Leagu
 - **Best Finish:** 2 (2020)
 - **All-Time Record:** 7-6 (53.8%)
 - **All-Time Points For / Against:** 1515.24 / 1564.58
+- **Schedule Luck:** +2.1 wins ([method](../luck.md))
 
 ## Scoring
 

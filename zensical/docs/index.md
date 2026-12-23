@@ -49,6 +49,7 @@ The **Pine Hills Fantasy League** (**PHFL**) is a fantasy football league founde
 - **[Owners](owners/index.md)**: Managers, with career totals, rivalries and every name they have played under.
 - **[Players](players/index.md)**: Every player rostered, and the teams that held them.
 - **[Records](records/index.md)**: All-time, single-season and single-game records.
+- **[Luck](luck.md)**: Actual wins against expected wins, by manager and season.
 - **[Draft History](draft/index.md)**: Every draft board, pick by pick.
 - **[Lore](lore.md)**: Incidents and curses, contributed by the community.
 

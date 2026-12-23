@@ -26,6 +26,7 @@ description: "Career record and team names of Naren in the Pine Hills Fantasy Le
 - **Best Finish:** 2 (2019)
 - **All-Time Record:** 73-48 (60.3%)
 - **All-Time Points For / Against:** 15723.84 / 14502.52
+- **Schedule Luck:** 0.0 wins ([method](../luck.md))
 
 ## Scoring
 

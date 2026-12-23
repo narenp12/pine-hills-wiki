@@ -26,6 +26,7 @@ description: "Career record and team names of Sharman in the Pine Hills Fantasy 
 - **Best Finish:** 4 (2018)
 - **All-Time Record:** 64-57 (52.9%)
 - **All-Time Points For / Against:** 14702.48 / 14643.76
+- **Schedule Luck:** +4.4 wins ([method](../luck.md))
 
 ## Scoring
 

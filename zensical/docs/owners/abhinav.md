@@ -26,6 +26,7 @@ description: "Career record and team names of Abhinav in the Pine Hills Fantasy 
 - **Best Finish:** 1 (2023)
 - **All-Time Record:** 68-53 (56.2%)
 - **All-Time Points For / Against:** 14888.54 / 14113.72
+- **Schedule Luck:** +5.0 wins ([method](../luck.md))
 
 ## Scoring
 

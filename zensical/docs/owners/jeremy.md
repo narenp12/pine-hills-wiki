@@ -26,6 +26,7 @@ description: "Career record and team names of Jeremy in the Pine Hills Fantasy L
 - **Best Finish:** 1 (2022)
 - **All-Time Record:** 24-32 (42.9%)
 - **All-Time Points For / Against:** 6455.38 / 6774.22
+- **Schedule Luck:** -2.5 wins ([method](../luck.md))
 
 ## Scoring
 

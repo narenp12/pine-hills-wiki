@@ -26,6 +26,7 @@ description: "Career record and team names of Michael in the Pine Hills Fantasy 
 - **Best Finish:** 2 (2022)
 - **All-Time Record:** 31-53 (36.9%)
 - **All-Time Points For / Against:** 9634.34 / 10331.22
+- **Schedule Luck:** -7.8 wins ([method](../luck.md))
 
 ## Scoring
 

@@ -57,6 +57,9 @@ END_SEASON_WEEK = 18
 PLAYOFF_START_WEEK = 14
 PLAYOFF_END_WEEK = 18
 INITIAL_WORST_PF = 1e9
+# Seasons listed in each of the Luck page's two season tables.
+LUCK_SEASONS_SHOWN = 5
+
 # Franchises listed inline in a table cell before the rest fold into a
 # "+N more" disclosure. Three fits a column without wrapping on a laptop; the
 # player books get two, since their rows already carry a score and a date.
@@ -2800,6 +2803,139 @@ description: "Every score of the Pine Hills Fantasy League's {year} season, week
 """
 
 
+def build_luck(log: list, owners: dict) -> dict:
+    """Actual wins against all-play expected wins, regular season only.
+
+    Expected wins for a week are the share of the other teams a score beat; a
+    tie, in either count, is half a win. `owners` maps team name -> manager.
+    """
+    weeks: dict = {}
+    for row in log:
+        if row["phase"] == PHASE_REGULAR:
+            weeks.setdefault((row["year"], row["week"]), []).append(row)
+
+    careers: dict = {}
+    seasons: dict = {}
+    unlucky, lucky = [], []
+    for (year, _), rows in sorted(weeks.items()):
+        others = len(rows) - 1
+        for row in rows:
+            beaten = sum(
+                1.0 if row["score"] > other["score"] else 0.5
+                for other in rows
+                if other is not row and row["score"] >= other["score"]
+            )
+            wins = 0.5 if row["tied"] else float(row["won"])
+            owner = owners.get(row["team"], row["team"])
+            for totals, key in ((careers, owner), (seasons, (year, row["team"]))):
+                entry = totals.setdefault(key, {"games": 0, "wins": 0.0, "expected": 0.0})
+                entry["games"] += 1
+                entry["wins"] += wins
+                entry["expected"] += beaten / others
+            # With two teams, second-highest and lowest are the same score.
+            if others > 1 and wins == 0 and beaten == others - 1:
+                unlucky.append(row)
+            if others > 1 and wins == 1 and beaten == 1:
+                lucky.append(row)
+    for totals in (careers, seasons):
+        for entry in totals.values():
+            entry["luck"] = entry["wins"] - entry["expected"]
+    # A season's luck is settled once its postseason has begun.
+    complete = {row["year"] for row in log if row["phase"] != PHASE_REGULAR}
+    return {
+        "careers": careers,
+        "seasons": {key: entry for key, entry in seasons.items() if key[0] in complete},
+        "unlucky": unlucky,
+        "lucky": lucky,
+    }
+
+
+def luck_str(value: float) -> str:
+    """Signed to one decimal, with no sign on zero."""
+    value = round(value, 1)
+    return f"{value:+.1f}" if value else "0.0"
+
+
+def gen_luck_page(luck: dict) -> str:
+    def cells(entry: dict) -> str:
+        return f"{entry['wins']:g} | {entry['expected']:.1f} | {luck_str(entry['luck'])} |"
+
+    careers = [
+        f"| {wikilink(owner)} | {entry['games']} | {cells(entry)}"
+        for owner, entry in sorted(
+            luck["careers"].items(), key=lambda kv: (-kv[1]["luck"], kv[0].lower())
+        )
+    ]
+
+    def season_table(lucky: bool) -> str:
+        kept = [e for e in luck["seasons"].items() if (e[1]["luck"] > 0) == lucky]
+        kept.sort(key=lambda kv: (-abs(kv[1]["luck"]), kv[0]))
+        return "\n".join(
+            f"| {wikilink(f'{year} Season', year)} | {team_link(team)} | {cells(entry)}"
+            for (year, team), entry in kept[:LUCK_SEASONS_SHOWN]
+        ) or f"| {TBD} | {TBD} | {TBD} | {TBD} | {TBD} |"
+
+    def week_table(rows: list) -> str:
+        return "\n".join(
+            f"| {wikilink('{} Results#Week {}'.format(row['year'], row['week']), game_when(row))} "
+            f"| {team_link(row['team'])} | {row['score']:.2f} - {row['opponent_score']:.2f} "
+            f"| {team_link(row['opponent'])} |"
+            for row in reversed(rows)
+        ) or f"| {TBD} | {TBD} | {TBD} | {TBD} |"
+
+    season_head = (
+        "| Year | Team | Wins | Expected | Luck |\n|------|------|------|----------|------|"
+    )
+    week_head = "| When | Team | Score | Opponent |\n|------|------|-------|----------|"
+    return f"""---
+title: Luck
+icon: lucide/clover
+description: Actual wins against expected wins for every manager in the Pine Hills Fantasy League.
+---
+
+# Luck
+
+A team's record depends on its own score and on the opponent it drew. Luck is
+actual wins minus expected wins. A week's expected wins are the share of the
+other teams that a score would have beaten: outscoring 7 of 9 is 0.78 of a win.
+A tie is half a win. Regular season only.
+
+## Career
+
+| Owner | Games | Wins | Expected | Luck |
+|-------|-------|------|----------|------|
+{chr(10).join(careers)}
+
+## Luckiest Seasons
+
+{season_head}
+{season_table(True)}
+
+## Unluckiest Seasons
+
+{season_head}
+{season_table(False)}
+
+## Second-Highest Score, Lost
+
+Teams that lost to the only higher score of the week. It has happened {len(luck['unlucky'])} times.
+
+{week_head}
+{week_table(luck['unlucky'])}
+
+## Second-Lowest Score, Won
+
+Teams that beat the only lower score of the week. It has happened {len(luck['lucky'])} times.
+
+{week_head}
+{week_table(luck['lucky'])}
+
+## Related
+
+- {wikilink('Owners')} · {wikilink('Seasons')} · {wikilink('Records')} · {wikilink('Awards')}
+"""
+
+
 def streak_str(streak) -> str:
     """A win streak as "7 games (2021-2022)"."""
     length, first_year, last_year = streak or (0, None, None)
@@ -3215,7 +3351,7 @@ def _year_range(years: list, latest_year=None) -> str:
 
 def gen_owner_page(
     owner: str, record: dict, latest_year, images: dict, game_stats: dict,
-    decided: set = None,
+    decided: set = None, luck: dict = None,
 ) -> str:
     """Generate a manager page: career totals across every franchise they ran.
 
@@ -3237,6 +3373,10 @@ def gen_owner_page(
     playoff_record = f"{playoff_wins}-{playoff_losses}" if (playoff_wins or playoff_losses) else TBD
     playoff_years = game_stats.get("playoff_years")
     appearances = len(playoff_years) if playoff_years is not None else record["playoff_appears"]
+    luck_line = (
+        f"\n- **Schedule Luck:** {luck_str(luck['luck'])} wins ({wikilink('Luck', 'method')})"
+        if luck else ""
+    )
     scoring = scoring_rows(game_stats)
     rivalries = rivalry_rows(game_stats.get("head_to_head", {})) or [
         f"| {TBD} | {TBD} | {TBD} | {TBD} | {TBD} | {TBD} |"
@@ -3300,7 +3440,7 @@ description: "Career record and team names of {owner} in the Pine Hills Fantasy 
 - **Playoff Record:** {playoff_record}
 - **Best Finish:** {best_finish}
 - **All-Time Record:** {record['wins']}-{record['losses']} ({win_pct_str})
-- **All-Time Points For / Against:** {record['pf']:.2f} / {record['pa']:.2f}
+- **All-Time Points For / Against:** {record['pf']:.2f} / {record['pa']:.2f}{luck_line}
 
 ## Scoring
 
@@ -5200,12 +5340,17 @@ def main():
     all_years = sorted(seasons.keys())
     latest_year = max(all_years) if all_years else None
 
+    luck = build_luck(matchup_stats["log"], _TEAM_OWNERS)
+    kp = CONTENT / "luck.md"
+    kp.write_text(dash_normalize(gen_luck_page(luck)))
+    print(f"  wrote {kp.relative_to(ROOT)}")
+
     # owner (manager) pages
     images = get_team_images(bible)
     warn_slug_collisions("owner", owner_aggregates)
     for owner, record in owner_aggregates.items():
         op = CONTENT / "owners" / f"{slug(owner)}.md"
-        op.write_text(dash_normalize(gen_owner_page(owner, record, latest_year, images, owner_game_stats.get(owner, {}), award_book["decided"])))
+        op.write_text(dash_normalize(gen_owner_page(owner, record, latest_year, images, owner_game_stats.get(owner, {}), award_book["decided"], luck["careers"].get(owner))))
         print(f"  wrote {op.relative_to(ROOT)}")
 
     oip = CONTENT / "owners" / "index.md"

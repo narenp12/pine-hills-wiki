@@ -26,6 +26,7 @@ description: "Career record and team names of Aneesh in the Pine Hills Fantasy L
 - **Best Finish:** 6 (2021)
 - **All-Time Record:** 6-8 (42.9%)
 - **All-Time Points For / Against:** 1686.70 / 1794.56
+- **Schedule Luck:** -0.1 wins ([method](../luck.md))
 
 ## Scoring
 

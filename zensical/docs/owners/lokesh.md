@@ -26,6 +26,7 @@ description: "Career record and team names of Lokesh in the Pine Hills Fantasy L
 - **Best Finish:** 1 (2018)
 - **All-Time Record:** 70-51 (57.9%)
 - **All-Time Points For / Against:** 15237.66 / 14748.58
+- **Schedule Luck:** +2.1 wins ([method](../luck.md))
 
 ## Scoring
 

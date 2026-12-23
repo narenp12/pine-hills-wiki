@@ -26,6 +26,7 @@ description: "Career record and team names of Anish in the Pine Hills Fantasy Le
 - **Best Finish:** 2 (2018)
 - **All-Time Record:** 63-57 (52.5%)
 - **All-Time Points For / Against:** 14708.20 / 14676.72
+- **Schedule Luck:** +2.1 wins ([method](../luck.md))
 
 ## Scoring
 

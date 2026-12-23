@@ -26,6 +26,7 @@ description: "Career record and team names of Jayesh in the Pine Hills Fantasy L
 - **Best Finish:** 2 (2024)
 - **All-Time Record:** 12-16 (42.9%)
 - **All-Time Points For / Against:** 2784.60 / 3129.46
+- **Schedule Luck:** +1.1 wins ([method](../luck.md))
 
 ## Scoring
 

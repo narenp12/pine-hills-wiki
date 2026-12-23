@@ -26,6 +26,7 @@ description: "Career record and team names of Tanmay in the Pine Hills Fantasy L
 - **Best Finish:** 1 (2024)
 - **All-Time Record:** 41-43 (48.8%)
 - **All-Time Points For / Against:** 9554.20 / 9936.42
+- **Schedule Luck:** +2.8 wins ([method](../luck.md))
 
 ## Scoring
 

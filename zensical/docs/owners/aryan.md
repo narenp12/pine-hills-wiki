@@ -26,6 +26,7 @@ description: "Career record and team names of Aryan in the Pine Hills Fantasy Le
 - **Best Finish:** 7 (2020)
 - **All-Time Record:** 6-7 (46.2%)
 - **All-Time Points For / Against:** 1538.10 / 1652.80
+- **Schedule Luck:** +0.6 wins ([method](../luck.md))
 
 ## Scoring
 

@@ -29,6 +29,7 @@ nav = [
   { Records = "records/index.md" },
   { "Stat Search" = "query/index.md" },
   { Awards = "awards.md" },
+  { Luck = "luck.md" },
   { "Hall of Fame" = "hall-of-fame.md" },
   { "Draft History" = "draft/index.md" },
   { Playoffs = "playoffs.md" },

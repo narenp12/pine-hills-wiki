@@ -26,6 +26,7 @@ description: "Career record and team names of Varun in the Pine Hills Fantasy Le
 - **Best Finish:** 1 (2021)
 - **All-Time Record:** 36-48 (42.9%)
 - **All-Time Points For / Against:** 9833.10 / 9828.66
+- **Schedule Luck:** -3.9 wins ([method](../luck.md))
 
 ## Scoring
 

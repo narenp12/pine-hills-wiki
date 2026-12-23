@@ -26,6 +26,7 @@ description: "Career record and team names of Pranav in the Pine Hills Fantasy L
 - **Best Finish:** 1 (2020)
 - **All-Time Record:** 52-68 (43.3%)
 - **All-Time Points For / Against:** 14717.54 / 15028.90
+- **Schedule Luck:** -6.3 wins ([method](../luck.md))
 
 ## Scoring
 

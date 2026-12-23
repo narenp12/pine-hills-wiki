@@ -26,6 +26,7 @@ description: "Career record and team names of sahil in the Pine Hills Fantasy Le
 - **Best Finish:** 4 (2020)
 - **All-Time Record:** 7-19 (26.9%)
 - **All-Time Points For / Against:** 2806.00 / 3372.64
+- **Schedule Luck:** -0.4 wins ([method](../luck.md))
 
 ## Scoring
 
