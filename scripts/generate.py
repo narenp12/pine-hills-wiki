@@ -1030,6 +1030,8 @@ def player_book_rows(player_log: list, scope: str = PHASE_REGULAR) -> list[str]:
 # is not on the list still gets a section, appended after these.
 POSITION_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"]
 # Franchises listed inline in the players index before it spills to "+N more".
+# Rows per position before "Show all" (javascripts/players.js).
+PLAYER_INDEX_ROWS_SHOWN = 20
 PLAYER_INDEX_TEAMS_SHOWN = 2
 
 
@@ -4366,9 +4368,13 @@ def gen_players_index(player_index: dict, latest_year) -> str:
         sections.append(
             f"""### {position} ({len(rows)})
 
+<div class="player-list standings" markdown="1">
+
 | Player | Seasons | Teams | Rostered By | Weeks | Starts | Lineup Points |
 |--------|---------|-------|-------------|-------|--------|---------------|
-{chr(10).join(rows)}"""
+{chr(10).join(rows)}
+
+</div>"""
         )
 
     return f"""---
@@ -4385,6 +4391,8 @@ lists fantasy teams, weeks rostered and points scored in the lineup.
 Weeks includes weeks on the bench.
 
 ## Players by Position
+
+<div class="player-search" data-rows="{PLAYER_INDEX_ROWS_SHOWN}"></div>
 
 {chr(10).join(f"{section}{chr(10)}" for section in sections)}
 ## Related

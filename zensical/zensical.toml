@@ -17,25 +17,35 @@ dev_addr = "localhost:7860"
 # Enables the pencil/eye actions below. Docs live under zensical/docs.
 edit_uri = "edit/main/zensical/docs/"
 
-# Explicit nav: without it the tabs are alphabetical, which buries Seasons and
-# Teams behind the two thinnest pages, and labels the home tab with the whole
-# site name.
+# Six tabs; the other pages of a tab are listed in the left sidebar. A bare
+# "x/index.md" is the page the tab itself opens.
 nav = [
   { Home = "index.md" },
-  { Seasons = "seasons/index.md" },
-  { Teams = "teams/index.md" },
-  { Owners = "owners/index.md" },
-  { Players = "players/index.md" },
-  { Records = "records/index.md" },
-  { "Stat Search" = "query/index.md" },
-  { Awards = "awards.md" },
-  { Luck = "luck.md" },
-  { "Hall of Fame" = "hall-of-fame.md" },
-  { "Draft History" = "draft/index.md" },
-  { Playoffs = "playoffs.md" },
-  { Champions = "champions.md" },
-  { Lore = "lore.md" },
-  { History = "history.md" },
+  { Seasons = [
+    "seasons/index.md",
+    { Playoffs = "playoffs.md" },
+    { Champions = "champions.md" },
+    { "Draft History" = "draft/index.md" },
+  ] },
+  { Owners = [
+    "owners/index.md",
+    { "Head-to-Head" = "owners/head-to-head.md" },
+    { Teams = "teams/index.md" },
+    { Luck = "luck.md" },
+  ] },
+  { Players = [
+    "players/index.md",
+    { Awards = "awards.md" },
+    { "Hall of Fame" = "hall-of-fame.md" },
+  ] },
+  { Records = [
+    "records/index.md",
+    { "Stat Search" = "query/index.md" },
+  ] },
+  { Lore = [
+    { Lore = "lore.md" },
+    { History = "history.md" },
+  ] },
 ]
 
 # Custom CSS / JS are TOP-LEVEL [project] keys (not under [project.theme]).
@@ -50,6 +60,7 @@ extra_css = [
 extra_javascript = [
   "javascripts/tablesort.js",
   "javascripts/charts.js",
+  "javascripts/players.js",
 ]
 
 [project.theme]

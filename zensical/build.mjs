@@ -9,6 +9,7 @@
 //      Parquet tables, schema.json and query/index.md into the same stage tree
 //   3. zensical/transform.py  resolves [[wikilinks]] -> zensical/docs
 //   4. zensical build --clean  -> zensical/site
+//   5. sitemap.mjs  lists every built page; Zensical lists only the nav
 //
 // Step 2 runs after step 1 and before step 3 because it emits into the stage
 // tree that step 3 copies: the tables have to be staged before transform.py
@@ -27,6 +28,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { readdirSync, rmSync } from "node:fs";
+import { writeSitemap } from "./sitemap.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const stage = resolve(root, "zensical", ".stage");
@@ -89,4 +91,5 @@ console.log("[build] 4/4 zensical build --clean -> zensical/site");
 // cwd must be zensical/ so the CLI picks up zensical.toml; uv still discovers
 // the project by walking up to the repo-root pyproject.toml.
 uvRun(["zensical", "build", "--clean"], { cwd: resolve(root, "zensical") });
+console.log("[build] sitemap:", writeSitemap(resolve(root, "zensical")), "pages");
 console.log("[build] done.");

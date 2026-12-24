@@ -387,6 +387,31 @@
 .js .md-typeset .ph-chart--finishes { height: 12rem; }
 .js .md-typeset .ph-chart[hidden] { display: none; }
 
+/* Players index: search box and shortened lists (javascripts/players.js). */
+.md-typeset .player-search:not(:empty) { margin: 1em 0; }
+.md-typeset .player-search label { display: block; font-weight: 700; }
+.md-typeset .player-search input {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  margin-top: 0.3em;
+  padding: 0.5em 0.7em;
+  border: 1px solid var(--wiki-border);
+  border-radius: var(--border-radius);
+  background: var(--wiki-panel);
+  color: var(--wiki-ink);
+  font: inherit;
+  font-weight: 400;
+  font-size: 0.8rem; /* 16px; any smaller and iOS zooms in on focus */
+}
+.md-typeset .player-search input:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+.md-typeset .player-search p { margin: 0.4em 0 0; color: var(--wiki-muted); }
+.md-typeset .player-list [hidden],
+.md-typeset h3[hidden] { display: none; }
+
 /* Seven-column tables: the theme's cell width pushes the last one off the page. */
 .md-typeset .standings table:not([class]) th,
 .md-typeset .standings table:not([class]) td {

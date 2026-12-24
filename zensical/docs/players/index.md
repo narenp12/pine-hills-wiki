@@ -13,7 +13,11 @@ Weeks includes weeks on the bench.
 
 ## Players by Position
 
+<div class="player-search" data-rows="20"></div>
+
 ### QB (64)
+
+<div class="player-list standings" markdown="1">
 
 | Player | Seasons | Teams | Rostered By | Weeks | Starts | Lineup Points |
 |--------|---------|-------|-------------|-------|--------|---------------|
@@ -82,7 +86,11 @@ Weeks includes weeks on the bench.
 | [Cam Ward](cam-ward.md) | 2026-present | 1 | [UC Barkley](../owners/naren.md) | 1 | 1 | 18.76 |
 | [Trace McSorley](trace-mcsorley.md) | 2020 | 1 | [My team is Koo(l)](../owners/lokesh.md) | 1 | 0 | 0.00 |
 
+</div>
+
 ### RB (200)
+
+<div class="player-list standings" markdown="1">
 
 | Player | Seasons | Teams | Rostered By | Weeks | Starts | Lineup Points |
 |--------|---------|-------|-------------|-------|--------|---------------|
@@ -287,7 +295,11 @@ Weeks includes weeks on the bench.
 | [Derrius Guice](derrius-guice.md) | _TBD_ | 0 | _TBD_ | 0 | 0 | 0.00 |
 | [Ty Montgomery II](ty-montgomery-ii.md) | _TBD_ | 0 | _TBD_ | 0 | 0 | 0.00 |
 
+</div>
+
 ### WR (206)
+
+<div class="player-list standings" markdown="1">
 
 | Player | Seasons | Teams | Rostered By | Weeks | Starts | Lineup Points |
 |--------|---------|-------|-------------|-------|--------|---------------|
@@ -498,7 +510,11 @@ Weeks includes weeks on the bench.
 | [Doug Baldwin](doug-baldwin.md) | _TBD_ | 0 | _TBD_ | 0 | 0 | 0.00 |
 | [Geronimo Allison](geronimo-allison.md) | _TBD_ | 0 | _TBD_ | 0 | 0 | 0.00 |
 
+</div>
+
 ### TE (74)
+
+<div class="player-list standings" markdown="1">
 
 | Player | Seasons | Teams | Rostered By | Weeks | Starts | Lineup Points |
 |--------|---------|-------|-------------|-------|--------|---------------|
@@ -577,7 +593,11 @@ Weeks includes weeks on the bench.
 | [Jordan Akins](jordan-akins.md) | 2020 | 1 | [Kaushal's Potatoes](../owners/kaushal.md) | 1 | 1 | 7.60 |
 | [Elijah Arroyo](elijah-arroyo.md) | _TBD_ | 0 | _TBD_ | 0 | 0 | 0.00 |
 
+</div>
+
 ### K (57)
+
+<div class="player-list standings" markdown="1">
 
 | Player | Seasons | Teams | Rostered By | Weeks | Starts | Lineup Points |
 |--------|---------|-------|-------------|-------|--------|---------------|
@@ -639,7 +659,11 @@ Weeks includes weeks on the bench.
 | [Randy Bullock](randy-bullock.md) | 2020-2021 | 2 | [Super Squirrels](../owners/abhinav.md), [Anish's Awesome Team](../owners/anish.md) | 2 | 2 | 8.00 |
 | [Dan Bailey](dan-bailey.md) | 2018 | 1 | [D4rthSi Dragons](../owners/naren.md) | 1 | 0 | 0.00 |
 
+</div>
+
 ### DEF (32)
+
+<div class="player-list standings" markdown="1">
 
 | Player | Seasons | Teams | Rostered By | Weeks | Starts | Lineup Points |
 |--------|---------|-------|-------------|-------|--------|---------------|
@@ -675,6 +699,8 @@ Weeks includes weeks on the bench.
 | [Panthers](panthers.md) | 2018-2022 | 7 | [Anish's Awesome Team](../owners/anish.md), [The Johnson and Johnson team](../owners/lokesh.md), +5 more | 22 | 15 | 109.00 |
 | [Raiders](raiders.md) | 2019-present | 8 | [Roger That](../owners/pranav.md), [Michael's Marvelous Team](../owners/michael.md), +6 more | 18 | 14 | 143.00 |
 | [Giants](giants.md) | 2020-present | 7 | [Sharman's Scorpions](../owners/sharman.md), [Big black big back](../owners/lokesh.md), +5 more | 14 | 10 | 72.00 |
+
+</div>
 
 ## Related
 

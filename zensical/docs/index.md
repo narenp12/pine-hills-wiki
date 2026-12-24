@@ -45,13 +45,20 @@ The **Pine Hills Fantasy League** (**PHFL**) is a fantasy football league founde
 ## Contents
 
 - **[Seasons](seasons/index.md)**: Standings, playoff brackets and awards, year by year.
-- **[Teams](teams/index.md)**: Every team name used in the league, and the manager behind it.
-- **[Owners](owners/index.md)**: Managers, with career totals, rivalries and every name they have played under.
-- **[Players](players/index.md)**: Every player rostered, and the teams that held them.
-- **[Records](records/index.md)**: All-time, single-season and single-game records.
-- **[Luck](luck.md)**: Actual wins against expected wins, by manager and season.
+- **[Playoffs](playoffs.md)**: Format, field and playoff records.
+- **[Champions](champions.md)**: Every champion, runner-up and Finals MVP.
 - **[Draft History](draft/index.md)**: Every draft board, pick by pick.
+- **[Owners](owners/index.md)**: Managers, with career totals, rivalries and every name they have played under.
+- **[Head-to-Head](owners/head-to-head.md)**: Every manager's record against every other.
+- **[Teams](teams/index.md)**: Every team name used in the league, and the manager behind it.
+- **[Luck](luck.md)**: Actual wins against expected wins, by manager and season.
+- **[Players](players/index.md)**: Every player rostered, and the teams that held them.
+- **[Awards](awards.md)**: MVPs and other computed awards, by season.
+- **[Hall of Fame](hall-of-fame.md)**: Inducted players and how they qualified.
+- **[Records](records/index.md)**: All-time, single-season and single-game records.
+- **[Stat Search](query/index.md)**: Searchable tables of every game, roster and draft pick.
 - **[Lore](lore.md)**: Incidents and curses, contributed by the community.
+- **[History](history.md)**: The platforms the league has run on.
 
 ## Quick Links
 
@@ -62,3 +69,5 @@ The **Pine Hills Fantasy League** (**PHFL**) is a fantasy football league founde
 *Built with [Zensical](https://zensical.org). Results are derived from Yahoo Fantasy Football and Sleeper; lore and other unrecorded facts are community-contributed.*
 
 *[PHFL]: Pine Hills Fantasy League
+
+*[MVP]: Most Valuable Player
