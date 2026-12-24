@@ -16,16 +16,20 @@ year: 2019
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2019 Results](2019-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | Curry's legit team | Lokesh | 8-5 | 1863.5 | 1661.14 | 2 |
-| 2 | Ju Let The Dogs Out | Naren | 9-4 | 1766.38 | 1615.02 | 1 |
-| 3 | Kaushal's Potatoes | Kaushal | 8-5 | 1673.66 | 1575.2 | 3 |
-| 4 | Super Squirrels | Abhinav | 7-6 | 1682.84 | 1654.48 | 4 |
-| 5 | Sharman's Scorpions | Sharman | 6-7 | 1590.34 | 1603.0 | 6 |
-| 6 | Anish's Awesome Team | Anish | 7-6 | 1640.28 | 1762.64 | 5 |
-| 7 | CHOPSTIX | sahil | 5-8 | 1431.02 | 1653.92 | 7 |
-| 8 | Roger That | Pranav | 2-11 | 1622.96 | 1745.58 | 8 |
+| 1 | Curry's legit team | [Lokesh](../owners/lokesh.md) | 8-5 | 1863.50 | 1661.14 | 2 |
+| 2 | Ju Let The Dogs Out | [Naren](../owners/naren.md) | 9-4 | 1766.38 | 1615.02 | 1 |
+| 3 | Kaushal's Potatoes | [Kaushal](../owners/kaushal.md) | 8-5 | 1673.66 | 1575.20 | 3 |
+| 4 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 7-6 | 1682.84 | 1654.48 | 4 |
+| 5 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 6-7 | 1590.34 | 1603.00 | 6 |
+| 6 | Anish's Awesome Team | [Anish](../owners/anish.md) | 7-6 | 1640.28 | 1762.64 | 5 |
+| 7 | CHOPSTIX | [sahil](../owners/sahil.md) | 5-8 | 1431.02 | 1653.92 | 7 |
+| 8 | Roger That | [Pranav](../owners/pranav.md) | 2-11 | 1622.96 | 1745.58 | 8 |
+
+</div>
 
 ## Playoff Bracket
 

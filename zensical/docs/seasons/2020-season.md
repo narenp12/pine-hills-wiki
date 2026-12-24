@@ -16,18 +16,22 @@ year: 2020
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2020 Results](2020-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | Roger That | Pranav | 6-7 | 1529.92 | 1623.92 | 7 |
-| 2 | Imagine Losing | Om | 7-6 | 1515.24 | 1564.58 | 5 |
-| 3 | Kaushal's Potatoes | Kaushal | 6-7 | 1636.04 | 1579.58 | 6 |
-| 4 | CHOPSTIX | sahil | 2-11 | 1374.98 | 1718.72 | 8 |
-| 5 | Anish's Awesome Team | Anish | 9-4 | 1635.98 | 1576.34 | 2 |
-| 6 | My team is Koo(l) | Lokesh | 9-4 | 1783.6 | 1593.36 | 1 |
-| 7 | Sharman's Scorpions | Sharman | 8-5 | 1732.96 | 1522.1 | 3 |
-| 7 | Aryan's Amazing Team | Aryan | 6-7 | 1538.1 | 1652.8 | - |
-| 8 | Super Squirrels | Abhinav | 8-5 | 1635.56 | 1452.18 | 4 |
-| 9 | I have Hop(e) | Naren | 4-9 | 1548.58 | 1647.38 | - |
+| 1 | Roger That | [Pranav](../owners/pranav.md) | 6-7 | 1529.92 | 1623.92 | 7 |
+| 2 | Imagine Losing | [Om](../owners/om.md) | 7-6 | 1515.24 | 1564.58 | 5 |
+| 3 | Kaushal's Potatoes | [Kaushal](../owners/kaushal.md) | 6-7 | 1636.04 | 1579.58 | 6 |
+| 4 | CHOPSTIX | [sahil](../owners/sahil.md) | 2-11 | 1374.98 | 1718.72 | 8 |
+| 5 | Anish's Awesome Team | [Anish](../owners/anish.md) | 9-4 | 1635.98 | 1576.34 | 2 |
+| 6 | My team is Koo(l) | [Lokesh](../owners/lokesh.md) | 9-4 | 1783.60 | 1593.36 | 1 |
+| 7 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 8-5 | 1732.96 | 1522.10 | 3 |
+| 7 | Aryan's Amazing Team | [Aryan](../owners/aryan.md) | 6-7 | 1538.10 | 1652.80 | - |
+| 8 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 8-5 | 1635.56 | 1452.18 | 4 |
+| 9 | I have Hop(e) | [Naren](../owners/naren.md) | 4-9 | 1548.58 | 1647.38 | - |
+
+</div>
 
 ## Playoff Bracket
 

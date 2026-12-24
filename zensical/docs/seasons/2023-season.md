@@ -16,18 +16,22 @@ year: 2023
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2023 Results](2023-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | Super Squirrels | Abhinav | 7-7 | 1588.64 | 1644.92 | 5 |
-| 2 | BBigg MACKS | Naren | 11-3 | 1874.16 | 1444.54 | 2 |
-| 3 | Stroud Boys | Tanmay | 11-3 | 1888.52 | 1619.28 | 1 |
-| 4 | Ken Keenan Kum | Lokesh | 8-6 | 1793.58 | 1771.36 | 3 |
-| 5 | Pukakke NaKupp | Anish | 8-6 | 1755.32 | 1761.32 | 4 |
-| 6 | Michael's Marvelous Team | Michael | 6-8 | 1562.06 | 1624.58 | 6 |
-| 7 | Roger That | Pranav | 5-9 | 1663.92 | 1709.82 | 7 |
-| 8 | Jeremy's Neat Team | Jeremy | 5-9 | 1602.5 | 1831.42 | 8 |
-| 9 | varun's victorious team | Varun | 5-9 | 1506.58 | 1627.12 | - |
-| 10 | Sharman's Scorpions | Sharman | 4-10 | 1365.16 | 1566.08 | - |
+| 1 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 7-7 | 1588.64 | 1644.92 | 5 |
+| 2 | BBigg MACKS | [Naren](../owners/naren.md) | 11-3 | 1874.16 | 1444.54 | 2 |
+| 3 | Stroud Boys | [Tanmay](../owners/tanmay.md) | 11-3 | 1888.52 | 1619.28 | 1 |
+| 4 | Ken Keenan Kum | [Lokesh](../owners/lokesh.md) | 8-6 | 1793.58 | 1771.36 | 3 |
+| 5 | Pukakke NaKupp | [Anish](../owners/anish.md) | 8-6 | 1755.32 | 1761.32 | 4 |
+| 6 | Michael's Marvelous Team | [Michael](../owners/michael.md) | 6-8 | 1562.06 | 1624.58 | 6 |
+| 7 | Roger That | [Pranav](../owners/pranav.md) | 5-9 | 1663.92 | 1709.82 | 7 |
+| 8 | Jeremy's Neat Team | [Jeremy](../owners/jeremy.md) | 5-9 | 1602.50 | 1831.42 | 8 |
+| 9 | varun's victorious team | [Varun](../owners/varun.md) | 5-9 | 1506.58 | 1627.12 | - |
+| 10 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 4-10 | 1365.16 | 1566.08 | - |
+
+</div>
 
 ## Playoff Bracket
 

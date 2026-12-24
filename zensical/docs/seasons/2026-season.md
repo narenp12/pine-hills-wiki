@@ -17,18 +17,22 @@ status: incomplete
 
 The season is in progress; ranks are not final. A dash under **Playoff Seed** means the team holds no seed. Every score is on [2026 Results](2026-results.md).
 
+<div class="standings" markdown="1">
+
 | Rank | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | UC Barkley | Naren | 9-5 | 1825.46 | 1594.8 | 1 |
-| 2 | Love Hurts | Lokesh | 9-5 | 1679.96 | 1590.78 | 2 |
-| 3 | Bed Bath & Bijan | Michael | 8-6 | 1755.02 | 1767.26 | 3 |
-| 4 | Kaushal's Potatoes | Kaushal | 8-6 | 1718.12 | 1614.14 | 4 |
-| 5 | anishattarde | Anish | 7-7 | 1621.56 | 1553.26 | 5 |
-| 6 | silversur4 | Abhinav | 6-8 | 1670.0 | 1625.58 | 6 |
-| 7 | Roger That | Pranav | 6-8 | 1623.04 | 1750.82 | 7 |
-| 8 | dr chapa's rb icu | Varun | 6-8 | 1598.26 | 1711.16 | 8 |
-| 9 | bigbootytan | Tanmay | 6-8 | 1580.08 | 1648.98 | - |
-| 10 | sharwoman | Sharman | 5-9 | 1540.96 | 1755.68 | - |
+| 1 | UC Barkley | [Naren](../owners/naren.md) | 9-5 | 1825.46 | 1594.80 | 1 |
+| 2 | Love Hurts | [Lokesh](../owners/lokesh.md) | 9-5 | 1679.96 | 1590.78 | 2 |
+| 3 | Bed Bath & Bijan | [Michael](../owners/michael.md) | 8-6 | 1755.02 | 1767.26 | 3 |
+| 4 | Kaushal's Potatoes | [Kaushal](../owners/kaushal.md) | 8-6 | 1718.12 | 1614.14 | 4 |
+| 5 | anishattarde | [Anish](../owners/anish.md) | 7-7 | 1621.56 | 1553.26 | 5 |
+| 6 | silversur4 | [Abhinav](../owners/abhinav.md) | 6-8 | 1670.00 | 1625.58 | 6 |
+| 7 | Roger That | [Pranav](../owners/pranav.md) | 6-8 | 1623.04 | 1750.82 | 7 |
+| 8 | dr chapa's rb icu | [Varun](../owners/varun.md) | 6-8 | 1598.26 | 1711.16 | 8 |
+| 9 | bigbootytan | [Tanmay](../owners/tanmay.md) | 6-8 | 1580.08 | 1648.98 | - |
+| 10 | sharwoman | [Sharman](../owners/sharman.md) | 5-9 | 1540.96 | 1755.68 | - |
+
+</div>
 
 ## Playoff Bracket
 
@@ -43,8 +47,8 @@ flowchart LR
         W15G4["✓ (2) Love Hurts 132.50<br>(7) Roger That 93.96"]
     end
     subgraph RSemifinal["Semifinal"]
-        W16G5["TBD"]
-        W16G6["TBD"]
+        W16G5["(8) dr chapa's rb icu<br>(4) Kaushal's Potatoes"]
+        W16G6["(6) silversur4<br>(2) Love Hurts"]
     end
     subgraph RFinal["Final"]
         W17G9["TBD"]

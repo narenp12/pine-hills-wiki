@@ -16,18 +16,22 @@ year: 2022
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2022 Results](2022-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | Jeremy's Neat Team | Jeremy | 7-7 | 1788.44 | 1695.46 | 6 |
-| 2 | Michael's Marvelous Team | Michael | 5-9 | 1628.34 | 1801.56 | 8 |
-| 3 | L takes only | Lokesh | 8-6 | 1648.82 | 1680.0 | 5 |
-| 4 | Roger That | Pranav | 10-4 | 1920.2 | 1619.5 | 2 |
-| 5 | Anish's Awesome Team | Anish | 6-8 | 1620.38 | 1764.36 | 7 |
-| 6 | Super Squirrels | Abhinav | 8-6 | 1686.1 | 1566.4 | 4 |
-| 7 | Sharman's Scorpions | Sharman | 11-3 | 1768.56 | 1535.26 | 1 |
-| 8 | Hill We Go… Again (feat Kyler) | Naren | 8-6 | 1794.4 | 1730.54 | 3 |
-| 9 | Tanmay's Hospital | Tanmay | 5-9 | 1460.74 | 1688.02 | - |
-| 10 | varun's victorious team | Varun | 2-12 | 1510.86 | 1745.74 | - |
+| 1 | Jeremy's Neat Team | [Jeremy](../owners/jeremy.md) | 7-7 | 1788.44 | 1695.46 | 6 |
+| 2 | Michael's Marvelous Team | [Michael](../owners/michael.md) | 5-9 | 1628.34 | 1801.56 | 8 |
+| 3 | L takes only | [Lokesh](../owners/lokesh.md) | 8-6 | 1648.82 | 1680.00 | 5 |
+| 4 | Roger That | [Pranav](../owners/pranav.md) | 10-4 | 1920.20 | 1619.50 | 2 |
+| 5 | Anish's Awesome Team | [Anish](../owners/anish.md) | 6-8 | 1620.38 | 1764.36 | 7 |
+| 6 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 8-6 | 1686.10 | 1566.40 | 4 |
+| 7 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 11-3 | 1768.56 | 1535.26 | 1 |
+| 8 | Hill We Go… Again (feat Kyler) | [Naren](../owners/naren.md) | 8-6 | 1794.40 | 1730.54 | 3 |
+| 9 | Tanmay's Hospital | [Tanmay](../owners/tanmay.md) | 5-9 | 1460.74 | 1688.02 | - |
+| 10 | varun's victorious team | [Varun](../owners/varun.md) | 2-12 | 1510.86 | 1745.74 | - |
+
+</div>
 
 ## Playoff Bracket
 

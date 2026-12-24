@@ -1932,6 +1932,10 @@ def _fmt_score(value) -> str:
         return str(value)
 
 
+# An undecided side of a bracket game.
+TBD_SLOT = "TBD"
+
+
 def real_bracket(bracket: dict, seeds: dict[str, int]) -> str:
     """Render the ACTUAL championship bracket from captured matchup data.
 
@@ -1955,6 +1959,19 @@ def real_bracket(bracket: dict, seeds: dict[str, int]) -> str:
         mark = "✓ " if t.get("is_winner") else ""
         return f"{mark}{prefix}{name} {_fmt_score(t.get('score', 0))}"
 
+    # Winners already through to a game not yet played, in feeder order.
+    entrants: dict[str, list[str]] = {}
+    for g in games:
+        for t in g.get("teams", []):
+            if t.get("is_winner") and g.get("advances_to"):
+                name = t.get("name", "?")
+                prefix = f"({seeds[name]}) " if seeds.get(name) else ""
+                entrants.setdefault(g["advances_to"], []).append(f"{prefix}{name}")
+
+    def pending_label(game_id: str) -> str:
+        known = entrants.get(game_id, [])
+        return "<br>".join((known + [TBD_SLOT] * 2)[:2]) if known else TBD_SLOT
+
     lines = ["```mermaid", "flowchart LR"]
     # Group by round so each round renders as a labelled subgraph, which is what
     # makes the diagram read as a bracket rather than a flat graph.
@@ -1970,7 +1987,7 @@ def real_bracket(bracket: dict, seeds: dict[str, int]) -> str:
     for rnd in order:
         lines.append(f'    subgraph {_mermaid_id(rnd)}["{rnd}"]')
         for g in by_round[rnd]:
-            label = "<br>".join(team_line(t) for t in g.get("teams", [])) or "TBD"
+            label = "<br>".join(team_line(t) for t in g.get("teams", [])) or pending_label(g["id"])
             lines.append(f'        {g["id"]}["{label}"]')
         lines.append("    end")
 
@@ -2507,6 +2524,7 @@ def gen_season(
         owner = team.get("owner") or owners.get(team_name, "") or TBD
         if owner != TBD and owner_map:
             owner = canonical_owner(owner, owner_map)
+        owner_cell = owner if owner == TBD else wikilink(owner)
         wins = team.get("wins", 0)
         losses = team.get("losses", 0)
         points_for = team.get("points_for", "?")
@@ -2534,7 +2552,8 @@ def gen_season(
         # absence.
         finish = rank if rank else "—"
         rows.append(
-            f"| {finish} | {team_name} | {owner} | {wins}–{losses} | {points_for} | {points_against} | {seed} |"
+            f"| {finish} | {team_name} | {owner_cell} | {wins}–{losses} "
+            f"| {_fmt_score(points_for)} | {_fmt_score(points_against)} | {seed} |"
         )
 
     # Prefer the real bracket derived from captured matchups; the seeding
@@ -2635,9 +2654,13 @@ year: {year}
 
 {standings_note}{results_note}
 
+<div class="standings" markdown="1">
+
 | {"Rank" if in_progress else "Finish"} | Team | Owner | W–L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
 {chr(10).join(rows)}
+
+</div>
 {bracket_section}
 ## Team Rosters
 
@@ -4993,6 +5016,24 @@ def playoff_field_sizes(matchup_stats: dict) -> dict:
     return sizes
 
 
+def field_history(sizes: dict) -> str:
+    """{2018: 6, 2019: 6, 2020: 8} -> "6 teams in 2018-2019, 8 since 2020"."""
+    if not sizes:
+        return TBD
+    runs: list = []  # [size, first year, last year]
+    for year in sorted(sizes):
+        if runs and runs[-1][0] == sizes[year]:
+            runs[-1][2] = year
+        else:
+            runs.append([sizes[year], year, year])
+    if len(runs) == 1:
+        return f"{runs[0][0]} teams"
+    parts = [f"{size} in {_year_range([first, last])}" for size, first, last in runs[:-1]]
+    parts.append(f"{runs[-1][0]} since {runs[-1][1]}")
+    parts[0] = parts[0].replace(" in ", " teams in ", 1)
+    return ", ".join(parts)
+
+
 def gen_playoffs_page(
     seasons: dict,
     bible: dict,
@@ -5092,15 +5133,7 @@ def gen_playoffs_page(
         ),
         career_playoff_row("Most Titles", titled, lambda s: len(s["titles"])),
     ]
-    if sizes:
-        earliest, latest = min(sizes), max(sizes)
-        field = (
-            f"{sizes[earliest]} teams"
-            if sizes[earliest] == sizes[latest]
-            else f"{sizes[earliest]} teams in {earliest}, {sizes[latest]} in {latest}"
-        )
-    else:
-        field = TBD
+    field = field_history(sizes)
 
     md = f"""---
 title: Playoffs

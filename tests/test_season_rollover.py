@@ -9,6 +9,7 @@ from scripts.generate import (
     apply_player_aliases,
     gen_home_stats,
     lore_needing_review,
+    field_history,
     real_bracket,
 )
 
@@ -69,13 +70,36 @@ def test_home_blocks_are_replaced_and_the_rest_is_kept():
     assert transform.inject_home_blocks(page, fresh) == page.replace("old", "new")
 
 
-def test_an_unplayed_round_renders_as_tbd():
+def test_an_unplayed_game_names_only_the_teams_already_through():
     games = [
         {"id": "W16G1", "round": "Semifinal", "advances_to": "W17G1", "teams": [
             {"name": "A", "score": 100.0, "is_winner": True},
             {"name": "B", "score": 90.0, "is_winner": False}]},
         {"id": "W17G1", "round": "Final", "teams": [], "advances_to": None},
     ]
-    diagram = real_bracket({"games": games}, {})
-    assert 'W17G1["TBD"]' in diagram
+    diagram = real_bracket({"games": games}, {"A": 3})
+    assert 'W17G1["(3) A<br>TBD"]' in diagram
     assert "CHAMP" not in diagram
+
+
+def test_an_unplayed_game_with_both_or_neither_team_known():
+    def semifinal(game_id, winner, loser):
+        teams = [{"name": winner, "score": 2.0, "is_winner": True},
+                 {"name": loser, "score": 1.0, "is_winner": False}] if winner else []
+        return {"id": game_id, "round": "Semifinal", "advances_to": "F", "teams": teams}
+
+    final = {"id": "F", "round": "Final", "teams": [], "advances_to": None}
+    both = [semifinal("S1", "A", "B"), semifinal("S2", "C", "D"), final]
+    assert 'F["A<br>C"]' in real_bracket({"games": both}, {})
+    neither = [semifinal("S1", None, None), semifinal("S2", None, None), final]
+    assert 'F["TBD"]' in real_bracket({"games": neither}, {})
+
+
+def test_playoff_field_history():
+    assert field_history({2030: 8, 2031: 8}) == "8 teams"
+    assert field_history({2018: 6, 2019: 6, 2020: 8, 2021: 8}) == (
+        "6 teams in 2018-2019, 8 since 2020"
+    )
+    assert field_history({2018: 6, 2019: 8, 2020: 8, 2021: 10}) == (
+        "6 teams in 2018, 8 in 2019-2020, 10 since 2021"
+    )

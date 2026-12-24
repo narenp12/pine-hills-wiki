@@ -16,20 +16,24 @@ year: 2025
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2025 Results](2025-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | Jeremy's Neat Team | Jeremy | 8-6 | 1526.46 | 1552.74 | 5 |
-| 2 | Big black big back | Lokesh | 7-7 | 1603.4 | 1557.16 | 7 |
-| 3 | Roger That | Pranav | 10-4 | 1751.42 | 1564.38 | 1 |
-| 4 | Save Me | Naren | 7-7 | 1657.02 | 1648.02 | 6 |
-| 5 | Indiana Jones | Anish | 8-6 | 1594.84 | 1458.2 | 4 |
-| 6 | Sharman's Scorpions | Sharman | 8-6 | 1692.32 | 1697.14 | 3 |
-| 7 | varun's victorious team | Varun | 9-5 | 1719.92 | 1559.16 | 2 |
-| 8 | Kaushal's Potatoes | Kaushal | 7-7 | 1551.74 | 1552.56 | 8 |
-| 9 | Super Squirrels | Abhinav | 6-8 | 1470.88 | 1490.06 | - |
-| 10 | Jayesh's Great Team | Jayesh | 6-8 | 1363.52 | 1470.56 | - |
-| 11 | Michael's Marvelous Team | Michael | 5-9 | 1694.9 | 1555.26 | - |
-| 12 | Stroud Boys | Tanmay | 3-11 | 1151.54 | 1672.72 | - |
+| 1 | Jeremy's Neat Team | [Jeremy](../owners/jeremy.md) | 8-6 | 1526.46 | 1552.74 | 5 |
+| 2 | Big black big back | [Lokesh](../owners/lokesh.md) | 7-7 | 1603.40 | 1557.16 | 7 |
+| 3 | Roger That | [Pranav](../owners/pranav.md) | 10-4 | 1751.42 | 1564.38 | 1 |
+| 4 | Save Me | [Naren](../owners/naren.md) | 7-7 | 1657.02 | 1648.02 | 6 |
+| 5 | Indiana Jones | [Anish](../owners/anish.md) | 8-6 | 1594.84 | 1458.20 | 4 |
+| 6 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 8-6 | 1692.32 | 1697.14 | 3 |
+| 7 | varun's victorious team | [Varun](../owners/varun.md) | 9-5 | 1719.92 | 1559.16 | 2 |
+| 8 | Kaushal's Potatoes | [Kaushal](../owners/kaushal.md) | 7-7 | 1551.74 | 1552.56 | 8 |
+| 9 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 6-8 | 1470.88 | 1490.06 | - |
+| 10 | Jayesh's Great Team | [Jayesh](../owners/jayesh.md) | 6-8 | 1363.52 | 1470.56 | - |
+| 11 | Michael's Marvelous Team | [Michael](../owners/michael.md) | 5-9 | 1694.90 | 1555.26 | - |
+| 12 | Stroud Boys | [Tanmay](../owners/tanmay.md) | 3-11 | 1151.54 | 1672.72 | - |
+
+</div>
 
 ## Playoff Bracket
 

@@ -16,18 +16,22 @@ year: 2021
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2021 Results](2021-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | varun's victorious team | Varun | 6-8 | 1807.58 | 1799.58 | 6 |
-| 2 | Super Squirrels | Abhinav | 11-3 | 1980.66 | 1752.36 | 1 |
-| 3 | Roger That | Pranav | 7-7 | 1680.32 | 1643.08 | 5 |
-| 4 | Tanmay's Top-Notch Team | Tanmay | 8-6 | 1785.16 | 1642.12 | 2 |
-| 5 | The Herbs | Naren | 6-8 | 1772.12 | 1688.02 | 7 |
-| 6 | most likely injured | Aneesh | 6-8 | 1686.7 | 1794.56 | 8 |
-| 7 | The Johnson and Johnson team | Lokesh | 8-6 | 1727.72 | 1760.48 | 3 |
-| 8 | Sharman's Scorpions | Sharman | 8-6 | 1691.44 | 1778.26 | 4 |
-| 9 | Anish's Awesome Team | Anish | 6-8 | 1629.4 | 1731.14 | - |
-| 10 | Michael's Marvelous Team | Michael | 4-10 | 1607.88 | 1779.38 | - |
+| 1 | varun's victorious team | [Varun](../owners/varun.md) | 6-8 | 1807.58 | 1799.58 | 6 |
+| 2 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 11-3 | 1980.66 | 1752.36 | 1 |
+| 3 | Roger That | [Pranav](../owners/pranav.md) | 7-7 | 1680.32 | 1643.08 | 5 |
+| 4 | Tanmay's Top-Notch Team | [Tanmay](../owners/tanmay.md) | 8-6 | 1785.16 | 1642.12 | 2 |
+| 5 | The Herbs | [Naren](../owners/naren.md) | 6-8 | 1772.12 | 1688.02 | 7 |
+| 6 | most likely injured | [Aneesh](../owners/aneesh.md) | 6-8 | 1686.70 | 1794.56 | 8 |
+| 7 | The Johnson and Johnson team | [Lokesh](../owners/lokesh.md) | 8-6 | 1727.72 | 1760.48 | 3 |
+| 8 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 8-6 | 1691.44 | 1778.26 | 4 |
+| 9 | Anish's Awesome Team | [Anish](../owners/anish.md) | 6-8 | 1629.40 | 1731.14 | - |
+| 10 | Michael's Marvelous Team | [Michael](../owners/michael.md) | 4-10 | 1607.88 | 1779.38 | - |
+
+</div>
 
 ## Playoff Bracket
 

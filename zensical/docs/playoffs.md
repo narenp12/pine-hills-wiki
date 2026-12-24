@@ -10,7 +10,7 @@ The league's postseason bracket, which decides the champion.
 
 ## Format
 
-- **Qualifiers:** 6 teams in 2018, 8 in 2026.
+- **Qualifiers:** 6 teams in 2018-2019, 8 since 2020.
 - **Consolation (Toilet Bowl):** contested by non-qualifiers.
 
 ## Field by Year

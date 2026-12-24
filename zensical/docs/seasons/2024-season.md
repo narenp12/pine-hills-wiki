@@ -16,20 +16,24 @@ year: 2024
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2024 Results](2024-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | Stroud Boys | Tanmay | 8-6 | 1688.16 | 1665.3 | 6 |
-| 2 | Jayesh's Great Team | Jayesh | 6-8 | 1421.08 | 1658.9 | 8 |
-| 3 | varun's victorious team | Varun | 8-6 | 1689.9 | 1385.9 | 5 |
-| 4 | Kaushal's Potatoes | Kaushal | 8-6 | 1625.8 | 1571.04 | 7 |
-| 5 | Big black big back | Lokesh | 9-5 | 1730.3 | 1519.7 | 3 |
-| 6 | Kamara's a b*tch | Naren | 11-3 | 1749.22 | 1589.04 | 1 |
-| 7 | Joe Sheisty | Anish | 9-5 | 1686.9 | 1478.74 | 4 |
-| 8 | Super Squirrels | Abhinav | 11-3 | 1723.42 | 1401.42 | 2 |
-| 9 | Sharman's Scorpions | Sharman | 5-9 | 1566.7 | 1662.7 | - |
-| 10 | Jeremy's Neat Team | Jeremy | 4-10 | 1537.98 | 1694.6 | - |
-| 11 | Michael's Marvelous Team | Michael | 3-11 | 1386.14 | 1803.18 | - |
-| 12 | Roger That | Pranav | 2-12 | 1293.38 | 1668.46 | - |
+| 1 | Stroud Boys | [Tanmay](../owners/tanmay.md) | 8-6 | 1688.16 | 1665.30 | 6 |
+| 2 | Jayesh's Great Team | [Jayesh](../owners/jayesh.md) | 6-8 | 1421.08 | 1658.90 | 8 |
+| 3 | varun's victorious team | [Varun](../owners/varun.md) | 8-6 | 1689.90 | 1385.90 | 5 |
+| 4 | Kaushal's Potatoes | [Kaushal](../owners/kaushal.md) | 8-6 | 1625.80 | 1571.04 | 7 |
+| 5 | Big black big back | [Lokesh](../owners/lokesh.md) | 9-5 | 1730.30 | 1519.70 | 3 |
+| 6 | Kamara's a b*tch | [Naren](../owners/naren.md) | 11-3 | 1749.22 | 1589.04 | 1 |
+| 7 | Joe Sheisty | [Anish](../owners/anish.md) | 9-5 | 1686.90 | 1478.74 | 4 |
+| 8 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 11-3 | 1723.42 | 1401.42 | 2 |
+| 9 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 5-9 | 1566.70 | 1662.70 | - |
+| 10 | Jeremy's Neat Team | [Jeremy](../owners/jeremy.md) | 4-10 | 1537.98 | 1694.60 | - |
+| 11 | Michael's Marvelous Team | [Michael](../owners/michael.md) | 3-11 | 1386.14 | 1803.18 | - |
+| 12 | Roger That | [Pranav](../owners/pranav.md) | 2-12 | 1293.38 | 1668.46 | - |
+
+</div>
 
 ## Playoff Bracket
 

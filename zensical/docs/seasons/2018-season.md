@@ -16,14 +16,18 @@ year: 2018
 
 **Finish** is the final rank after the playoffs. **Playoff Seed** is the seed the team entered the playoffs with; a dash means it did not qualify. Every score is on [2018 Results](2018-results.md).
 
+<div class="standings" markdown="1">
+
 | Finish | Team | Owner | W-L | PF | PA | Playoff Seed |
 |--------|------|-------|-----|----|----|--------------|
-| 1 | Curry's legit team | Lokesh | 4-7 | 1406.78 | 1614.6 | 5 |
-| 2 | Anish's Awesome Team | Anish | 3-7 | 1523.54 | 1590.72 | 6 |
-| 3 | D4rthSi Dragons | Naren | 8-3 | 1736.5 | 1545.16 | 2 |
-| 4 | Sharman's Scorpions | Sharman | 9-2 | 1754.04 | 1523.54 | 1 |
-| 5 | Roger That | Pranav | 4-6 | 1632.38 | 1703.34 | 3 |
-| 6 | Super Squirrels | Abhinav | 4-7 | 1450.44 | 1526.32 | 4 |
+| 1 | Curry's legit team | [Lokesh](../owners/lokesh.md) | 4-7 | 1406.78 | 1614.60 | 5 |
+| 2 | Anish's Awesome Team | [Anish](../owners/anish.md) | 3-7 | 1523.54 | 1590.72 | 6 |
+| 3 | D4rthSi Dragons | [Naren](../owners/naren.md) | 8-3 | 1736.50 | 1545.16 | 2 |
+| 4 | Sharman's Scorpions | [Sharman](../owners/sharman.md) | 9-2 | 1754.04 | 1523.54 | 1 |
+| 5 | Roger That | [Pranav](../owners/pranav.md) | 4-6 | 1632.38 | 1703.34 | 3 |
+| 6 | Super Squirrels | [Abhinav](../owners/abhinav.md) | 4-7 | 1450.44 | 1526.32 | 4 |
+
+</div>
 
 ## Playoff Bracket
 
