@@ -50,7 +50,7 @@ description: "Career record and team names of Tanmay in the Pine Hills Fantasy L
 
 ## Rivalries
 
-Head-to-head records by manager, across all team names and including playoffs. Most-played opponents are first.
+Head-to-head records by manager, across all team names and including playoffs. Most-played opponents are first; every opponent is on [Head-to-Head](head-to-head.md).
 
 | Opponent | H2H Record | Playoffs | Points For / Against | Biggest Rout | Closest Meeting |
 |----------|-----------|----------|----------------------|--------------|-----------------|

@@ -350,7 +350,7 @@
   }
 }
 
-/* Results pages: one narrow column per week, so a full season fits the page. */
+/* Results and Head-to-Head: narrow columns, so the whole grid fits the page. */
 .md-typeset .week-grid table:not([class]) th,
 .md-typeset .week-grid table:not([class]) td {
   min-width: 0;
@@ -367,6 +367,19 @@
 }
 .md-typeset .week-grid table:not([class]) th[aria-sort="none"] .sort-toggle::after {
   display: none;
+}
+
+/* Column heads are names here, so the cells give up padding to fit ten. */
+.md-typeset .h2h-grid table:not([class]) th,
+.md-typeset .h2h-grid table:not([class]) td {
+  padding-inline: 0.22em;
+}
+
+/* Seven-column tables: the theme's cell width pushes the last one off the page. */
+.md-typeset .standings table:not([class]) th,
+.md-typeset .standings table:not([class]) td {
+  min-width: 0;
+  padding: 0.6em 0.7em;
 }
 
 /* Inline team thumbnail used in list tables (teams index, owner pages). Sized

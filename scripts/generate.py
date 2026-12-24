@@ -1697,9 +1697,12 @@ def add_head_to_head(bucket: dict, key: str, display: str, row: dict) -> None:
             "pa": 0.0,
             "best": None,
             "closest": None,
+            "last": None,
         },
     )
     record["name"] = display
+    # The log is chronological, so the last row folded in is the latest meeting.
+    record["last"] = row
     if row["tied"]:
         record["ties"] += 1
     else:
@@ -3014,6 +3017,87 @@ def rivalry_rows(head_to_head: dict) -> list:
     return rows
 
 
+def head_to_head_pairs(owner_game_stats: dict) -> list:
+    """(manager, opponent, ledger) once per pairing, the better record first."""
+    pairs = []
+    for owner, stats in owner_game_stats.items():
+        for opponent, ledger in stats["head_to_head"].items():
+            lead = ledger["wins"] - ledger["losses"]
+            if lead > 0 or (lead == 0 and owner.lower() < opponent.lower()):
+                pairs.append((owner, opponent, ledger))
+    return sorted(
+        pairs,
+        key=lambda p: (
+            -(p[2]["wins"] + p[2]["losses"] + p[2]["ties"]), p[0].lower(), p[1].lower()
+        ),
+    )
+
+
+def gen_head_to_head(owner_game_stats: dict, active: list) -> str:
+    """Every manager against every other. `active` is who gets a grid row."""
+    managers = sorted((o for o in active if o in owner_game_stats), key=str.lower)
+
+    def cell(owner: str, opponent: str) -> str:
+        ledger = owner_game_stats[owner]["head_to_head"].get(opponent)
+        return record_str(ledger["wins"], ledger["losses"], ledger["ties"]) if ledger else "-"
+
+    grid = [
+        f"| {wikilink(owner)} | " + " | ".join(cell(owner, other) for other in managers) + " |"
+        for owner in managers
+    ]
+    pairs = []
+    for owner, opponent, ledger in head_to_head_pairs(owner_game_stats):
+        won, lost, tied = ledger["wins"], ledger["losses"], ledger["ties"]
+        playoffs = (
+            record_str(ledger["playoff_wins"], ledger["playoff_losses"])
+            if ledger["playoff_wins"] or ledger["playoff_losses"]
+            else "-"
+        )
+        pairs.append(
+            f"| {wikilink(owner)} | {wikilink(opponent)} | {won + lost + tied} "
+            f"| {record_str(won, lost, tied)} | {playoffs} "
+            f"| {ledger['pf']:.2f} / {ledger['pa']:.2f} | {game_when(ledger['last'])} |"
+        )
+
+    return f"""---
+title: Head-to-Head
+description: Every manager's record against every other manager in the Pine Hills Fantasy League.
+---
+
+# Head-to-Head
+
+Records by manager, across all team names. Every meeting counts, including playoff and consolation games.
+
+## Current Managers
+
+Each row is that manager's record against the manager named at the top of the column.
+
+<div class="week-grid h2h-grid" markdown="1">
+
+| Manager | {' | '.join(managers)} |
+|---------|{'----|' * len(managers)}
+{chr(10).join(grid)}
+
+</div>
+
+## Every Pairing
+
+Former managers included. The manager with the better record is listed first, and the record is theirs.
+
+<div class="standings" markdown="1">
+
+| Manager | Opponent | Games | Record | Playoffs | Points For / Against | Last Meeting |
+|---------|----------|-------|--------|----------|----------------------|--------------|
+{chr(10).join(pairs)}
+
+</div>
+
+## Related
+
+- {wikilink('Owners')} · {wikilink('Luck')} · {wikilink('Records')} · {wikilink('Playoffs')}
+"""
+
+
 def game_when(row: dict, tag: bool = True) -> str:
     """Where a game happened: "2019 Wk 5", plus a tag for non-regular play.
 
@@ -3457,7 +3541,7 @@ description: "Career record and team names of {owner} in the Pine Hills Fantasy 
 
 ## Rivalries
 
-Head-to-head records by manager, across all team names and including playoffs. Most-played opponents are first.
+Head-to-head records by manager, across all team names and including playoffs. Most-played opponents are first; every opponent is on {wikilink('Head-to-Head')}.
 
 | Opponent | H2H Record | Playoffs | Points For / Against | Biggest Rout | Closest Meeting |
 |----------|-----------|----------|----------------------|--------------|-----------------|
@@ -3501,7 +3585,7 @@ description: The managers of the Pine Hills Fantasy League and every team name t
 # Owners
 
 Every manager in league history. Career totals include every team name a
-manager has used.
+manager has used. Records between managers are on {wikilink('Head-to-Head')}.
 
 ## Managers
 
@@ -5332,6 +5416,13 @@ def main():
         op = CONTENT / "owners" / f"{slug(owner)}.md"
         op.write_text(dash_normalize(gen_owner_page(owner, record, latest_year, images, owner_game_stats.get(owner, {}), award_book["decided"], luck["careers"].get(owner))))
         print(f"  wrote {op.relative_to(ROOT)}")
+
+    hhp = CONTENT / "owners" / "head-to-head.md"
+    hhp.write_text(dash_normalize(gen_head_to_head(
+        owner_game_stats,
+        [o for o, record in owner_aggregates.items() if latest_year in record["years"]],
+    )))
+    print(f"  wrote {hhp.relative_to(ROOT)}")
 
     oip = CONTENT / "owners" / "index.md"
     oip.write_text(dash_normalize(gen_owners_index(owner_aggregates, latest_year)))

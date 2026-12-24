@@ -63,6 +63,9 @@ document$.subscribe(function () {
 });
 
 function parseNum(text) {
+  // "2025 Wk 5" sorts by season, then week.
+  var when = /^(\d{4}) Wk (\d+)/.exec(text || "");
+  if (when) return Number(when[1]) * 100 + Number(when[2]);
   var cleaned = (text || "").replace(/[^0-9.\-]/g, "");
   var value = parseFloat(cleaned);
   return isNaN(value) ? null : value;
@@ -79,13 +82,21 @@ function sortTable(table, column, ascending) {
   var body = table.tBodies[0];
   var rows = Array.prototype.slice.call(body.rows);
 
-  var numeric = rows.every(function (row) {
+  // A lone dash is "no value": it does not make a column text, and sorts last.
+  var filled = rows.filter(function (row) {
+    return cellText(row, column) !== "-";
+  });
+  var numeric = filled.length > 0 && filled.every(function (row) {
     return parseNum(cellText(row, column)) !== null;
   });
 
   rows.sort(function (a, b) {
     var left = cellText(a, column);
     var right = cellText(b, column);
+
+    if (left === "-" || right === "-") {
+      return left === right ? 0 : left === "-" ? 1 : -1;
+    }
 
     if (numeric) {
       left = parseNum(left);
