@@ -67,6 +67,8 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+<div class="ph-chart ph-chart--finishes" role="img" aria-label="Line chart of Naren&#x27;s final finish by season. The table below has the same finishes." data-chart="{&quot;kind&quot;: &quot;finishes&quot;, &quot;seasons&quot;: [{&quot;year&quot;: 2018, &quot;finish&quot;: 3, &quot;team&quot;: &quot;D4rthSi Dragons&quot;, &quot;of&quot;: 6, &quot;title&quot;: false}, {&quot;year&quot;: 2019, &quot;finish&quot;: 2, &quot;team&quot;: &quot;Ju Let The Dogs Out&quot;, &quot;of&quot;: 8, &quot;title&quot;: false}, {&quot;year&quot;: 2020, &quot;finish&quot;: 9, &quot;team&quot;: &quot;I have Hop(e)&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2021, &quot;finish&quot;: 5, &quot;team&quot;: &quot;The Herbs&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2022, &quot;finish&quot;: 8, &quot;team&quot;: &quot;Hill We Go… Again (feat Kyler)&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2023, &quot;finish&quot;: 2, &quot;team&quot;: &quot;BBigg MACKS&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2024, &quot;finish&quot;: 6, &quot;team&quot;: &quot;Kamara&#x27;s a b*tch&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}, {&quot;year&quot;: 2025, &quot;finish&quot;: 4, &quot;team&quot;: &quot;Save Me&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}]}"></div>
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2018 | D4rthSi Dragons | 8-3 | 3 | Yes |

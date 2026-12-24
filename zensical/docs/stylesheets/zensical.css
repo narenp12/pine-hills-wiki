@@ -375,6 +375,18 @@
   padding-inline: 0.22em;
 }
 
+/* Charts (javascripts/charts.js). The height is held before the library loads,
+   so nothing below moves; without JavaScript there is no box at all. */
+.md-typeset .ph-chart { display: none; }
+.js .md-typeset .ph-chart {
+  display: block;
+  position: relative;
+  margin: 1em 0;
+}
+.js .md-typeset .ph-chart--ranks { height: 22rem; }
+.js .md-typeset .ph-chart--finishes { height: 12rem; }
+.js .md-typeset .ph-chart[hidden] { display: none; }
+
 /* Seven-column tables: the theme's cell width pushes the last one off the page. */
 .md-typeset .standings table:not([class]) th,
 .md-typeset .standings table:not([class]) td {

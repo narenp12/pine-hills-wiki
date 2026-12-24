@@ -86,5 +86,7 @@ files, in `scraper/target/`, take several GB and can be deleted at any time.
   [CONTRIBUTING.md](CONTRIBUTING.md).
 - Pages under `zensical/docs/` are generated. Edits to them are overwritten,
   except the text of `index.md`.
+- Charts are drawn by Chart.js, pinned in `zensical/docs/javascripts/charts.js`.
+  It never needs updating; if it fails to load, the tables remain.
 - Dependabot opens an occasional pull request for the GitHub Actions versions.
   Merging one runs a deploy.

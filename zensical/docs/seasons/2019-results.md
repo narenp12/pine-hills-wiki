@@ -9,7 +9,9 @@ description: "Every score of the Pine Hills Fantasy League's 2019 season, week b
 
 ## Standings by Week
 
-Rank after each regular-season week, numbered across the top, by wins and then points for. Computed from the results below; the platform's own tiebreaks may differ.
+Rank after each regular-season week, numbered across the top, by wins and then points for. Computed from the results below; the platform's own tiebreaks may differ. The champion's line is gold.
+
+<div class="ph-chart ph-chart--ranks" role="img" aria-label="Line chart of each team&#x27;s rank by week in 2019. The table below has the same ranks." data-chart="{&quot;kind&quot;: &quot;ranks&quot;, &quot;weeks&quot;: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], &quot;teams&quot;: [{&quot;name&quot;: &quot;Ju Let The Dogs Out&quot;, &quot;ranks&quot;: [3, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Curry&#x27;s legit team&quot;, &quot;ranks&quot;: [7, 6, 7, 6, 4, 3, 3, 2, 2, 2, 2, 2, 2], &quot;champion&quot;: true}, {&quot;name&quot;: &quot;Kaushal&#x27;s Potatoes&quot;, &quot;ranks&quot;: [6, 4, 5, 3, 5, 6, 5, 4, 3, 4, 3, 3, 3], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Super Squirrels&quot;, &quot;ranks&quot;: [2, 3, 4, 5, 3, 5, 4, 5, 4, 3, 4, 4, 4], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Anish&#x27;s Awesome Team&quot;, &quot;ranks&quot;: [4, 5, 3, 4, 7, 4, 6, 7, 7, 7, 5, 5, 5], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Sharman&#x27;s Scorpions&quot;, &quot;ranks&quot;: [5, 7, 6, 7, 6, 7, 7, 6, 6, 6, 6, 6, 6], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;CHOPSTIX&quot;, &quot;ranks&quot;: [1, 2, 2, 2, 1, 2, 2, 3, 5, 5, 7, 7, 7], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Roger That&quot;, &quot;ranks&quot;: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], &quot;champion&quot;: false}]}"></div>
 
 <div class="week-grid" markdown="1">
 

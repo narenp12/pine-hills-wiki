@@ -9,7 +9,9 @@ description: "Every score of the Pine Hills Fantasy League's 2018 season, week b
 
 ## Standings by Week
 
-Rank after each regular-season week, numbered across the top, by wins and then points for. Computed from the results below; the platform's own tiebreaks may differ.
+Rank after each regular-season week, numbered across the top, by wins and then points for. Computed from the results below; the platform's own tiebreaks may differ. The champion's line is gold.
+
+<div class="ph-chart ph-chart--ranks" role="img" aria-label="Line chart of each team&#x27;s rank by week in 2018. The table below has the same ranks." data-chart="{&quot;kind&quot;: &quot;ranks&quot;, &quot;weeks&quot;: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], &quot;teams&quot;: [{&quot;name&quot;: &quot;Sharman&#x27;s Scorpions&quot;, &quot;ranks&quot;: [1, 2, 1, 1, 2, 2, 2, 1, 1, 1, 1], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;D4rthSi Dragons&quot;, &quot;ranks&quot;: [3, 3, 3, 2, 1, 1, 1, 2, 2, 2, 2], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Roger That&quot;, &quot;ranks&quot;: [2, 1, 2, 3, 3, 3, 3, 3, 4, 5, 3], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Super Squirrels&quot;, &quot;ranks&quot;: [4, 5, 5, 6, 6, 5, 4, 4, 5, 3, 4], &quot;champion&quot;: false}, {&quot;name&quot;: &quot;Curry&#x27;s legit team&quot;, &quot;ranks&quot;: [6, 6, 6, 5, 5, 6, 6, 5, 3, 4, 5], &quot;champion&quot;: true}, {&quot;name&quot;: &quot;Anish&#x27;s Awesome Team&quot;, &quot;ranks&quot;: [5, 4, 4, 4, 4, 4, 5, 6, 6, 6, 6], &quot;champion&quot;: false}]}"></div>
 
 <div class="week-grid" markdown="1">
 

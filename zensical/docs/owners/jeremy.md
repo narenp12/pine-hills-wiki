@@ -59,6 +59,8 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+<div class="ph-chart ph-chart--finishes" role="img" aria-label="Line chart of Jeremy&#x27;s final finish by season. The table below has the same finishes." data-chart="{&quot;kind&quot;: &quot;finishes&quot;, &quot;seasons&quot;: [{&quot;year&quot;: 2022, &quot;finish&quot;: 1, &quot;team&quot;: &quot;Jeremy&#x27;s Neat Team&quot;, &quot;of&quot;: 10, &quot;title&quot;: true}, {&quot;year&quot;: 2023, &quot;finish&quot;: 8, &quot;team&quot;: &quot;Jeremy&#x27;s Neat Team&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2024, &quot;finish&quot;: 10, &quot;team&quot;: &quot;Jeremy&#x27;s Neat Team&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}, {&quot;year&quot;: 2025, &quot;finish&quot;: 1, &quot;team&quot;: &quot;Jeremy&#x27;s Neat Team&quot;, &quot;of&quot;: 12, &quot;title&quot;: true}]}"></div>
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2022 | Jeremy's Neat Team | 7-7 | 1 | Yes |

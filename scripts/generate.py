@@ -28,6 +28,7 @@ zensical/transform.py turns into zensical/docs):
 Run:  python scripts/generate.py   (or with WIKI_CONTENT_DIR set)
 """
 
+import html
 import json
 import math
 import os
@@ -2759,7 +2760,73 @@ def week_result_rows(games: list, with_round: bool) -> list[str]:
     return rows
 
 
-def gen_season_results(year: int, games: list, decided: bool) -> str:
+def chart_block(label: str, spec: dict) -> str:
+    """A placeholder that javascripts/charts.js draws `spec` into.
+
+    The page's own table holds the same numbers for readers without JavaScript.
+    """
+    data = html.escape(json.dumps(spec, ensure_ascii=False), quote=True)
+    return (
+        f'<div class="ph-chart ph-chart--{spec["kind"]}" role="img" '
+        f'aria-label="{html.escape(label, quote=True)}" data-chart="{data}"></div>\n'
+    )
+
+
+def rank_chart(year: int, standings: dict, weeks: list, order: list, champion: str) -> str:
+    """Rank by week, one line per team. One week is a point, not a line."""
+    if len(weeks) < 2:
+        return ""
+    return chart_block(
+        f"Line chart of each team's rank by week in {year}. The table below has the same ranks.",
+        {
+            "kind": "ranks",
+            "weeks": weeks,
+            "teams": [
+                {
+                    "name": name,
+                    "ranks": [standings[name]["ranks"][week] for week in weeks],
+                    "champion": name == champion,
+                }
+                for name in order
+            ],
+        },
+    )
+
+
+def finish_chart(owner: str, record: dict, decided: set, field: dict) -> str:
+    """Final finish by year; a season missed or undecided is a gap.
+
+    `field` is {year: number of teams}.
+    """
+    finishes = {
+        row[0]: {"finish": row[5], "team": row[1]}
+        for row in record["rows"]
+        if row[5] and (decided is None or row[0] in decided)
+    }
+    if len(finishes) < 2:
+        return ""
+    titles = set(record["titles"])
+    return chart_block(
+        f"Line chart of {owner}'s final finish by season. The table below has the same finishes.",
+        {
+            "kind": "finishes",
+            "seasons": [
+                {
+                    "year": year,
+                    "finish": finishes[year]["finish"],
+                    "team": finishes[year]["team"],
+                    "of": (field or {}).get(year),
+                    "title": year in titles,
+                }
+                if year in finishes
+                else {"year": year, "finish": None}
+                for year in range(min(finishes), max(finishes) + 1)
+            ],
+        },
+    )
+
+
+def gen_season_results(year: int, games: list, decided: bool, champion: str = "") -> str:
     """Every game of one season by week, or "" when none has been played.
 
     `games` is that season's slice of `build_game_log`. A season in progress
@@ -2779,11 +2846,15 @@ def gen_season_results(year: int, games: list, decided: bool) -> str:
             + " |"
             for name in order
         ]
+        champion_note = (
+            " The champion's line is gold." if champion in standings and len(weeks) > 1 else ""
+        )
         grid = f"""
 ## Standings by Week
 
-Rank after each regular-season week, numbered across the top, by wins and then points for. Computed from the results below; the platform's own tiebreaks may differ.
+Rank after each regular-season week, numbered across the top, by wins and then points for. Computed from the results below; the platform's own tiebreaks may differ.{champion_note}
 
+{rank_chart(year, standings, weeks, order, champion)}
 <div class="week-grid" markdown="1">
 
 | Team | Record | {' | '.join(str(week) for week in weeks)} |
@@ -3457,7 +3528,7 @@ def _year_range(years: list, latest_year=None) -> str:
 
 def gen_owner_page(
     owner: str, record: dict, latest_year, images: dict, game_stats: dict,
-    decided: set = None, luck: dict = None,
+    decided: set = None, luck: dict = None, field: dict = None,
 ) -> str:
     """Generate a manager page: career totals across every franchise they ran.
 
@@ -3572,6 +3643,7 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+{finish_chart(owner, record, decided, field)}
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 {chr(10).join(season_rows)}
@@ -5388,6 +5460,7 @@ def main():
             year,
             [row for row in matchup_stats["log"] if row["year"] == year],
             year in award_book["decided"],
+            champ_fields(bible, year)[0],
         )
         if results:
             wp = CONTENT / "seasons" / f"{year}-results.md"
@@ -5445,9 +5518,10 @@ def main():
     # owner (manager) pages
     images = get_team_images(bible)
     warn_slug_collisions("owner", owner_aggregates)
+    field = {year: len(standings_teams(seasons[year])) for year in seasons}
     for owner, record in owner_aggregates.items():
         op = CONTENT / "owners" / f"{slug(owner)}.md"
-        op.write_text(dash_normalize(gen_owner_page(owner, record, latest_year, images, owner_game_stats.get(owner, {}), award_book["decided"], luck["careers"].get(owner))))
+        op.write_text(dash_normalize(gen_owner_page(owner, record, latest_year, images, owner_game_stats.get(owner, {}), award_book["decided"], luck["careers"].get(owner), field)))
         print(f"  wrote {op.relative_to(ROOT)}")
 
     hhp = CONTENT / "owners" / "head-to-head.md"

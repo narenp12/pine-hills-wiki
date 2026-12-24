@@ -59,6 +59,8 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+<div class="ph-chart ph-chart--finishes" role="img" aria-label="Line chart of Jayesh&#x27;s final finish by season. The table below has the same finishes." data-chart="{&quot;kind&quot;: &quot;finishes&quot;, &quot;seasons&quot;: [{&quot;year&quot;: 2024, &quot;finish&quot;: 2, &quot;team&quot;: &quot;Jayesh&#x27;s Great Team&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}, {&quot;year&quot;: 2025, &quot;finish&quot;: 10, &quot;team&quot;: &quot;Jayesh&#x27;s Great Team&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}]}"></div>
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2024 | Jayesh's Great Team | 6-8 | 2 | Yes |

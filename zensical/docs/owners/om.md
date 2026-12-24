@@ -58,6 +58,7 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2020 | Imagine Losing | 7-6 | 2 | Yes |

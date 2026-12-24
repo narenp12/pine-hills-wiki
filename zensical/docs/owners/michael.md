@@ -60,6 +60,8 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+<div class="ph-chart ph-chart--finishes" role="img" aria-label="Line chart of Michael&#x27;s final finish by season. The table below has the same finishes." data-chart="{&quot;kind&quot;: &quot;finishes&quot;, &quot;seasons&quot;: [{&quot;year&quot;: 2021, &quot;finish&quot;: 10, &quot;team&quot;: &quot;Michael&#x27;s Marvelous Team&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2022, &quot;finish&quot;: 2, &quot;team&quot;: &quot;Michael&#x27;s Marvelous Team&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2023, &quot;finish&quot;: 6, &quot;team&quot;: &quot;Michael&#x27;s Marvelous Team&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2024, &quot;finish&quot;: 11, &quot;team&quot;: &quot;Michael&#x27;s Marvelous Team&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}, {&quot;year&quot;: 2025, &quot;finish&quot;: 11, &quot;team&quot;: &quot;Michael&#x27;s Marvelous Team&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}]}"></div>
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2021 | Michael's Marvelous Team | 4-10 | 10 | No |

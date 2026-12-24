@@ -59,6 +59,7 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2021 | most likely injured | 6-8 | 6 | Yes |

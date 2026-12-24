@@ -49,6 +49,7 @@ extra_css = [
 # page and never called, so it is not listed here.
 extra_javascript = [
   "javascripts/tablesort.js",
+  "javascripts/charts.js",
 ]
 
 [project.theme]

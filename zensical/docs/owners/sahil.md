@@ -59,6 +59,8 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+<div class="ph-chart ph-chart--finishes" role="img" aria-label="Line chart of sahil&#x27;s final finish by season. The table below has the same finishes." data-chart="{&quot;kind&quot;: &quot;finishes&quot;, &quot;seasons&quot;: [{&quot;year&quot;: 2019, &quot;finish&quot;: 7, &quot;team&quot;: &quot;CHOPSTIX&quot;, &quot;of&quot;: 8, &quot;title&quot;: false}, {&quot;year&quot;: 2020, &quot;finish&quot;: 4, &quot;team&quot;: &quot;CHOPSTIX&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}]}"></div>
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2019 | CHOPSTIX | 5-8 | 7 | No |

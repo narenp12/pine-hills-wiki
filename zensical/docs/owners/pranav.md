@@ -59,6 +59,8 @@ Head-to-head records by manager, across all team names and including playoffs. M
 
 ## Season Log
 
+<div class="ph-chart ph-chart--finishes" role="img" aria-label="Line chart of Pranav&#x27;s final finish by season. The table below has the same finishes." data-chart="{&quot;kind&quot;: &quot;finishes&quot;, &quot;seasons&quot;: [{&quot;year&quot;: 2018, &quot;finish&quot;: 5, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 6, &quot;title&quot;: false}, {&quot;year&quot;: 2019, &quot;finish&quot;: 8, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 8, &quot;title&quot;: false}, {&quot;year&quot;: 2020, &quot;finish&quot;: 1, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 10, &quot;title&quot;: true}, {&quot;year&quot;: 2021, &quot;finish&quot;: 3, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2022, &quot;finish&quot;: 4, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2023, &quot;finish&quot;: 7, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 10, &quot;title&quot;: false}, {&quot;year&quot;: 2024, &quot;finish&quot;: 12, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}, {&quot;year&quot;: 2025, &quot;finish&quot;: 3, &quot;team&quot;: &quot;Roger That&quot;, &quot;of&quot;: 12, &quot;title&quot;: false}]}"></div>
+
 | Year | Team | W-L | Finish | Playoffs? |
 |------|------|-----|--------|-----------|
 | 2018 | Roger That | 4-6 | 5 | Yes |
